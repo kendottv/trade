@@ -1,100 +1,100 @@
 {
  "source": "rss_live",
- "as_of": "2026-11-18 21:30:06+08:00",
+ "as_of": "2026-11-19 21:30:06+08:00",
  "window_hours": 24,
- "news_count": 312,
+ "news_count": 235,
  "hot_keywords": [
   {
-   "keyword": "輝達",
-   "count": 112
+   "keyword": "AI",
+   "count": 53
   },
   {
-   "keyword": "AI",
-   "count": 61
+   "keyword": "輝達",
+   "count": 32
   },
   {
    "keyword": "半導體",
-   "count": 31
-  },
-  {
-   "keyword": "PCB/載板",
-   "count": 9
+   "count": 16
   },
   {
    "keyword": "Fed/利率",
-   "count": 9
+   "count": 10
   },
   {
-   "keyword": "伺服器",
-   "count": 8
-  },
-  {
-   "keyword": "散熱",
-   "count": 8
-  },
-  {
-   "keyword": "匯率",
-   "count": 5
-  },
-  {
-   "keyword": "AI伺服器",
+   "keyword": "電動車",
    "count": 4
+  },
+  {
+   "keyword": "關稅/貿易",
+   "count": 4
+  },
+  {
+   "keyword": "先進製程/封裝",
+   "count": 3
   },
   {
    "keyword": "記憶體",
    "count": 3
+  },
+  {
+   "keyword": "匯率",
+   "count": 3
+  },
+  {
+   "keyword": "機器人",
+   "count": 2
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 31
+   "count": 36
   },
   {
-   "code": "3189",
-   "name": "景碩",
-   "count": 7
+   "code": "1326",
+   "name": "台化",
+   "count": 4
   },
   {
-   "code": "2454",
-   "name": "聯發科",
-   "count": 7
+   "code": "6190",
+   "name": "萬泰科",
+   "count": 4
+  },
+  {
+   "code": "4420",
+   "name": "光明",
+   "count": 3
   },
   {
    "code": "3443",
    "name": "創意",
-   "count": 6
+   "count": 3
   },
   {
-   "code": "3037",
-   "name": "欣興",
-   "count": 6
+   "code": "2308",
+   "name": "台達電",
+   "count": 3
   },
   {
-   "code": "2317",
-   "name": "鴻海",
-   "count": 5
+   "code": "2504",
+   "name": "國產",
+   "count": 2
   },
   {
-   "code": "2313",
-   "name": "華通",
-   "count": 4
+   "code": "2412",
+   "name": "中華電",
+   "count": 2
   },
   {
    "code": "1802",
    "name": "台玻",
-   "count": 4
+   "count": 2
   },
   {
-   "code": "3324",
-   "name": "雙鴻",
-   "count": 3
-  },
-  {
-   "code": "1303",
-   "name": "南亞",
-   "count": 3
+   "code": "2891",
+   "name": "中信金",
+   "count": 2
   }
  ],
  "held_mentions": [
@@ -102,137 +102,89 @@
    "held": [
     "3443 創意"
    ],
-   "title": "罕見連環爆！AI鏈驚見鉅額違約交割 創意、華通等9檔合計4.27億元",
-   "link": "https://news.cnyes.com/news/id/6666606"
-  },
-  {
-   "held": [
-    "3189 景碩"
-   ],
-   "title": "台股劇震1677點迎落底？林友銘喊反攻：揭國家隊偷偷卡位「這4檔」",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8A%87%E9%9C%871677%E9%BB%9E%E8%BF%8E%E8%90%BD%E5%BA%95-%E6%9E%97%E5%8F%8B%E9%8A%98%E5%96%8A%E5%8F%8D%E6%94%BB-%E6%8F%AD%E5%9C%8B%E5%AE%B6%E9%9A%8A%E5%81%B7%E5%81%B7%E5%8D%A1%E4%BD%8D-%E9%80%994%E6%AA%94-122500078.html"
-  },
-  {
-   "held": [
-    "3189 景碩"
-   ],
-   "title": "輝達再穩軍心 喊話台廠供應鏈5強訂單不變",
-   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%86%8D%E7%A9%A9%E8%BB%8D%E5%BF%83-%E5%96%8A%E8%A9%B1%E5%8F%B0%E5%BB%A0%E4%BE%9B%E6%87%89%E9%8F%885%E5%BC%B7%E8%A8%82%E5%96%AE%E4%B8%8D%E8%AE%8A-120500237.html"
+   "title": "台股血洗1768點！AI股15檔苦吞跌停、創意連4日暴跌3成 唯「這檔」逆風飆近5%",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNbVI0T2Z4VDVtZS01RE91dk9ERjEwNnEtSThxd0ViVmFtNnU4N2ZIMWYzS3ZwTGMyb00zQVR6TmZCakNYWUlyb0d2NjQ5QTRjNTl5UlRrLXo3c1JLdmxGVm84Tk81VTdvcTFFS2d3Z2pQTElwaW94NE9jZFZXYTNhemFQQVoyVVI1dk1YME1sanZBRFAxallvcllYZ1pSZ0ZVZ1dZZE5UOHUyTFl1THpnTmswckJSaV9Uem0wNzIwVzRTWlk3OXk2QzQtbXpyV3VxV2pPRFplTmRoREVrOTZYSk1PRE82N2ZEeWgtcjNlcjRCWE5CT0NlRGhMZWhoRXpEZzA4QUZWYXJURUZPZzlOY2JIS0wzQUhVMnFNaTVqQ3FXOFRJQUdzeGI3QVprLXo5ZmpWVHM3b0x1bE1FNVJQMmQ1a21FdU44UFdBVjZtSi1mSWtUaVRZUldDRng1Tms0TVZkdmtvX0R4Zw?oc=5"
   },
   {
    "held": [
     "3443 創意"
    ],
-   "title": "台股劇震韭菜大翻車！9檔個股爆違約交割 金額高達4.27億元",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8A%87%E9%9C%87%E9%9F%AD%E8%8F%9C%E5%A4%A7%E7%BF%BB%E8%BB%8A-9%E6%AA%94%E5%80%8B%E8%82%A1%E7%88%86%E9%81%95%E7%B4%84%E4%BA%A4%E5%89%B2-%E9%87%91%E9%A1%8D%E9%AB%98%E9%81%944-27%E5%84%84%E5%85%83-114625151.html"
-  },
-  {
-   "held": [
-    "3189 景碩"
-   ],
-   "title": "11／18台股雷達｜景碩、京元電題材助攻買盤點火原因曝- 證券",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IVWVjQUpsbEY0Z2h0MzJZYXV2andRbmktWXM4a05BcHQwVFp4NkhTTDBWNDZnd3REdXRKUFE3OENjcW56UkFLUGk4ay1hdkNFUmF3QXVXd2NreDhldGJ3?oc=5"
+   "title": "摜破3萬9千點大關、年線！ 台股狂瀉1768點「史上第7慘」 台光電、欣興、奇鋐、創意全跌停",
+   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPNkVzcC12LUJyWlQ2QlpxazhrclozVmdCVGtDSzFuSVZtYmhXa3RTdjUtZFFudFBUODJUS1QzV2M0Z0N6cC1aNzkxRXNkTUdRcDB4TG9mQktMQ2x1VXU4OGxqN0JrTE9Wa3VJelZacTZWbGxHalgyYy0ybE8yaE5wTzdVYkdkQXRZUWhHZjBKVHBicXhKTWZlRDJaa25YSDAzTWlUNzBpVVdadmotN0tJY3R4b1FoR1VaamhFR3FENW1pczhtZnA1UGpuQWRULVE2elUxSm0tVFZ3cVRldUZGLWJYSEVFZTM5SkdnN1hWWU1zWk5sajdXR0xsc2xuSHFBZHFJM0lSYW4tSkpheFBOUGtLQlIyNGZkcDBaRjZ1bUpMZC1paUFHQUhKWjBIQkprTkZpaUY4NzdPTDl2dnNrbUpaQUFLcU8xblp5QnJWbWZrUzAtUFRIMGxZYWIzZV9DNEpCa0N3?oc=5"
   },
   {
    "held": [
     "3443 創意"
    ],
-   "title": "台股16日崩跌2635點 9檔個股爆違約交割",
-   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A116%E6%97%A5%E5%B4%A9%E8%B7%8C2635%E9%BB%9E-9%E6%AA%94%E5%80%8B%E8%82%A1%E7%88%86%E9%81%95%E7%B4%84%E4%BA%A4%E5%89%B2-114234497.html"
-  },
-  {
-   "held": [
-    "3443 創意"
-   ],
-   "title": "血流成河！台股暴跌後爆2.66億違約交割創意、華通4檔全中箭| 股市要聞| 股市",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xRFQxMVNfWXhTZ1owQ3pxM01scDdtTlU1NE9nbVVISkNtYTkyaGhTOGVSNWs1al82NnE0dlZjRVNUeHlQREtwdlJRNlZhN21R?oc=5"
-  },
-  {
-   "held": [
-    "3443 創意"
-   ],
-   "title": "1天9起韭菜翻車！千金股創意、華通、欣興全中槍 遭違約交割破4.26億",
-   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOWGRzaUhObnFYbWJpUjNiME13aGF4bDRNZVdxSzlid2VUdHFKUmNOYTFlc1NiQ25xTWtiV1lwLVdlOEppdlF5SE9KYUdjckNKOVMxUzZTcTF0dFpMTjQ2Yng4VnB2TDlaZGZRY0lUSDVXNzRoeGgxd0Q5Q0RFRHJrWE5ManZla1YxazhRdUFlcjRXU25KcG1xWTdGOHdIVVVZMEJHWHZhQVVOMWJwVzJuTWFJZFBXZXBILXRyMkdTcXg4VlNpTzhZaWF4N1VORW1ody04OG83VW1TOTlIcUdPeE9WQTRJX1FSTkNRWUVPY1NDd0JQdWEwYUViN1ptcVI4aFYxREcwY2s1elQxc3MyUzhzN2VtLVVraTN5Znc4WFgyR01KUXRCZ1VIUGxaTlRjLVJITWduX1NIQlJsNW0tSW1od3FhSVNYZTA1VS0wbXVRRy1GaENwMGI1QmR4dWxRLUREM1Z2VmhFMjhBMzc0MjlPcWNCRWFKU3MyeGNmQlZSaTVsOHljSkVIVUxGNm42OTFWcGFoTFkzdTZpVDlFaGtlVERvekJxeVRQQTdqcDcxVkE?oc=5"
-  },
-  {
-   "held": [
-    "1303 南亞"
-   ],
-   "title": "EnQuest擬以最高9.6億美元出售英國北海業務轉向東南亞",
-   "link": "https://news.cnyes.com/news/id/6666417"
-  },
-  {
-   "held": [
-    "1303 南亞"
-   ],
-   "title": "微星看顯卡供貨緊縮延續至明年初 非PC業務未來3至5年每年拚增5成",
-   "link": "https://news.cnyes.com/news/id/6666353"
+   "title": "台股殺出4.27億違約交割！9檔AI股集體爆雷 創意9453萬、雙鴻6466萬登榜",
+   "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNMC04aXBOVHB4V25rb1Y3cHpYVGgyQzUyS1pGNUxpVnJLVzVkM0FOWU4zLWZ0emYxY2FlV0l0REpjd1QwbkR2YzlpR2h1WmVLekgxZEx3c3dya2dPOHY1Y3pkRGM4ZXhINkpsSjZZOUEtWkoySjhpUUJ6elYzTXp3Mi1zVVcya3psZXVYYmhYMFV2SkVnaXlpM0JURlBMaEVySDRKTEpna0hNYWpPeG9XdDJicy1Pck9VRjZKTXJ1dlFKUGVZTnk0bnFDaUZpR1IyU01OR0V3R3k3QUhEblN4NkJReFZfMFNpQTRQQUZwUm9ma1RJSEhaRnBKalo3U0trU0c0dHBocklwVjMtSExwOC1LX25WLXpOZkNoLXFrYTBNNjRHeHJNaE9DSXhtdzQyQUJFOThrMUNOcE1jUUNpWHZSNkdmZnNxSHd2RmNzT3N5aklxYmVEVjdRc3FaVUlxYWRFQ1lFQkptS3NjYlFpLTk0dVlaV3VlcXFLNTRQNzUyZEoxVHRF?oc=5"
   }
  ],
- "held_mention_count": 16,
+ "held_mention_count": 3,
  "headlines": [
   {
-   "time": "11-18 21:27",
-   "title": "台股爆兆元天量劇震1677點！外資狂倒5檔ETF 這2檔金融股遭雙殺",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93R2FCRHE2OFAxZFJNaDZwU1U3VVBoWFlHTElLWGp4aVQ5czN2eVVmUDZvdU1QVVlzUm15VV95YWduRWlOY01NZFFtdw?oc=5",
-   "publisher": "三立新聞網SETN.com",
-   "stocks": []
+   "time": "11-19 21:24",
+   "title": "海外下單也要查！台積電傳收緊對中代工 中國AI晶片再卡關",
+   "link": "https://news.cnyes.com/news/id/6667925",
+   "publisher": "鉅亨網",
+   "stocks": [
+    "2330 台積電",
+    "2504 國產"
+   ]
   },
   {
-   "time": "11-18 21:15",
-   "title": "【美股盤前】Anthropic上市前夕叫陣？OpenAI推「這款」專攻最棘手任務",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-anthropic%E4%B8%8A%E5%B8%82%E5%89%8D%E5%A4%95%E5%8F%AB%E9%99%A3-openai%E6%8E%A8-%E9%80%99%E6%AC%BE-%E5%B0%88%E6%94%BB%E6%9C%80%E6%A3%98%E6%89%8B%E4%BB%BB%E5%8B%99-131500451.html",
+   "time": "11-19 21:20",
+   "title": "馬斯克訪中24小時：重申擴大特斯拉中國產能、釋出新業務發展",
+   "link": "https://news.cnyes.com/news/id/6667837",
+   "publisher": "鉅亨網",
+   "stocks": [
+    "2504 國產"
+   ]
+  },
+  {
+   "time": "11-19 21:15",
+   "title": "【美股盤前】黃仁勳才閃辭！美國新法案恐打擊ASML",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%89%8D%E9%96%83%E8%BE%AD-%E7%BE%8E%E5%9C%8B%E6%96%B0%E6%B3%95%E6%A1%88%E6%81%90%E6%89%93%E6%93%8Aasml-131500405.html",
    "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "11-18 21:10",
-   "title": "AI賣壓擴大！標普500指數跌破200日均線、後市反而可能「優於」長期平均",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fODdBVkwtQlM0QXNKWmhuZ3RvN3dyb092X2FIY2JNN1pnX0pua01leHQ0VFpUZ3lDSVZYMFdxS2dselczUEFrWmVZVQ?oc=5",
+   "time": "11-19 21:10",
+   "title": "AI末日論者也成Anthropic IPO大贏家！Skype共同創辦人五年前押注 報酬上看數百億美元",
+   "link": "https://news.cnyes.com/news/id/6666825",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "11-18 21:10",
-   "title": "獲輝達投資10億美元！「這檔載板三雄」今跳空漲停開出、收漲6.83% 三大法人卻合砍7785張、抽走44.9億元",
-   "link": "https://tw.stock.yahoo.com/news/%E7%8D%B2%E8%BC%9D%E9%81%94%E6%8A%95%E8%B3%8710%E5%84%84%E7%BE%8E%E5%85%83-%E9%80%99%E6%AA%94%E8%BC%89%E6%9D%BF%E4%B8%89%E9%9B%84-%E4%BB%8A%E8%B7%B3%E7%A9%BA%E6%BC%B2%E5%81%9C%E9%96%8B%E5%87%BA-%E6%94%B6%E6%BC%B26-83-131000441.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
+   "time": "11-19 21:04",
+   "title": "台股摜破3萬9關卡 哲哲喊話投資人「衝就對了」：光明就在眼前",
+   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%91%9C%E7%A0%B43%E8%90%AC9%E9%97%9C%E5%8D%A1-%E5%93%B2%E5%93%B2%E5%96%8A%E8%A9%B1%E6%8A%95%E8%B3%87%E4%BA%BA-%E8%A1%9D%E5%B0%B1%E5%B0%8D%E4%BA%86-%E5%85%89%E6%98%8E%E5%B0%B1%E5%9C%A8%E7%9C%BC%E5%89%8D-130425748.html",
+   "publisher": "yahoo_tw_market",
+   "stocks": [
+    "4420 光明"
+   ]
   },
   {
-   "time": "11-18 21:06",
-   "title": "黃仁勳願回歸 輝達董事會打回票",
-   "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%A1%98%E5%9B%9E%E6%AD%B8-%E8%BC%9D%E9%81%94%E8%91%A3%E4%BA%8B%E6%9C%83-%E7%84%A1%E6%84%8F%E6%81%A2%E5%BE%A9%E8%81%B7%E5%8B%99-130657549.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "11-18 21:06",
-   "title": "台股守4萬點 台幣創19個月新低",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%AE%884%E8%90%AC%E9%BB%9E-%E5%8F%B0%E5%B9%A3%E5%89%B519%E5%80%8B%E6%9C%88%E6%96%B0%E4%BD%8E-130609569.html",
+   "time": "11-19 21:02",
+   "title": "外資賣不停 台股失守年線",
+   "link": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E8%B3%A3%E4%B8%8D%E5%81%9C-%E5%8F%B0%E8%82%A1%E5%A4%B1%E5%AE%88%E5%B9%B4%E7%B7%9A-130209219.html",
    "publisher": "yahoo_tw_market",
    "stocks": []
   },
   {
-   "time": "11-18 21:05",
-   "title": "罕見連環爆！AI鏈驚見鉅額違約交割 創意、華通等9檔合計4.27億元",
-   "link": "https://news.cnyes.com/news/id/6666606",
-   "publisher": "鉅亨網",
+   "time": "11-19 21:00",
+   "title": "馬斯克又談台灣！某「T開頭國家」恐生摩擦",
+   "link": "https://tw.news.yahoo.com/%E9%A6%AC%E6%96%AF%E5%85%8B%E5%8F%88%E8%AB%87%E5%8F%B0%E7%81%A3-%E6%9F%90-t%E9%96%8B%E9%A0%AD%E5%9C%8B%E5%AE%B6-%E6%81%90%E7%94%9F%E6%91%A9%E6%93%A6-130058686.html",
+   "publisher": "yahoo_intl",
    "stocks": [
-    "2313 華通",
-    "2368 金像電",
-    "3037 欣興",
-    "3105 穩懋",
-    "3324 雙鴻",
-    "3374 精材",
-    "3443 創意"
+    "5203 訊連"
    ]
   },
   {
-   "time": "11-18 21:04",
-   "title": "輝達臨時 CEO 召開全體員工會議 台指期夜盤震盪",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LUTFhLW1TQ2xBVTVaR2IzQzktUWV2Tk1ZNDNEUGJkcE9iakxxaEl3c1pzTXZCbDE3N09OcWpqa1p3dnpxRFRSRV8ydmF3NUFFYXFKSWx5ZmJuSzTSAWBBVV95cUxNRVktbGRTT1JBRUlwSmV6Z0tWNldlNHo5NUVjUlI5blU5aHVUbGVMWVpabWpzbW1rdGZ6X3psdjhhR0RtZnZxQUFpTE5NSjBpQ2N0NkJEZGFuSlhWanVsV1o?oc=5",
-   "publisher": "經濟日報",
+   "time": "11-19 21:00",
+   "title": "銅市／LME銅價止跌回升中國銅庫存降至三年新低",
+   "link": "https://news.cnyes.com/news/id/6667921",
+   "publisher": "鉅亨網",
    "stocks": []
   }
  ],
@@ -240,7 +192,7 @@
   "yahoo_tw_market": "ok (50)",
   "yahoo_intl": "ok (50)",
   "gnews_tw": "ok (100)",
-  "gnews_us": "ok (100)",
+  "gnews_us": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E7%BE%8E%E8%82%A1%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
   "cnyes_tw_stock": "ok (30)",
   "cnyes_us_stock": "ok (30)"
  },
