@@ -1,193 +1,168 @@
 {
  "source": "rss_live",
- "as_of": "2026-11-20 21:30:06+08:00",
+ "as_of": "2026-11-21 21:30:08+08:00",
  "window_hours": 24,
- "news_count": 329,
+ "news_count": 281,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 60
+   "count": 78
   },
   {
    "keyword": "輝達",
-   "count": 32
+   "count": 68
   },
   {
    "keyword": "半導體",
-   "count": 17
-  },
-  {
-   "keyword": "匯率",
-   "count": 8
+   "count": 40
   },
   {
    "keyword": "Fed/利率",
    "count": 6
   },
   {
-   "keyword": "記憶體",
-   "count": 3
-  },
-  {
-   "keyword": "散熱",
-   "count": 2
-  },
-  {
-   "keyword": "CPO/矽光子",
-   "count": 2
-  },
-  {
    "keyword": "電動車",
+   "count": 5
+  },
+  {
+   "keyword": "匯率",
+   "count": 5
+  },
+  {
+   "keyword": "記憶體",
    "count": 2
+  },
+  {
+   "keyword": "重電/電力",
+   "count": 1
   },
   {
    "keyword": "機器人",
-   "count": 2
+   "count": 1
+  },
+  {
+   "keyword": "光通訊",
+   "count": 1
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 32
-  },
-  {
-   "code": "2308",
-   "name": "台達電",
-   "count": 11
+   "count": 17
   },
   {
    "code": "2454",
    "name": "聯發科",
-   "count": 8
-  },
-  {
-   "code": "5274",
-   "name": "信驊",
    "count": 3
   },
   {
-   "code": "2408",
-   "name": "南亞科",
-   "count": 3
-  },
-  {
-   "code": "1711",
-   "name": "永光",
+   "code": "9940",
+   "name": "信義",
    "count": 2
   },
   {
-   "code": "2412",
-   "name": "中華電",
+   "code": "5515",
+   "name": "建國",
    "count": 2
   },
   {
-   "code": "2605",
-   "name": "新興",
+   "code": "2308",
+   "name": "台達電",
    "count": 1
   },
   {
-   "code": "3380",
-   "name": "明泰",
+   "code": "2101",
+   "name": "南港",
    "count": 1
   },
   {
-   "code": "6579",
-   "name": "研揚",
+   "code": "3686",
+   "name": "達能",
+   "count": 1
+  },
+  {
+   "code": "3324",
+   "name": "雙鴻",
+   "count": 1
+  },
+  {
+   "code": "3017",
+   "name": "奇鋐",
+   "count": 1
+  },
+  {
+   "code": "2368",
+   "name": "金像電",
    "count": 1
   }
  ],
  "held_mentions": [
   {
    "held": [
-    "3189 景碩"
+    "2059 川湖"
    ],
-   "title": "台股連2日狂殺逾4200點！欣興、景碩、台光電同步跌停江國中曝3天變盤關鍵、陳龍急喊「先別動」",
-   "link": "https://news.google.com/rss/articles/CBMiuANBVV95cUxOSDFPakZ0Wjlra0M2aDRfbTRqUThGOWE0NDI0RWhIb3ZDX0twQU03amdKTkZjemJQS1AyU0ZqUU1FU2p5dndOaWpWUnlGa3pvRVZLbzBVRnR5MnpDN3NuVHMwaHpYQWhuMmtTNlZzTzJnOTRkaXZzTktCY0hJeE1nV1RJVjJ3d1hXdjU5WXVaeE9lbkdTeDBSSjJBNHktcERWMUxPbDJ1LTZRa1UtTUM4VFU0RVFPOXpXSXZyVm52X2k0S2tEMDNoZXhDZHdkU2VRSWxieXZ2X0ZzaThIY1JBYVMwT3ZNN0x2VHNTRXd1MThzeVBPa0JNTHMybi1lOWhBb0tpeDBjT0lndnFieTF2bmNNbnNGY05ucFp5cHZ2QjY5UWtGeDdobGdXTy1ybV8yUHBfRUQ0UjlHSF9mZGpXdExNcU5QdXM4TnZuczloSWpKc3hjMm5sWEdvQzl5RzBpOFBtNU9pcWpEdmEwU2Q0TG1vbjFjWS1DdjR2U3dUbEYyX3dCMVJQVWRNcEZCR3VGMDBEYk1wNG1laHlEczM4UVlXRGY2MElBOFFvOElFOFhtSkxrLThoYg?oc=5"
-  },
-  {
-   "held": [
-    "2408 南亞科"
-   ],
-   "title": "台股狂瀉逾2400點「史上第五大」！市值蒸發破8兆元 等於跌掉聯發科+南亞科",
-   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPWEpsLUlvRzJ0bm1yN0VZWDRwZm9id24wY1NqMVdJUlUtTW5LaG84bTZQSkZiLWM0N3F3aTNpLUlZdTRyVlVvUTNIbEJwYVlXcHhzeEFrUGczODlzekJqdXZ2X19ISV90QVhjYXRHTTNQRWRoZGg2Ul90NUZXM1p3alhsZmhLZkJqc3gwWlM0MVJ3VzdRdnhlekNuV3h2V2lhR2s1UHFzWkNxWk1XQmY4OHRjbWFIelo3TnFKYWd1bUNVTEg1OEFEZmxQVDhQMm5aclBhZHVZdGxSQ0FDSnhuU3ZnWkx3X0lJMUU2S3ZpQ1gtTEh6QTY5aEYxYkpwVjFxdzFOUVRyUFg0LVQ0ZnY4bVNkaEFlVTI1eGtCd2FBcGtua0ZxenVYOTVrY3dhSkRqbTZUdGliSE5wdmpJUjR3X0c2TWpaVk0tS255ME5oa0lyVWhZdFBQX1d1S2ZGMTN2MEFaN05PY0pjM2hvdnZTeDJzS2FQLTlTTUV1eVVVYmQ3UEtoZk9yNGhidmgyRUxLX0kzSHdXVmxpQkloUmRoZWUzWVc2dHZnXzcyVVIyOXFPbFRBbndpWjVtV3MxVUt0WGpnYWU1d18tS1JBaG1SSUJWWUliVGM?oc=5"
-  },
-  {
-   "held": [
-    "2408 南亞科"
-   ],
-   "title": "台股再瀉逾2200點！市值秒蒸發近7兆元 等於跌掉聯發科+南亞科",
-   "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNa2ZVSklUbnpReGl3ZjZPaGxUYW1MbHVJZ2ZiMFd1ZDB3dmRubWVEWTFsUjFscWQtaG9SS25NcGVJS0tzeTMyVzlxWWcyRllvYzZ4MG81UmtWLXZSNFlvdlNZYkJ1SHNSbU9nZm1rb09oOFZ5ZHRyNktLeWhYUVNwa3ppbVR0N0FxVzdRMlpBUTdVZXotWm1zYUFTZjR5b0VoN1VlMlJnWHZzUTR1TWxrY0M0UDVIMXk5NW1ncmJmOUJuZzNTTE54TjR3X3BDN0RsZGxFd05pWVZTWEpUX2xDRExKTUIzWGsxWWNKVWpFUUU1NFFmQ1gyRUdMUmlQLUo0V2lXMWtRWS05TzNncUdUNlJZZ24yenhPMkVCSXlZLW1yWVhSU19qLUNNMUVCamNfOGM5d3p1X21fMENqbk9UZWc0elUzSmV0enZiLTJ2NzR5aEZ5VkRjVEp1ODZPRF9DcnR4YlhQXzRfR3I2TnRhQzZHdnVMOHE2THEzZkdmczlrVVFISmhvZi1sLTd2clE?oc=5"
-  },
-  {
-   "held": [
-    "2408 南亞科"
-   ],
-   "title": "記憶體跌逾50%剩甜甜價？杜金龍抱牢南亞科「1張沒賣」 曝台股第2隻腳買點",
-   "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQejhJSVNvNl9fWDJEbVBGM1owZVJVLUhvODdibUhGVVNzN1hybENjNjAwakFaQ3M4R3JXQ3ZCb19ieURJelZPbjBKYV9GbExnaVp5RFZHWjg2QlR4YWs0cDJPeUUxRU11QVBmNjRENS1zUjlDVzktX0d4djZGSlE5WDgtcHhwT2xXdXZYSDZoempTTUpnNWEwUFJCNVVYci1acGVTSjFONlp4VG9VaTRURWg2ZmhzZ1phR3hXUzRiRkRRaEU5dzJ4OGl3R3VSQ0lTRmhsY3p3TUhxNTN2eFZNRzE3Z0lOWDJYUTBEN3BNM01DZFI5VEY3OEZLd25DZk9VaTRzUHp1b0djcURDZy1BVkZhRGJ0SHVmQ3dlYTk1UU5JOU9XUk15SV9PeDFzSFZFREJ0R2YzcVhzWHZscGNaNmtySElNdG9ITnBvVFhGOXZYckY5S2Z1MmVvSlp0WkdiT0VkWEs5bjNHNDBIMzhvSlRDZ0p4OFVkbHJHMTNVT3R1RWNUM1h0M3F3N1o3STU5b2FBcDFuY2pCZElXV2tINFV2R0lqUW5TTXJzXzY3Y1pjQ200Y3c?oc=5"
+   "title": "〈熱門股〉川湖股價拉回修正仍獲外資承接 前3季狂賺逾23個股本",
+   "link": "https://news.cnyes.com/news/id/6669495"
   }
  ],
- "held_mention_count": 4,
+ "held_mention_count": 1,
  "headlines": [
   {
-   "time": "11-20 21:15",
-   "title": "台股暴跌最怕不是融資斷頭！投資達人曝「四貸同堂」恐升級：連質押都追繳",
-   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%9A%B4%E8%B7%8C%E6%9C%80%E6%80%95%E4%B8%8D%E6%98%AF%E8%9E%8D%E8%B3%87%E6%96%B7%E9%A0%AD-%E6%8A%95%E8%B3%87%E9%81%94%E4%BA%BA%E6%9B%9D-%E5%9B%9B%E8%B2%B8%E5%90%8C%E5%A0%82-%E6%81%90%E5%8D%87%E7%B4%9A-%E9%80%A3%E8%B3%AA%E6%8A%BC%E9%83%BD%E8%BF%BD%E7%B9%B3-131500870.html",
-   "publisher": "yahoo_tw_market",
-   "stocks": []
-  },
-  {
-   "time": "11-20 21:15",
-   "title": "【美股盤前】AI股跌不停！大賣空本尊：我早就說了",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-ai%E8%82%A1%E8%B7%8C%E4%B8%8D%E5%81%9C-%E5%A4%A7%E8%B3%A3%E7%A9%BA%E6%9C%AC%E5%B0%8A-%E6%88%91%E6%97%A9%E5%B0%B1%E8%AA%AA%E4%BA%86-131500039.html",
+   "time": "11-21 21:18",
+   "title": "輝達遭會計調查 股價重挫14%",
+   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E9%81%AD%E6%9C%83%E8%A8%88%E8%AA%BF%E6%9F%A5-%E8%82%A1%E5%83%B9%E9%87%8D%E6%8C%AB14-131803820.html",
    "publisher": "yahoo_intl",
-   "stocks": [
-    "2605 新興"
-   ]
+   "stocks": []
   },
   {
-   "time": "11-20 21:13",
-   "title": "外資台股部位是外匯存底3倍 施俊吉：成立主權基金恐成對美談判「弱點」",
-   "link": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E5%8F%B0%E8%82%A1%E9%83%A8%E4%BD%8D%E6%98%AF%E5%A4%96%E5%8C%AF%E5%AD%98%E5%BA%953%E5%80%8D-%E6%96%BD%E4%BF%8A%E5%90%89-%E6%88%90%E7%AB%8B%E4%B8%BB%E6%AC%8A%E5%9F%BA%E9%87%91%E6%81%90%E6%88%90%E5%B0%8D%E7%BE%8E%E8%AB%87%E5%88%A4-%E5%BC%B1%E9%BB%9E-131331128.html",
+   "time": "11-21 21:10",
+   "title": "金管會出手禁平盤下放空能救台股嗎？ 法人兩極「樂觀反彈vs.沒救了」",
+   "link": "https://tw.news.yahoo.com/%E9%87%91%E7%AE%A1%E6%9C%83%E5%87%BA%E6%89%8B%E7%A6%81%E5%B9%B3%E7%9B%A4%E4%B8%8B%E6%94%BE%E7%A9%BA%E8%83%BD%E6%95%91%E5%8F%B0%E8%82%A1%E5%97%8E-%E6%B3%95%E4%BA%BA%E5%85%A9%E6%A5%B5-%E6%A8%82%E8%A7%80%E5%8F%8D%E5%BD%88vs-%E6%B2%92%E6%95%91%E4%BA%86-131044816.html",
    "publisher": "yahoo_tw_market",
    "stocks": []
   },
   {
-   "time": "11-20 21:12",
-   "title": "台股第2波限空令失靈「慘變凌遲」 教授透露散戶3大救生圈！",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%AC%AC2%E6%B3%A2%E9%99%90%E7%A9%BA%E4%BB%A4%E5%A4%B1%E9%9D%88-%E6%85%98%E8%AE%8A%E5%87%8C%E9%81%B2-%E6%95%99%E6%8E%88%E9%80%8F%E9%9C%B2%E6%95%A3%E6%88%B63%E5%A4%A7%E6%95%91%E7%94%9F%E5%9C%88-131247433.html",
-   "publisher": "yahoo_tw_market",
-   "stocks": []
-  },
-  {
-   "time": "11-20 21:10",
-   "title": "台股崩6.23% 4槓桿ETF跌幅13%起跳",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B4%A96-23-4%E6%A7%93%E6%A1%BFetf%E8%B7%8C%E5%B9%8513-%E8%B5%B7%E8%B7%B3-131000858.html",
-   "publisher": "yahoo_tw_market",
-   "stocks": []
-  },
-  {
-   "time": "11-20 21:09",
-   "title": "美股盤前／Anthropic回跌約一成 那斯達克100期貨跌約2%",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aWFRJek5CcGN0a2xpWENmZEREUlYzNjNUcHBDMTJUTjdPcUxqME9rcTg1YkFQUkJ3UVRHODJOV0VCR1FIOEdhX3pidURkcUVyRWRVQjRn?oc=5",
-   "publisher": "優分析 UAnalyze",
-   "stocks": []
-  },
-  {
-   "time": "11-20 21:06",
-   "title": "全球股票基金單週吸金592億美元 美股基金領先、亞股基金流出",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5waUU2eGRvVmxob2xJYkNld1V4WW5jeGgtZFBfSmppczliQ0xfUzEyZ1ZteDFuS2RydFBvRFVLTm94T01PZEk4T2lQVnNFd21zSG5QZ0Zn?oc=5",
-   "publisher": "優分析 UAnalyze",
-   "stocks": []
-  },
-  {
-   "time": "11-20 21:00",
-   "title": "光通訊｜明泰投資兆輝電子，布局AI資料中心Micro LED光互連",
-   "link": "https://news.cnyes.com/news/id/6669429",
+   "time": "11-21 21:10",
+   "title": "軟銀欲收購SK海力士？孫正義一度考慮砸1兆美元、已接洽華爾街",
+   "link": "https://news.cnyes.com/news/id/6669717",
    "publisher": "鉅亨網",
-   "stocks": [
-    "3380 明泰"
-   ]
+   "stocks": []
+  },
+  {
+   "time": "11-21 20:52",
+   "title": "台股「這天」恐再現斷頭賣壓 專家示警了",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MTVNYVWsxMThKMWhGYVhYbnRsdU54dkhPUl9Tcm1HeWRvbGJKQVJpRTM3MlJ4azU2QkFZUF91WW8zMU5UQmhxdUdZZ0FBUEVDWURkR3RpUQ?oc=5",
+   "publisher": "東森新聞",
+   "stocks": []
+  },
+  {
+   "time": "11-21 20:46",
+   "title": "台股史詩級崩跌！火鍋店推「持股跌50%」免費吃",
+   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8F%B2%E8%A9%A9%E7%B4%9A%E5%B4%A9%E8%B7%8C-%E7%81%AB%E9%8D%8B%E5%BA%97%E6%8E%A8-%E6%8C%81%E8%82%A1%E8%B7%8C50-%E5%85%8D%E8%B2%BB%E5%90%83-124600889.html",
+   "publisher": "yahoo_tw_market",
+   "stocks": []
+  },
+  {
+   "time": "11-21 20:43",
+   "title": "從1160億美元拋售到潛在機械性買盤，美股下一輪資金流向可能",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMk15UFdOcmMydG96bjFtdEc0TU1hdGhWRlZTcE1iMGdpN1lMZDk0eTV6RDRSVTVPODFEa3BDMWJGRTlzdWRhMmhsSWlKTS0zWVI0UmZwRVEzeVBQN2x4X01BSkdGaEk4b0FwUE5SLTdzQWxPRUNzeW1KU2xIMWxWVTJvRFlTS3VnR3ctSGlkOA?oc=5",
+   "publisher": "群益期貨",
+   "stocks": []
+  },
+  {
+   "time": "11-21 20:30",
+   "title": "台股震盪回歸基本面！AI鏈龍頭財報總體檢 下一波行情看誰？",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14N0N0Y1BjYkxJc21FUHRkd05DMjBKSnYwZzAwZmxfb09nb0JVUmVNdG1KbFVvMzVSb0Y0ZTVqQVJHeEtkY0l0Ykt1eGZfU2hSV2o2S3EybEVKMFnSAWBBVV95cUxNSTlMbFVja0ZxOE15YlBfSTE3YXRySld4eVpJN2lRb1E5ZmZOWV84T0ItZkg1RzE3RTdIS3dkWTRJOS15bG1ad1lQUWF1MXpBR3lkWVZLbHNOWEFIRzVjREg?oc=5",
+   "publisher": "經濟日報",
+   "stocks": []
+  },
+  {
+   "time": "11-21 20:25",
+   "title": "00 後富一代 Vida 看多美股：13% 資金已抄底，科技股再跌 20% 將加碼至四成倉位",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03OGV1MzZfSzlVLXZJYVh0MEtqUGZvYkZGMExRM0Vja2lUOEhiV05NZnV6UUdwM3BBa2JYRmpFQTdqWmhRb0dhMldxVDQyRkpuYktF?oc=5",
+   "publisher": "鏈新聞 ABMedia",
+   "stocks": []
   }
  ],
  "sources": {
