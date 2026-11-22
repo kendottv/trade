@@ -1,31 +1,27 @@
 {
  "source": "rss_live",
- "as_of": "2026-11-21 21:30:08+08:00",
+ "as_of": "2026-11-22 21:30:07+08:00",
  "window_hours": 24,
- "news_count": 281,
+ "news_count": 255,
  "hot_keywords": [
   {
-   "keyword": "AI",
-   "count": 78
+   "keyword": "輝達",
+   "count": 51
   },
   {
-   "keyword": "輝達",
-   "count": 68
+   "keyword": "AI",
+   "count": 49
   },
   {
    "keyword": "半導體",
-   "count": 40
+   "count": 28
   },
   {
    "keyword": "Fed/利率",
-   "count": 6
+   "count": 13
   },
   {
    "keyword": "電動車",
-   "count": 5
-  },
-  {
-   "keyword": "匯率",
    "count": 5
   },
   {
@@ -33,15 +29,19 @@
    "count": 2
   },
   {
-   "keyword": "重電/電力",
+   "keyword": "AI伺服器",
+   "count": 2
+  },
+  {
+   "keyword": "伺服器",
+   "count": 2
+  },
+  {
+   "keyword": "PCB/載板",
    "count": 1
   },
   {
-   "keyword": "機器人",
-   "count": 1
-  },
-  {
-   "keyword": "光通訊",
+   "keyword": "關稅/貿易",
    "count": 1
   }
  ],
@@ -49,119 +49,133 @@
   {
    "code": "2330",
    "name": "台積電",
-   "count": 17
+   "count": 14
   },
   {
-   "code": "2454",
-   "name": "聯發科",
+   "code": "2511",
+   "name": "太子",
+   "count": 4
+  },
+  {
+   "code": "1303",
+   "name": "南亞",
    "count": 3
   },
   {
-   "code": "9940",
-   "name": "信義",
+   "code": "1259",
+   "name": "安心",
    "count": 2
   },
   {
-   "code": "5515",
-   "name": "建國",
+   "code": "3008",
+   "name": "大立光",
    "count": 2
   },
   {
-   "code": "2308",
-   "name": "台達電",
+   "code": "5203",
+   "name": "訊連",
+   "count": 2
+  },
+  {
+   "code": "2455",
+   "name": "全新",
    "count": 1
   },
   {
-   "code": "2101",
-   "name": "南港",
+   "code": "6124",
+   "name": "業強",
    "count": 1
   },
   {
-   "code": "3686",
-   "name": "達能",
+   "code": "3211",
+   "name": "順達",
    "count": 1
   },
   {
-   "code": "3324",
-   "name": "雙鴻",
-   "count": 1
-  },
-  {
-   "code": "3017",
-   "name": "奇鋐",
-   "count": 1
-  },
-  {
-   "code": "2368",
-   "name": "金像電",
+   "code": "1565",
+   "name": "精華",
    "count": 1
   }
  ],
  "held_mentions": [
   {
    "held": [
-    "2059 川湖"
+    "1303 南亞"
    ],
-   "title": "〈熱門股〉川湖股價拉回修正仍獲外資承接 前3季狂賺逾23個股本",
-   "link": "https://news.cnyes.com/news/id/6669495"
+   "title": "台股創34年來最慘單周跌幅！「這檔」出貨穩、訂單上看明年遭三大法人提款75億淪賣超王 南亞斥資115億擴產也入列",
+   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%89%B534%E5%B9%B4%E4%BE%86%E6%9C%80%E6%85%98%E5%96%AE%E5%91%A8%E8%B7%8C%E5%B9%85-%E9%80%99%E6%AA%94-%E5%87%BA%E8%B2%A8%E7%A9%A9-%E8%A8%82%E5%96%AE%E4%B8%8A%E7%9C%8B%E6%98%8E%E5%B9%B4%E9%81%AD%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E6%8F%90%E6%AC%BE75%E5%84%84%E6%B7%AA%E8%B3%A3%E8%B6%85%E7%8E%8B-%E5%8D%97%E4%BA%9E%E6%96%A5%E8%B3%87115%E5%84%84%E6%93%B4%E7%94%A2%E4%B9%9F%E5%85%A5%E5%88%97-111000411.html"
+  },
+  {
+   "held": [
+    "1303 南亞"
+   ],
+   "title": "台股創34年來最慘單周跌幅！「這檔」出貨穩、訂單上看明年遭三大法人提款75億淪賣超王南亞斥資115億擴產也入列",
+   "link": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxNU0dfWkFpX0V1NHBERlJzc2ItT2RwYXJiLTlhNjgtRjBWeEFCREZhbDJ4YTZyaEFiLXJDa3NsQnVLLUw2WWFFUzIyME1XdlJBbW00a2xtcEJuaFlTc2QxNm9nY253M0g1R1ZhR19RX2t6WUFIalVyQjE1TmliNndQZFJBajhsMUNvV2VsbjJENTRBYWxabm1UMnVaczI1TUNpY0syNDZqWlItV3BHazJ2YlJxUmo3N3JfLUMxRjloVl85NWNneldfWmlqQVdLTXVTMHhxSXlzMlVsNThpaG01VENxWlFLcFhNTGZpTW14QmxLU3BlNzNKd2gxTkpVd1kwSVNLd1NSeGJfNExWY0JUUDRXcXVsZ29Vc01KOXNaRzJPUGd0cWNZWHpyY0NkajF3TVN1bDBUX0toWFpjcjAxVm5oRG4zNkh5WFhpSjBGU01OQ0g3Q21Xdm02TUJua2hxcWFUbG16SV8wajdiWEc5X2h6V1VhbUxpckYzM1otUDN2aHFMR3BRQnhuSElFSjVWczh2M0F4blZBSGppOE1PRVphdVBJREMwS2pCYlBqbkRVeGczWGJQb0w0WDMyMElSY3dnSDZTV015Y3pXaS1obnp5bmlLSVYzejlTaHhmZ0Q1REV0SUxJS1VFWXo3amJKYnpYYmktWWxxT0dYVGRZSVFoRW41b3ZwZjUxS0ZnVDRNM21HWmZHY0pqbGZ5Sm5YTFJieW92bW9scWpta1VKWFJLOUdKZEVWZFhGQkJLZklVREpjdV9pUTBSQk00QmRxZkMyWmRILUZoeE9SNjJEbUR6WFBiRjVmYlhYUkZMRVVCNldwdm84dE5B?oc=5"
+  },
+  {
+   "held": [
+    "1303 南亞"
+   ],
+   "title": "輝達晶片走私網見太子集團！二把手疑涉運輸",
+   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81%E7%B6%B2%E8%A6%8B%E5%A4%AA%E5%AD%90%E9%9B%86%E5%9C%98-%E4%BA%8C%E6%8A%8A%E6%89%8B%E7%96%91%E6%B6%89%E9%81%8B%E8%BC%B8-064005637.html"
   }
  ],
- "held_mention_count": 1,
+ "held_mention_count": 3,
  "headlines": [
   {
-   "time": "11-21 21:18",
-   "title": "輝達遭會計調查 股價重挫14%",
-   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E9%81%AD%E6%9C%83%E8%A8%88%E8%AA%BF%E6%9F%A5-%E8%82%A1%E5%83%B9%E9%87%8D%E6%8C%AB14-131803820.html",
-   "publisher": "yahoo_intl",
+   "time": "11-22 21:27",
+   "title": "黃仁勳下台掀AI大亂！台股熱錢轉向資安、傳產1類地雷股別碰| 台股雜談| 股市",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mRmUwZ3dTYlhNdlJjdTlEZEIxZVFodG1ObHJLa1RpZUk1eGUxSHcwZVFMZ0R1YW12bDFGZGRQamk1WDhyQy00MVpkMldWOWVZZ1pwUnJjbFZXOTd5YXdNYUh1SEpuZUY1TGNBYkFjRlppMUxZSzcyd3YydVBsdw?oc=5",
+   "publisher": "UDN",
    "stocks": []
   },
   {
-   "time": "11-21 21:10",
-   "title": "金管會出手禁平盤下放空能救台股嗎？ 法人兩極「樂觀反彈vs.沒救了」",
-   "link": "https://tw.news.yahoo.com/%E9%87%91%E7%AE%A1%E6%9C%83%E5%87%BA%E6%89%8B%E7%A6%81%E5%B9%B3%E7%9B%A4%E4%B8%8B%E6%94%BE%E7%A9%BA%E8%83%BD%E6%95%91%E5%8F%B0%E8%82%A1%E5%97%8E-%E6%B3%95%E4%BA%BA%E5%85%A9%E6%A5%B5-%E6%A8%82%E8%A7%80%E5%8F%8D%E5%BD%88vs-%E6%B2%92%E6%95%91%E4%BA%86-131044816.html",
-   "publisher": "yahoo_tw_market",
+   "time": "11-22 21:17",
+   "title": "Anthropic上市首週翻天覆地：首日暴衝、次日市值蒸發約1,090億美元配售黑箱與解禁引爆責任互指",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0MzV4aDhnbExLZkh1UWRPRnQtZEhseVptTmVNUkhhSGVTcVhBVjBvQlRIVXZZSjdKcUZudE42UXZPSkJqVmhITTNoMG82cnJPUzVvR3JWRzByaGtjaktLZG1GY3BUN3M?oc=5",
+   "publisher": "CMoney",
    "stocks": []
   },
   {
-   "time": "11-21 21:10",
-   "title": "軟銀欲收購SK海力士？孫正義一度考慮砸1兆美元、已接洽華爾街",
-   "link": "https://news.cnyes.com/news/id/6669717",
-   "publisher": "鉅亨網",
+   "time": "11-22 21:12",
+   "title": "股民平均縮水89.2萬 台股單周蒸發24.96兆",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WUGJrVFN6SFlhQlFqRS1jZXBRQUZrVjIxWDhsaVJGaGlybENTRlZuaVo4LW1MVkZTRXRiYWloZlZLVmU2S0RVMmUzSnB5QzRISHJmRzR4dlZqa0YwRXdmNFVGNEtYbzBaVjVDWENn?oc=5",
+   "publisher": "中時新聞網",
    "stocks": []
   },
   {
-   "time": "11-21 20:52",
-   "title": "台股「這天」恐再現斷頭賣壓 專家示警了",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MTVNYVWsxMThKMWhGYVhYbnRsdU54dkhPUl9Tcm1HeWRvbGJKQVJpRTM3MlJ4azU2QkFZUF91WW8zMU5UQmhxdUdZZ0FBUEVDWURkR3RpUQ?oc=5",
-   "publisher": "東森新聞",
+   "time": "11-22 21:10",
+   "title": "【即時新聞】標普500指數重挫逾11%陷修正，美光(MU)財報將成AI股止跌關鍵！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDQtdmNGZEFTUFdsZWU2T1lLSGIyRG5lM00yZVFJYmZ1MGxpRmtKeWF1UTVrOWpkSHVILVZmZ0I1Vzl6Y056UFNiRmY5TDJ6cGR3eW12NlphME9HbXJCSFV4M2lzOXRSSDA2NG9hM2ZxNEFTZkVlRTU5aUVob01vd29FNFZzaGU5UnlmdkdsaUE?oc=5",
+   "publisher": "CMoney投資網誌",
    "stocks": []
   },
   {
-   "time": "11-21 20:46",
-   "title": "台股史詩級崩跌！火鍋店推「持股跌50%」免費吃",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8F%B2%E8%A9%A9%E7%B4%9A%E5%B4%A9%E8%B7%8C-%E7%81%AB%E9%8D%8B%E5%BA%97%E6%8E%A8-%E6%8C%81%E8%82%A1%E8%B7%8C50-%E5%85%8D%E8%B2%BB%E5%90%83-124600889.html",
-   "publisher": "yahoo_tw_market",
+   "time": "11-22 21:07",
+   "title": "GPU老晶片租金飆升、股價暴跌！英偉達需求旺盛卻引發市場估值大洗牌",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ULXFRbkJramRNVXd3RjNfejVrVFlZNkNRX0tRcnZySGk2RVBqc3RMTDE0Y3FUYk1yT05iTl9wUjdKSEFWUkZGT1ZMR25ieHlPOTVTNHl1OWZxaVAxSF9lNGZPY2FmOUE?oc=5",
+   "publisher": "CMoney",
    "stocks": []
   },
   {
-   "time": "11-21 20:43",
-   "title": "從1160億美元拋售到潛在機械性買盤，美股下一輪資金流向可能",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMk15UFdOcmMydG96bjFtdEc0TU1hdGhWRlZTcE1iMGdpN1lMZDk0eTV6RDRSVTVPODFEa3BDMWJGRTlzdWRhMmhsSWlKTS0zWVI0UmZwRVEzeVBQN2x4X01BSkdGaEk4b0FwUE5SLTdzQWxPRUNzeW1KU2xIMWxWVTJvRFlTS3VnR3ctSGlkOA?oc=5",
-   "publisher": "群益期貨",
+   "time": "11-22 21:04",
+   "title": "美股兩次暴跌，資本在重估什麼",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCWHBOU2x4a2dDaHNCRHl4aDFhZmw4NTQ2QjdRQllELTFfckRVU2Y1RlZQOGM0X1gyTnNJMXp4cW44emdxZmVTSQ?oc=5",
+   "publisher": "鉅亨號",
    "stocks": []
   },
   {
-   "time": "11-21 20:30",
-   "title": "台股震盪回歸基本面！AI鏈龍頭財報總體檢 下一波行情看誰？",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14N0N0Y1BjYkxJc21FUHRkd05DMjBKSnYwZzAwZmxfb09nb0JVUmVNdG1KbFVvMzVSb0Y0ZTVqQVJHeEtkY0l0Ykt1eGZfU2hSV2o2S3EybEVKMFnSAWBBVV95cUxNSTlMbFVja0ZxOE15YlBfSTE3YXRySld4eVpJN2lRb1E5ZmZOWV84T0ItZkg1RzE3RTdIS3dkWTRJOS15bG1ad1lQUWF1MXpBR3lkWVZLbHNOWEFIRzVjREg?oc=5",
-   "publisher": "經濟日報",
+   "time": "11-22 21:02",
+   "title": "為什麼外媒對黃仁勳窮追猛打！1641篇報導75％呈負面 紐時連發88篇...",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YbGxaTWQ4eFo0S0xWYVpFTmFISlBNclZ3LTgxai1INWFUMVJaa1RSYnotWTZRU1ppWi1heDVfWU1pbEJONDF2eQ?oc=5",
+   "publisher": "鉅亨號",
    "stocks": []
   },
   {
-   "time": "11-21 20:25",
-   "title": "00 後富一代 Vida 看多美股：13% 資金已抄底，科技股再跌 20% 將加碼至四成倉位",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03OGV1MzZfSzlVLXZJYVh0MEtqUGZvYkZGMExRM0Vja2lUOEhiV05NZnV6UUdwM3BBa2JYRmpFQTdqWmhRb0dhMldxVDQyRkpuYktF?oc=5",
-   "publisher": "鏈新聞 ABMedia",
+   "time": "11-22 21:01",
+   "title": "美股要“通宵”了，專家：A股、港股盤中震盪很可能加大",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUlCX3l5al9xLU5RdmtFa3EwcDhRWFRDNW9kY3dsWTM4Y1o2a0d6NllTb0pEWTFjVk80Z1hTM3VrV3gwUjc5bVpEVnhrWmdhb1JDNXF6enJkcFBuQ3RHak0tSlJLWThtZVllckR5Ymg4UUplcXdPaDB2Z2FVWlAwZTlHU3VHXy1fdWQ4d3hBOA?oc=5",
+   "publisher": "鉅亨號",
    "stocks": []
   }
  ],
