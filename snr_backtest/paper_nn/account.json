@@ -1,6 +1,6 @@
 {
   "cash": 7910.73,
-  "equity": 759935.28,
+  "equity": 745600.08,
   "initial_cash": 1000000.0,
   "positions": [
     {
@@ -15,8 +15,8 @@
       "nn_rank": 6,
       "nn_score": 0.013379405,
       "industry": "半導體業",
-      "last": 1580.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 1530.0,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "6654",
@@ -30,8 +30,8 @@
       "nn_rank": 23,
       "nn_score": 0.008020617,
       "industry": "其他電子業",
-      "last": 152.0,
-      "price_src": "shioaji 2026-11-26 13:30"
+      "last": 154.0,
+      "price_src": "shioaji 2026-11-27 13:30"
     },
     {
       "ticker": "3189",
@@ -45,8 +45,8 @@
       "nn_rank": 31,
       "nn_score": 0.0071814284,
       "industry": "半導體業",
-      "last": 530.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 528.0,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "6957",
@@ -60,8 +60,8 @@
       "nn_rank": 32,
       "nn_score": 0.0071650026,
       "industry": "其他業",
-      "last": 398.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 393.0,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "1780",
@@ -75,8 +75,8 @@
       "nn_rank": 33,
       "nn_score": 0.0071637826,
       "industry": "食品工業",
-      "last": 23.95,
-      "price_src": "shioaji 2026-11-26 13:30"
+      "last": 24.0,
+      "price_src": "shioaji 2026-11-27 13:30"
     },
     {
       "ticker": "6870",
@@ -90,8 +90,8 @@
       "nn_rank": 38,
       "nn_score": 0.0067313476,
       "industry": "數位雲端",
-      "last": 446.5,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 486.5,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "1303",
@@ -105,8 +105,8 @@
       "nn_rank": 8,
       "nn_score": 0.013826664,
       "industry": "塑膠工業",
-      "last": 244.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 241.0,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "7610",
@@ -120,8 +120,8 @@
       "nn_rank": 11,
       "nn_score": 0.013176622,
       "industry": "未知",
-      "last": 860.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 775.0,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "3532",
@@ -135,8 +135,8 @@
       "nn_rank": 13,
       "nn_score": 0.012765797,
       "industry": "半導體業",
-      "last": 184.5,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 182.5,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "3055",
@@ -150,8 +150,8 @@
       "nn_rank": 18,
       "nn_score": 0.01148646,
       "industry": "電子通路業",
-      "last": 106.5,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 103.5,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "6696",
@@ -165,8 +165,8 @@
       "nn_rank": 19,
       "nn_score": 0.010911537,
       "industry": "未知",
-      "last": 110.5,
-      "price_src": "shioaji 2026-11-26 14:59"
+      "last": 106.0,
+      "price_src": "shioaji 2026-11-27 14:59"
     },
     {
       "ticker": "2408",
@@ -180,8 +180,8 @@
       "nn_rank": 22,
       "nn_score": 0.0105862,
       "industry": "半導體業",
-      "last": 306.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 308.0,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "1709",
@@ -195,8 +195,8 @@
       "nn_rank": 24,
       "nn_score": 0.010072379,
       "industry": "化學工業",
-      "last": 39.6,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 37.7,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "6586",
@@ -210,8 +210,8 @@
       "nn_rank": 25,
       "nn_score": 0.0100388285,
       "industry": "未知",
-      "last": 71.0,
-      "price_src": "shioaji 2026-11-26 14:59"
+      "last": 68.7,
+      "price_src": "shioaji 2026-11-27 14:59"
     },
     {
       "ticker": "2059",
@@ -225,8 +225,8 @@
       "nn_rank": 26,
       "nn_score": 0.009929638,
       "industry": "電子零組件業",
-      "last": 7155.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 7025.0,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "6538",
@@ -240,8 +240,8 @@
       "nn_rank": 29,
       "nn_score": 0.009632232,
       "industry": "電子零組件業",
-      "last": 194.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 198.0,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "6213",
@@ -255,8 +255,8 @@
       "nn_rank": 31,
       "nn_score": 0.009486407,
       "industry": "電子零組件業",
-      "last": 429.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 416.0,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "3443",
@@ -270,8 +270,8 @@
       "nn_rank": 38,
       "nn_score": 0.008935375,
       "industry": "半導體業",
-      "last": 5390.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 5090.0,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "3285",
@@ -285,8 +285,8 @@
       "nn_rank": 41,
       "nn_score": 0.008821572,
       "industry": "其他電子業",
-      "last": 61.0,
-      "price_src": "shioaji 2026-11-26 14:30"
+      "last": 55.2,
+      "price_src": "shioaji 2026-11-27 14:30"
     },
     {
       "ticker": "4139",
@@ -307,8 +307,8 @@
   "pending": [],
   "strategy": "nn_top20_buf40_ind30",
   "created_at": "2026-10-29 23:52:41+0800",
-  "last_session": "2026-11-26",
+  "last_session": "2026-11-27",
   "last_target": "2026-10",
   "paper_only": true,
-  "updated_at": "2026-11-26 16:00:02+0800"
+  "updated_at": "2026-11-27 16:00:03+0800"
 }
