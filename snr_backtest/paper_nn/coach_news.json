@@ -1,199 +1,225 @@
 {
  "source": "rss_live",
- "as_of": "2026-11-27 21:30:09+08:00",
+ "as_of": "2026-11-28 21:30:07+08:00",
  "window_hours": 24,
- "news_count": 318,
+ "news_count": 279,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 61
+   "count": 73
   },
   {
    "keyword": "輝達",
-   "count": 28
+   "count": 50
   },
   {
    "keyword": "半導體",
-   "count": 21
+   "count": 35
   },
   {
    "keyword": "關稅/貿易",
-   "count": 11
-  },
-  {
-   "keyword": "Fed/利率",
-   "count": 10
-  },
-  {
-   "keyword": "金融",
-   "count": 8
+   "count": 9
   },
   {
    "keyword": "伺服器",
-   "count": 7
+   "count": 9
   },
   {
-   "keyword": "匯率",
-   "count": 6
+   "keyword": "Fed/利率",
+   "count": 7
   },
   {
    "keyword": "AI伺服器",
    "count": 5
   },
   {
-   "keyword": "光通訊",
-   "count": 5
+   "keyword": "記憶體",
+   "count": 4
+  },
+  {
+   "keyword": "PCB/載板",
+   "count": 3
+  },
+  {
+   "keyword": "先進製程/封裝",
+   "count": 3
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 31
-  },
-  {
-   "code": "2317",
-   "name": "鴻海",
-   "count": 12
-  },
-  {
-   "code": "4743",
-   "name": "合一",
-   "count": 8
-  },
-  {
-   "code": "2892",
-   "name": "第一金",
-   "count": 8
-  },
-  {
-   "code": "2882",
-   "name": "國泰金",
-   "count": 5
+   "count": 50
   },
   {
    "code": "2308",
    "name": "台達電",
-   "count": 3
+   "count": 7
   },
   {
-   "code": "1560",
-   "name": "中砂",
-   "count": 3
+   "code": "2303",
+   "name": "聯電",
+   "count": 6
   },
   {
-   "code": "2368",
-   "name": "金像電",
-   "count": 3
+   "code": "2382",
+   "name": "廣達",
+   "count": 5
   },
   {
-   "code": "2412",
-   "name": "中華電",
-   "count": 3
+   "code": "2317",
+   "name": "鴻海",
+   "count": 5
   },
   {
-   "code": "2345",
-   "name": "智邦",
-   "count": 3
+   "code": "4743",
+   "name": "合一",
+   "count": 4
+  },
+  {
+   "code": "2454",
+   "name": "聯發科",
+   "count": 4
+  },
+  {
+   "code": "6568",
+   "name": "宏觀",
+   "count": 2
+  },
+  {
+   "code": "2059",
+   "name": "川湖",
+   "count": 2
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "count": 2
   }
  ],
  "held_mentions": [
   {
    "held": [
+    "2059 川湖",
+    "3443 創意"
+   ],
+   "title": "萬金股腰斬、一棟房子跌沒了！信驊、川湖、創意砍到見骨！杜金龍：股價領先4個月，小心「這隱憂」！",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHNEcyZ0lHSWRiSTZ2S3FzZHl6Y2Y2MU13Q3VvVWsxYmhVbnFFRk01QkF0RW5lN2RtVzBiWHNqQ21VSk9lOENCZ191Q1hJNlk?oc=5"
+  },
+  {
+   "held": [
+    "3189 景碩"
+   ],
+   "title": "景碩602億元ABF擴產案獲准既有產線近滿載、首波增量看2027年中",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51NC14UUZUZlBvbkpOSWowYnBfUE1Rc2lYZWZnWEJqZlZlemREb1lXQU9FY2JndF81d3E5YUZIOHZfNTFwM1F0a3hMYw?oc=5"
+  },
+  {
+   "held": [
     "1303 南亞"
    ],
-   "title": "個股評價》南亞加碼115億元擴產！搶攻AI高階玻纖布商機",
-   "link": "https://tw.news.yahoo.com/%E5%80%8B%E8%82%A1%E8%A9%95%E5%83%B9-%E5%8D%97%E4%BA%9E%E5%8A%A0%E7%A2%BC115%E5%84%84%E5%85%83%E6%93%B4%E7%94%A2-%E6%90%B6%E6%94%BBai%E9%AB%98%E9%9A%8E%E7%8E%BB%E7%BA%96%E5%B8%83%E5%95%86%E6%A9%9F-092302838.html"
+   "title": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級",
+   "link": "https://tw.stock.yahoo.com/news/%E7%91%9E%E9%8A%80%E7%A8%B1%E7%BE%8E%E5%9C%8B%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E8%A1%9D%E6%93%8A%E6%9C%89%E9%99%90-%E7%9C%8B%E5%A5%BDai%E6%99%B6%E7%89%87%E4%BE%9B%E6%87%89%E9%8F%88-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E9%B4%BB%E6%B5%B7%E7%AD%896%E6%AA%94%E7%8D%B2%E8%B2%B7%E9%80%B2%E8%A9%95%E7%B4%9A-101005875.html"
+  },
+  {
+   "held": [
+    "1303 南亞"
+   ],
+   "title": "日本12月3日起對台韓雙酚A課反傾銷稅南亞8.7%、長春2.4%",
+   "link": "https://news.cnyes.com/news/id/6674471"
+  },
+  {
+   "held": [
+    "3189 景碩"
+   ],
+   "title": "景碩601.7億元ABF擴產案獲准既有產線近滿載、首波增量看2027年中",
+   "link": "https://news.cnyes.com/news/id/6674470"
   },
   {
    "held": [
     "2059 川湖"
    ],
-   "title": "台股周線翻紅飆3,274點！碩禾奪漲幅王 AI股誰出頭？",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%91%A8%E7%B7%9A%E7%BF%BB%E7%B4%85%E9%A3%863-274%E9%BB%9E-%E7%A2%A9%E7%A6%BE%E5%A5%AA%E6%BC%B2%E5%B9%85%E7%8E%8B-ai%E8%82%A1%E8%AA%B0%E5%87%BA%E9%A0%AD-084418281.html"
+   "title": "〈熱門股〉川湖獲法人力挺谷底反彈周漲逾3成 新廠擴建時程提前2年",
+   "link": "https://news.cnyes.com/news/id/6674232"
   },
   {
    "held": [
-    "3443 創意"
+    "2408 南亞科"
    ],
-   "title": "【Hot台股】創意處置中從跌停拉回平盤！網喊「創意太有創意了」 分析師：可逢低分批布局",
-   "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxOYXA5SU9VVmRhQWdiNjZOY3VhSUxJM0xZdEpISE84b0xHTElkd1UtRGpqZzVRRllxQWxEbW50dHpWYjFrTTItSVRTcFVMeWhMd2dzUmZVU2d0azM1RndaNVNfQ3RUYjk5d2F5WDExYUhDQkJ0dkhJQUZlVEI3R2RPWnQtRGxnc2p4Q2dqZkFfRy1xNEthWkt0UmRxYkg3QUt3OENqcXRaTk1jR2g0eFM2NHc1UlcwMUhld1IyMFRxVEZLWlR2WGhmemJKVGZYMWFKWVlEbHRVanpmSV9CMHA1NXFuWXlJU2tKUXhqSFoxa29HRVI1RXpQN1lhU0J3aFNZNUNqTmhnM1FCZTBjaC1oTnhZd2V0MUE5YkhDNHRPSDJFVEpka1pUMk9BQjVsZU8waHhhbGFZVkJ3eUJEdUtITzM1cVQ1X051VUtJd2xRMTE4bFFBeFVPem9mbEl3SGkteU83VE1CUVh2eWFGb0RFUnJ0cUpNN2JyRm5ia2RDNEtkNHB0QWtUem9mR3NaVHB4eEVKSWlxakxMRUhwOXYzTms3dXFnZUxGV0RQamZDbEFuWHhzUFBaTlV5Uk1iYnZGaWttNElrQzY1R28yWm5wOUFpd1JsX0tSeU93RG9pZ2N3MXV1d3FLLVdJaGl0WGhVeXEtT2JZdURLRFFaZDhsOFIyZ2VQZkZWeUllTW1GRTk5RlRwVDN6b0dmb3hQRHZ2Y09iTzdiOGNqdU1zdlBWeFF5RjY?oc=5"
-  },
-  {
-   "held": [
-    "3443 創意"
-   ],
-   "title": "台股開盤百點震盪！「PCB大廠」連拉2漲停、健策點火亮燈 聯發科、創意、世芯ASIC全中刀",
-   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQdHhmRXJpZnpXUW9lR2xCaDAwejlaZzlpSEdMN0twdkstZFJBak1jdVBTWkxzUE1jQkM4SjJocF9hOGU1dm5zM2lvYWk1RXJZc1NNMGJTWE9GMzBGdFBlcDNyVHdsM29nNHJRY3RJVFBpQl9Fa1NLZHVRc1R2UnR0SzNMM2FOUDBvcnFNdjRJZldJUVBONk12X3lvRU0wZ1MxWURucGJHaXgwcS1namw4RWJaR2pVTndpWDlrYVlFeWt6MEIxVmlwdDNtck9lcUs2SmhxTG9hdDEzQjlwaHY2WVdOMjA5YUNnbnJnTWpqbTU1ZlRONl9icmlkZXV4ZVFUeUxGdmM0bjJUSVlvQ2hmZW45UVpINGQ2a0JXYzhiMzhGVzV3LWh2UlFmXzdoSlJXcWVRMk5vaVBPRng5RnpMRnl1b0psTDJSZ0NXM1loVVFrNGlGWG9yb1FPbGdxenJBTmFmeUF6cUx3LTZzWnY5MzVhOEZoZTJnZ3c?oc=5"
+   "title": "台股還在震、這15檔低點已墊高！南亞科、華通入列法人周買超各逾千張- 日報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iVU1jSmJOcTBuQ0xjVHo1ZFZEeW5feC1xc2loUWJta21Ta25CT3JVRENrNjRpTjllZl9xUWp2enFzZDFNMU1hN09NcGhDQWY2aFdEQkdybGpNc0tfWXdj?oc=5"
   }
  ],
- "held_mention_count": 4,
+ "held_mention_count": 7,
  "headlines": [
   {
-   "time": "11-27 21:20",
-   "title": "輝達最強晶片伺服器現身上海！背後牽出黃樂",
-   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%9C%80%E5%BC%B7%E6%99%B6%E7%89%87%E4%BC%BA%E6%9C%8D%E5%99%A8%E7%8F%BE%E8%BA%AB%E4%B8%8A%E6%B5%B7-%E8%83%8C%E5%BE%8C%E7%89%BD%E5%87%BA%E9%BB%83%E6%A8%82-132037235.html",
-   "publisher": "yahoo_intl",
+   "time": "11-28 21:25",
+   "title": "【美股週報】美股會反彈嗎？大盤還能彈一段，費半空間已用完",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWllGNjVYbkZTc3kxc2NSMjdNMjd1TlhuWXVKbGtLd1JDZ2FfMGM1WVppU2pzLUtXRFpKX0NqYlA0Q0dUQ05SM1E4OU5SZEp1OFJVT010aHJ5enNSTy1PRElPZzQwX0k?oc=5",
+   "publisher": "CMoney",
    "stocks": []
   },
   {
-   "time": "11-27 21:19",
-   "title": "黃仁勳風波是轉機 外媒點名輝達「2大利多」：現在值得買進",
-   "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%A2%A8%E6%B3%A2%E6%98%AF%E8%BD%89%E6%A9%9F-%E5%A4%96%E5%AA%92%E9%BB%9E%E5%90%8D%E8%BC%9D%E9%81%94-2%E5%A4%A7%E5%88%A9%E5%A4%9A-%E7%8F%BE%E5%9C%A8%E5%80%BC%E5%BE%97%E8%B2%B7%E9%80%B2-131900159.html",
-   "publisher": "yahoo_intl",
+   "time": "11-28 21:17",
+   "title": "兩年來最大銀行倒閉！First Citizens接管United Fidelity──存款45億美元、FDIC恐背負18.3億損失",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50aVdNekNPZlduMW5BQklIUlVVWUZFRUlBZUh6alZDdFk0MnRfRE9zNllsUGZPV1Y2blJvZDFvc3VrVmdWU2ZwWmNIcU1lSXNaOWdzWThEckJQaTBQZi1zNHZVbnB6U2c?oc=5",
+   "publisher": "CMoney",
    "stocks": []
   },
   {
-   "time": "11-27 21:18",
-   "title": "蘋果市值衝上5.2兆美元 股價年漲三成完勝納斯達克",
-   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNVEZxRWs5cm9uS1RTb19IM3VuVGdJc3p2TjJSMEw2LUlKN2JYU3hhbXB2YTlnRVBOUkg0d3doU2N3QmVSTXZwVDR0RjlQUnhhTTkxVlFza0dweUVrYnNkc0tCRUJVX0RKY2RUYnd2UWVZNkxEbUNJWnhYUlo4WHd4UEJ2UVdVbWdTMndzbUtGbHRJS3ZBaUN0NXpRVlhubEdCWGNVa1c0dHdFSGF1eTFNQUVhdXdIM0J0U3VaX0NnaW83aHZFNEZIWjZTZThvTWEwb2lPOEowZnJsc3dRYzV0TWFldjNRVnRFZVNFOGgxcUp3S2FDYUI1c0x3X0pXcXRfV3pvamVUWmg2NGREbWg2UE5zNUljSUEtUGZvSGNNQmxIblBGSEswRWdFVm1ucGtKRTB2bDRVeFFMTWFnOGoyZmJhVFdHZjk2Sk5pQzdBNVZXSFprYlExeFRjR28?oc=5",
-   "publisher": "Yahoo股市",
-   "stocks": []
-  },
-  {
-   "time": "11-27 21:09",
-   "title": "深化海洋永續合作 海大鴻海續約",
-   "link": "https://tw.news.yahoo.com/%E6%B7%B1%E5%8C%96%E6%B5%B7%E6%B4%8B%E6%B0%B8%E7%BA%8C%E5%90%88%E4%BD%9C-%E6%B5%B7%E5%A4%A7%E9%B4%BB%E6%B5%B7%E7%BA%8C%E7%B4%84-130954149.html",
+   "time": "11-28 21:15",
+   "title": "台股重返3.9萬點還沒到頂！分析師預告明年首季再創新高 8檔潛力股一次曝光",
+   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%87%8D%E8%BF%943-9%E8%90%AC%E9%BB%9E%E9%82%84%E6%B2%92%E5%88%B0%E9%A0%82-%E5%88%86%E6%9E%90%E5%B8%AB%E9%A0%90%E5%91%8A%E6%98%8E%E5%B9%B4%E9%A6%96%E5%AD%A3%E5%86%8D%E5%89%B5%E6%96%B0%E9%AB%98-8%E6%AA%94%E6%BD%9B%E5%8A%9B%E8%82%A1-%E6%AC%A1%E6%9B%9D%E5%85%89-131500255.html",
    "publisher": "yahoo_tw_market",
-   "stocks": [
-    "2317 鴻海"
-   ]
-  },
-  {
-   "time": "11-27 21:03",
-   "title": "AI 股反彈在望！摩根大通：崩跌走勢大致結束 但2027面臨更糟跌勢",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyc0Y1dUxBbi1PdlBPLUlJZVc2dHhMaVh2UWJ3NFk4ODBIOC12Z2dObFlESVJBWFBBSnhjVjVXaE9Xd1dWRG9US0ttM0Zab3ZKaXgzWE5ZX0hvSmNP0gFiQVVfeXFMUC16UEViX1J0cW0wWEtlbUNtRzRveW4yWGFqR3RvX2FRT3lTU2Q4d0RocDh4amxJV1djVXVOX1p3NkdWd0VGNHFlNHNSWkpYM2FKZkhGcmFUcXdZN2VoWG0tTWc?oc=5",
-   "publisher": "經濟日報",
    "stocks": []
   },
   {
-   "time": "11-27 21:00",
-   "title": "記憶體股價仍弱勢？「DRAM雙雄」卻齊收紅、三大法人掃入逾1.2萬張投入7億元補貨華邦電6787張",
-   "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOZ1kwQ3dmTS1vU1ZJRDZBQ3JBeTRUekNTcW5iVnByS2p6bUtieGpTSzQ0Z3JIMmlzWlhSRWUyM0JtVWF0TkJBSnRaYngyTmh2c01RM0lBeXhTbnB3SWtIM2hjWUtVelBydnZidTlOUV9JSVFwNXhFN1Z3dHRfTVZFY3U5dm9HbTh6Z0VOOTRNMmFvbnJEMTJSQWRQX0FzNjVlREw2UFhUX01qcjhyWC1JVEYwVEV1dUJVMVd5YWpYVkhYUTJHZGdUbURLQjlfNlhIdVJBMWRIVzhvZjZLdTRpNzZDbDBaOXFzMmJlZ0dITlFyQ1VhTV9sMHZ3X0VHVWhRRS1wLURHU042UTdvZzJWMDM0eDdBc05tMHhGdGcwcUtEY0E2dVNVVkZ6YjJldV85N1lQOFRlcTZ1TVFLSmpaUW1XeGJRcjd2SE13cnREY3dOLW1kWDd6RjBwcnJHMXJmeFJKS21GX21kMXJHUk5YcDJxRFhjWTBsajdjag?oc=5",
+   "time": "11-28 21:13",
+   "title": "泰山及福壽轉投資中聯油脂處大幅虧損、生產線仍停工 決撤銷公發",
+   "link": "https://news.cnyes.com/news/id/6674575",
+   "publisher": "鉅亨網",
+   "stocks": [
+    "1218 泰山",
+    "1219 福壽",
+    "1225 福懋油"
+   ]
+  },
+  {
+   "time": "11-28 21:10",
+   "title": "【宏觀週報】台股能跟著美股反彈嗎？加權看什麼位置，櫃買呢？-阮慕驊",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSHZGU0NvNUxDeFZKX25iZ2x3eGhpT1ZXaVNzVlJOblpzakpYUXhTWkhYdVZ5T3JjUU9kSlNGVmZUeXd4SGxURDZucTNtWFZ5MnM3TkxYM2kwV3dJMGdrLWpKc1R0aUJmbTAzQW51b1l1RWJmTU1RTS04S2poeEY0NlJGUQ?oc=5",
+   "publisher": "CMoney投資網誌",
+   "stocks": [
+    "6568 宏觀"
+   ]
+  },
+  {
+   "time": "11-28 21:10",
+   "title": "輝達股價面臨劇烈波動！黃仁勳將出席國會聽證、Dan Ives：全世界都在關注",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94WWlXcHZ4WU5HNENISFU4bWhEelRiZlR0MWRwczlodl8tMi1RVkplODRRUG8wRG4wekdqcVlubU13alZkdmgwSzREb19ob2c?oc=5",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "11-28 20:40",
+   "title": "千金股、股王都被盯上！證交所、櫃買中心公布24檔注意股",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPZFYyNlY1LU1MbWZ1VXhyd2NfRS1SbE1fNm1Jb3ZYYmdRaTdQMW1ZdlRYd0d1bFc0U3o0aWxDMjJFTkVnbnBVclUwZFFPZHR1enVKblVJSWsxU1d3SkctejN2UTdES2p5Mzdpd2M0SV9LRlBfek0tVXM3UlhFWnJsOVRIWHdMTXpueW1nOUVhaW82NlRKeGxtWjVucmI1MkVBX3BuYUVnVUcwY1pQdG5jWHJaZ0kwdEU3QndkaVFfOG0yVWtBUkp4RTJDb3Ztd1R5a1hJWUUwLXJOMlpsVWlQcEtQYUdWdVRLWlNEM2JKaXFYWFp1UDhJaDRXbWdMcUlvUnBjZVVFdFFUOVc4M2RCdVlIeHVQMDFyUEhPblJ6NDZsb2QxT1A5THFYWjduRVRaQW9PLWpacTJ6OEtNRnVCc2dBeGwzYVZYdlBHVXF0eGFnbm9vdFZuaUJzY2tZTWlQcFpJaXByRTg2dw?oc=5",
    "publisher": "Yahoo股市",
+   "stocks": []
+  },
+  {
+   "time": "11-28 20:30",
+   "title": "台達電跌破千、萬金股慘遭腰斬！基本面失靈真相曝光？老先覺杜金龍：股價領先4個月，長多只剩這3檔資優生！",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oYml0SjIxUlpPOHRzSUhXLW9EazNyZjJPM2hOcXVfWjFBR3ZYSDAzRGhsQmdXSF9jcUN1a1Z4UjNwckJvTjRCclNCVDc5OGc?oc=5",
+   "publisher": "鉅亨網",
    "stocks": [
-    "2344 華邦電"
+    "2308 台達電"
    ]
-  },
-  {
-   "time": "11-27 20:52",
-   "title": "AI概念股回神美股期指勁揚全球股市大反彈| 民視新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HYWJJRTFBbTBESXB4VTh4dWxRVFBwNXpzaXJ5NUM1LUxmV3Z1N3FUOWU5TnJWa2ZfS0MyM2JLamVrVUFrWXY2UVdlMk0wR0VTLWFzNGJR?oc=5",
-   "publisher": "LINE TODAY",
-   "stocks": []
-  },
-  {
-   "time": "11-27 20:47",
-   "title": "經歷了一個動盪的月份後，受人工智能板塊反彈提振，美股期貨上漲，美債小幅下跌",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LdVhGaWRUR2Uwd3hFdWhCeHcxY2JaNmhYY0hhSGRDWXNWazFzUmU3Z25IN2Q2NjVtSHgwQTF1bFFzYVB6Rm9KWlFJSnRlMHdxYllTMFZpS09KYm41UklRYm9aTFllekxKMkRnSzlNVVZUZ3B4YkYw?oc=5",
-   "publisher": "TradingView",
-   "stocks": []
   }
  ],
  "sources": {
   "yahoo_tw_market": "ok (50)",
   "yahoo_intl": "ok (50)",
-  "gnews_tw": "ok (100)",
+  "gnews_tw": "ok (99)",
   "gnews_us": "ok (100)",
   "cnyes_tw_stock": "ok (30)",
   "cnyes_us_stock": "ok (30)"
