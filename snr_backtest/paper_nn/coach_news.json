@@ -1,170 +1,198 @@
 {
  "source": "rss_live",
- "as_of": "2026-11-29 21:30:06+08:00",
+ "as_of": "2026-11-30 21:30:07+08:00",
  "window_hours": 24,
- "news_count": 243,
+ "news_count": 232,
  "hot_keywords": [
   {
-   "keyword": "輝達",
-   "count": 38
-  },
-  {
    "keyword": "AI",
-   "count": 37
+   "count": 68
   },
   {
    "keyword": "半導體",
-   "count": 17
+   "count": 27
+  },
+  {
+   "keyword": "輝達",
+   "count": 27
   },
   {
    "keyword": "Fed/利率",
-   "count": 9
+   "count": 12
+  },
+  {
+   "keyword": "匯率",
+   "count": 8
+  },
+  {
+   "keyword": "伺服器",
+   "count": 8
   },
   {
    "keyword": "關稅/貿易",
    "count": 6
   },
   {
-   "keyword": "伺服器",
-   "count": 4
-  },
-  {
    "keyword": "記憶體",
+   "count": 6
+  },
+  {
+   "keyword": "金融",
    "count": 4
   },
   {
-   "keyword": "AI伺服器",
+   "keyword": "光通訊",
    "count": 3
-  },
-  {
-   "keyword": "PCB/載板",
-   "count": 3
-  },
-  {
-   "keyword": "機器人",
-   "count": 2
   }
  ],
  "hot_stocks": [
   {
-   "code": "4743",
-   "name": "合一",
-   "count": 21
-  },
-  {
    "code": "2330",
    "name": "台積電",
-   "count": 20
+   "count": 18
   },
   {
-   "code": "3017",
-   "name": "奇鋐",
-   "count": 2
+   "code": "4743",
+   "name": "合一",
+   "count": 8
   },
   {
-   "code": "2412",
-   "name": "中華電",
-   "count": 2
+   "code": "2891",
+   "name": "中信金",
+   "count": 5
   },
   {
-   "code": "1560",
-   "name": "中砂",
-   "count": 2
+   "code": "2376",
+   "name": "技嘉",
+   "count": 5
   },
   {
-   "code": "2368",
-   "name": "金像電",
-   "count": 2
-  },
-  {
-   "code": "3037",
-   "name": "欣興",
-   "count": 1
-  },
-  {
-   "code": "2646",
-   "name": "星宇航空",
-   "count": 1
+   "code": "5880",
+   "name": "合庫金",
+   "count": 5
   },
   {
    "code": "2317",
    "name": "鴻海",
-   "count": 1
+   "count": 4
   },
   {
-   "code": "3095",
-   "name": "及成",
-   "count": 1
+   "code": "1303",
+   "name": "南亞",
+   "count": 3
+  },
+  {
+   "code": "2454",
+   "name": "聯發科",
+   "count": 3
+  },
+  {
+   "code": "2605",
+   "name": "新興",
+   "count": 2
+  },
+  {
+   "code": "2540",
+   "name": "愛山林",
+   "count": 2
   }
  ],
- "held_mentions": [],
- "held_mention_count": 0,
+ "held_mentions": [
+  {
+   "held": [
+    "1303 南亞"
+   ],
+   "title": "德麥前3季EPS達17.52元 以大馬爲戰略中心加速東南亞市場布局",
+   "link": "https://news.cnyes.com/news/id/6675714"
+  },
+  {
+   "held": [
+    "1303 南亞"
+   ],
+   "title": "台股狂飆1811點！史上第四大漲點 法人看好4大族群",
+   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%8B%82%E9%A3%861811%E9%BB%9E-%E5%8F%B2%E4%B8%8A%E7%AC%AC%E5%9B%9B%E5%A4%A7%E6%BC%B2%E9%BB%9E-%E6%B3%95%E4%BA%BA%E7%9C%8B%E5%A5%BD4%E5%A4%A7%E6%97%8F%E7%BE%A4-095100818.html"
+  },
+  {
+   "held": [
+    "1303 南亞"
+   ],
+   "title": "深化東南亞布局！上銀馬來西亞新據點成立 AI晶片測試設備2027年出貨",
+   "link": "https://news.cnyes.com/news/id/6675666"
+  },
+  {
+   "held": [
+    "7856 漢測"
+   ],
+   "title": "【台股11月風雲榜】昔日抽籤大紅包漢測慘賠164萬元最兇！台燿也賠逾46萬元 上櫃20大衰股出爐",
+   "link": "https://tw.stock.yahoo.com/news/%E3%80%90%E5%8F%B0%E8%82%A111%E6%9C%88%E9%A2%A8%E9%9B%B2%E6%A6%9C%E3%80%91%E6%98%94%E6%97%A5%E6%8A%BD%E7%B1%A4%E5%A4%A7%E7%B4%85%E5%8C%85%E6%BC%A2%E6%B8%AC%E6%85%98%E8%B3%A0164%E8%90%AC%E5%85%83%E6%9C%80%E5%85%87%EF%BC%81%E5%8F%B0%E7%87%BF%E4%B9%9F%E8%B3%A0%E9%80%BE46%E8%90%AC%E5%85%83-%E4%B8%8A%E6%AB%8320%E5%A4%A7%E8%A1%B0%E8%82%A1%E5%87%BA%E7%88%90-064240149.html"
+  }
+ ],
+ "held_mention_count": 4,
  "headlines": [
   {
-   "time": "11-29 21:21",
-   "title": "台股12月吹響反攻號角？專家提醒觀察4指標 點名22檔強股",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A112%E6%9C%88%E5%90%B9%E9%9F%BF%E5%8F%8D%E6%94%BB%E8%99%9F%E8%A7%92-%E5%B0%88%E5%AE%B6%E6%8F%90%E9%86%92%E8%A7%80%E5%AF%9F4%E6%8C%87%E6%A8%99-%E9%BB%9E%E5%90%8D22%E6%AA%94%E5%BC%B7%E8%82%A1-132148691.html",
-   "publisher": "yahoo_tw_market",
+   "time": "11-30 21:23",
+   "title": "小型核電的電，到底什麼時候才送得出來？",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85QXpsZ0hTSlhFVDdJZ0Y0RzV6MnlKOG1NX1h6UG1KQ2NURTFkU2RSbGVrc2tzY2ZHT3d3TDhoUDlCa1JTdHVDZg?oc=5",
+   "publisher": "鉅亨號",
+   "stocks": []
+  },
+  {
+   "time": "11-30 21:22",
+   "title": "德意志銀行 200 年創新研究：AI 股占美股前百大仍近三成，已觸發三項歷史見頂訊號",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMTZuODJZbWtJT1JoZWtzM09XNjl4LV9RMjdqTzBiZ0stUXFRcnp5Sy1fejZYZlg1cUlfYUNZekdEMzRGcUQxTGNIY3dIbmlWaWw4Zlo0N3RuX3pQNUhjOVlQMzBvWnBUZVkxWjZXYjlzcEtjMWIwai0zbWc4VXh6YUk0aVpucWIyRzBv?oc=5",
+   "publisher": "動區動趨",
+   "stocks": []
+  },
+  {
+   "time": "11-30 21:18",
+   "title": "AI從雲端走向實體 台新009837卡位日本機器人供應鏈商機",
+   "link": "https://news.cnyes.com/news/id/6676112",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "11-30 21:18",
+   "title": "股指期貨上升市場等待最新勞動市場數據美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaWFJZkwyR2JxZ2FJQ3QweWVmQzUxTUY4Z0dwcWc5b3NtN2JIRWhXOXZBV3hXMnh3N3pCY3A4ZWo1VnVSRFFEY2VSYzNMRUw5MXJQbXZhS2llUVlsc3pQY3RmaFM0UHZwdGdYVlpHMnBpMm9ZSzlxZm5tSXBBdExmSFlJWFpGc0JNOUlZ?oc=5",
+   "publisher": "AAstocks",
+   "stocks": []
+  },
+  {
+   "time": "11-30 21:15",
+   "title": "【美股盤前】AI需求退燒？Anthropic傳退租算力 SpaceX降價求租",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-ai%E9%9C%80%E6%B1%82%E9%80%80%E7%87%92-anthropic%E5%82%B3%E9%80%80%E7%A7%9F%E7%AE%97%E5%8A%9B-spacex%E9%99%8D%E5%83%B9%E6%B1%82%E7%A7%9F-131500107.html",
+   "publisher": "yahoo_intl",
+   "stocks": []
+  },
+  {
+   "time": "11-30 21:08",
+   "title": "〈中信金法說〉AI重點筆記 2026/11/30",
+   "link": "https://news.cnyes.com/news/id/6676111",
+   "publisher": "鉅亨網",
    "stocks": [
-    "3017 奇鋐",
-    "3037 欣興"
+    "2891 中信金"
    ]
   },
   {
-   "time": "11-29 21:10",
-   "title": "德州急恢復1800項數據中心審批！SpaceX 240億美元設施獲准、新州長上任恐祭停建令",
-   "link": "https://news.cnyes.com/news/id/6674766",
-   "publisher": "鉅亨網",
+   "time": "11-30 21:05",
+   "title": "摩根士丹利定調美股調整終結：標普500看8700點，半導體與高貝塔股迎反彈視窗",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yWHBTdGR0b1d3RThJYUdTYjlnbG4yMjFpYk4zb2tYT1RBTXhNMDdNWW5fQ0Z3bnVXOUZ6aTdKM2NWeUZKWWtUcE9CS3kwLXlIZEEzWURHMHlZRlIxZlpobkhScFVRY1dLbzNPbEhEaFNNZnlfYkI3cGVn?oc=5",
+   "publisher": "BigGo 財經",
    "stocks": []
   },
   {
-   "time": "11-29 21:03",
-   "title": "6600億急凍量就是表態前夕?明天台股生殺大權落在他身上!",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VcW53ODlkWmM0MExvT01kRGxyZk15UjFsaE9mR2tVendMY3N3dUVSelhQa0lJS3V4d1N5b3NRR1o3R0tMcW9mb0NqLTY?oc=5",
-   "publisher": "聚財網",
-   "stocks": []
-  },
-  {
-   "time": "11-29 21:00",
-   "title": "美股一週展望｜標普單週漲5.6%後迎兩道考驗非農牽動升息預期，黃仁勳赴國會作證",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vVF9OeU5EU2Y1ZnpnLWNzWE9QWC1rR2pYNFAxZjNfYTlzNG1IRzhMUjdDMTc5RW5uN0xjc2tFeWFQY1AwZlRMSVY2c0RBQUk?oc=5",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "11-29 21:00",
-   "title": "Geleximco攜奇瑞切入越南半導體封測興安新廠拚2028年投產",
-   "link": "https://news.cnyes.com/news/id/6674916",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "11-29 21:00",
-   "title": "斗山高階CCL擴產獲5,300億韓元貸款南韓三座工廠與研發中心納入",
-   "link": "https://news.cnyes.com/news/id/6674915",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "11-29 20:37",
-   "title": "AI大廠帕蘭提爾內部人交易引關注！董事長砸1.22億美元買股，執行長卻賣股？美股內部人交易週報",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81cFZfT0V3SUNBdUc5UW95YlNkRkgwOFgtaFpqMUFZdVpkdkZ0bWx0YkRRT1A1eWNDdmsteVFDTWJWTFJKTkRIel9LS1A?oc=5",
-   "publisher": "聚財網",
-   "stocks": []
-  },
-  {
-   "time": "11-29 20:22",
-   "title": "台股反彈行情延續 法人點名輝達、矽光子、資安三大概念股 | 市場焦點 | 證券",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vU3JmcFl0RzlpZWREVlZtWWRvZVVnbW1SVHl1ZXBSNElnb0cwNmx0aThQS2p3clZfWFhVUVZMWEpJMmpoVWoyUURZMnhEb2RqMTl1OUhCRS1mdw?oc=5",
-   "publisher": "經濟日報",
+   "time": "11-30 21:05",
+   "title": "摩根大通：對沖基金資金回流，但四項指標仍未確認美股可持續反彈",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EdEpkZng2TTJ6UGx5ZEx5ZG9fMlZHdWtSUmZpbmVsODU5WlVOWmFlZDJ1MEpTTkFJQ1YtNGl2LS1mWk1FMmlOamZFdUhXSGszekpFbHJIX1pzcUJ2VzRZbDdqRXVTSFl4X0xqYUU0cG9HZXVnRFlHUWJR?oc=5",
+   "publisher": "BigGo 財經",
    "stocks": []
   }
  ],
  "sources": {
   "yahoo_tw_market": "ok (50)",
   "yahoo_intl": "ok (50)",
-  "gnews_tw": "ok (100)",
-  "gnews_us": "ok (82)",
+  "gnews_tw": "ok (0)",
+  "gnews_us": "ok (100)",
   "cnyes_tw_stock": "ok (30)",
   "cnyes_us_stock": "ok (30)"
  },
