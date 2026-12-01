@@ -450,9 +450,10 @@ class TestNoOpenNoFill(ComboTestBase):
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
              patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 11, 18, 9, 0, tzinfo=TZ)), \
              patch.object(self.nn_paper, "fetch_open", return_value=None), \
+             patch.object(self.nn_paper, "fetch_opens", side_effect=AssertionError("network")), \
              patch.object(self.nn_paper, "fetch_closes", return_value={}), \
              patch.object(self.nn_paper.tw_calendar, "is_trading_day", return_value=True), \
-             patch.object(self.nn_paper, "latest_target", return_value=("2026-11", [])), \
+             patch.object(self.nn_paper, "latest_target", return_value=None), \
              patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
@@ -621,9 +622,10 @@ class TestPositionNextDay(ComboTestBase):
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
              patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 11, 17, 9, 0, tzinfo=TZ)), \
              patch.object(self.nn_paper, "fetch_open", return_value=open_px), \
+             patch.object(self.nn_paper, "fetch_opens", side_effect=AssertionError("network")), \
              patch.object(self.nn_paper, "fetch_closes", return_value={}), \
              patch.object(self.nn_paper.tw_calendar, "is_trading_day", side_effect=lambda d: d.weekday() < 5), \
-             patch.object(self.nn_paper, "latest_target", return_value=("2026-11", [])), \
+             patch.object(self.nn_paper, "latest_target", return_value=None), \
              patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
@@ -645,9 +647,10 @@ class TestPositionNextDay(ComboTestBase):
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
              patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 11, 17, 9, 0, tzinfo=TZ)), \
              patch.object(self.nn_paper, "fetch_open", return_value=100.0), \
+             patch.object(self.nn_paper, "fetch_opens", side_effect=AssertionError("network")), \
              patch.object(self.nn_paper, "fetch_closes", return_value={}), \
              patch.object(self.nn_paper.tw_calendar, "is_trading_day", return_value=True), \
-             patch.object(self.nn_paper, "latest_target", return_value=("2026-11", [])), \
+             patch.object(self.nn_paper, "latest_target", return_value=None), \
              patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
@@ -677,9 +680,10 @@ class TestSellTaxPath(ComboTestBase):
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
              patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 11, 17, 9, 0, tzinfo=TZ)), \
              patch.object(self.nn_paper, "fetch_open", return_value=open_px), \
+             patch.object(self.nn_paper, "fetch_opens", side_effect=AssertionError("network")), \
              patch.object(self.nn_paper, "fetch_closes", return_value={}), \
              patch.object(self.nn_paper.tw_calendar, "is_trading_day", side_effect=lambda d: d.weekday() < 5), \
-             patch.object(self.nn_paper, "latest_target", return_value=("2026-11", [])), \
+             patch.object(self.nn_paper, "latest_target", return_value=None), \
              patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))

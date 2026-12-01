@@ -381,9 +381,15 @@ class TestNNAndA1SameBatch(TimingTestBase):
         (self.paper / "a1_signal.json").write_text(json.dumps(sig), encoding="utf-8")
         rows = [{"code": "2330", "weight": 1.0, "close": 100.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
         self._write_target(mon, rows)
+        api = MagicMock()
+        def _stock(code):
+            m = MagicMock()
+            m.code = code
+            return m
+        api.Contracts.Stocks.__getitem__.side_effect = _stock
         with patch.object(self.sim_trader, "_today", return_value=fixed), \
              patch.object(self.sim_trader, "now_dt", return_value=datetime(2026, 12, 1, 9, 5, tzinfo=TZ)), \
-             patch.object(self.sim_trader, "login", return_value=MagicMock()), \
+             patch.object(self.sim_trader, "login", return_value=api), \
              patch.object(self.sim_trader, "safe_place") as mplace, \
              patch.object(self.sim_trader, "make_order", return_value=MagicMock()), \
              patch.object(self.sim_trader, "positions", return_value={}), \
@@ -678,6 +684,23 @@ class TestFetchOpensYFinance(TimingTestBase):
         arrays = [["Open", "High", "Low", "Close", "Volume"],
                   ["2330.TW", "2330.TW", "2330.TW", "2330.TW", "2330.TW"]]
         cols = pd.MultiIndex.from_arrays(arrays, names=["Price", "Ticker"])
+        data = [[123.45, 124.0, 122.0, 123.0, 1000]]
+        df = pd.DataFrame(data, index=idx, columns=cols)
+        with patch.dict(sys.modules, {"yfinance": MagicMock()}), \
+             patch("yfinance.download", return_value=df), \
+             patch.object(self.nn_paper, "quotes", None):
+            out = self.nn_paper.fetch_opens(["2330"], day)
+        self.assertEqual(out.get("2330"), 123.45)
+
+    def test_fetch_opens_single_ticker_multiindex_ticker_price(self):
+        """單檔 Ticker × Price 兩層欄位（group_by="ticker" 實際結構），能正確取當天 Open。"""
+        import pandas as pd
+        day = "2026-12-01"
+        idx = pd.DatetimeIndex([pd.Timestamp(day)])
+        # Ticker 在第一層，Price 在第二層
+        arrays = [["2330.TW", "2330.TW", "2330.TW", "2330.TW", "2330.TW"],
+                  ["Open", "High", "Low", "Close", "Volume"]]
+        cols = pd.MultiIndex.from_arrays(arrays, names=["Ticker", "Price"])
         data = [[123.45, 124.0, 122.0, 123.0, 1000]]
         df = pd.DataFrame(data, index=idx, columns=cols)
         with patch.dict(sys.modules, {"yfinance": MagicMock()}), \
