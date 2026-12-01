@@ -1,20 +1,20 @@
 {
  "source": "rss_live",
- "as_of": "2026-11-17 21:30:55+08:00",
+ "as_of": "2026-11-30 21:30:07+08:00",
  "window_hours": 24,
- "news_count": 325,
+ "news_count": 232,
  "hot_keywords": [
   {
-   "keyword": "輝達",
-   "count": 91
-  },
-  {
    "keyword": "AI",
-   "count": 71
+   "count": 68
   },
   {
    "keyword": "半導體",
-   "count": 40
+   "count": 27
+  },
+  {
+   "keyword": "輝達",
+   "count": 27
   },
   {
    "keyword": "Fed/利率",
@@ -22,26 +22,26 @@
   },
   {
    "keyword": "匯率",
-   "count": 7
+   "count": 8
   },
   {
-   "keyword": "PCB/載板",
-   "count": 5
+   "keyword": "伺服器",
+   "count": 8
   },
   {
-   "keyword": "電動車",
-   "count": 4
+   "keyword": "關稅/貿易",
+   "count": 6
+  },
+  {
+   "keyword": "記憶體",
+   "count": 6
   },
   {
    "keyword": "金融",
    "count": 4
   },
   {
-   "keyword": "AI伺服器",
-   "count": 3
-  },
-  {
-   "keyword": "伺服器",
+   "keyword": "光通訊",
    "count": 3
   }
  ],
@@ -49,160 +49,152 @@
   {
    "code": "2330",
    "name": "台積電",
-   "count": 25
+   "count": 18
+  },
+  {
+   "code": "4743",
+   "name": "合一",
+   "count": 8
+  },
+  {
+   "code": "2891",
+   "name": "中信金",
+   "count": 5
+  },
+  {
+   "code": "2376",
+   "name": "技嘉",
+   "count": 5
+  },
+  {
+   "code": "5880",
+   "name": "合庫金",
+   "count": 5
   },
   {
    "code": "2317",
    "name": "鴻海",
-   "count": 9
+   "count": 4
+  },
+  {
+   "code": "1303",
+   "name": "南亞",
+   "count": 3
   },
   {
    "code": "2454",
    "name": "聯發科",
-   "count": 6
-  },
-  {
-   "code": "4938",
-   "name": "和碩",
-   "count": 6
-  },
-  {
-   "code": "2496",
-   "name": "卓越",
-   "count": 5
-  },
-  {
-   "code": "3653",
-   "name": "健策",
-   "count": 4
-  },
-  {
-   "code": "6187",
-   "name": "萬潤",
    "count": 3
   },
   {
-   "code": "2404",
-   "name": "漢唐",
-   "count": 3
+   "code": "2605",
+   "name": "新興",
+   "count": 2
   },
   {
-   "code": "3189",
-   "name": "景碩",
-   "count": 3
-  },
-  {
-   "code": "5274",
-   "name": "信驊",
-   "count": 3
+   "code": "2540",
+   "name": "愛山林",
+   "count": 2
   }
  ],
  "held_mentions": [
   {
    "held": [
-    "2408 南亞科"
+    "1303 南亞"
    ],
-   "title": "00894成分股換血30檔！「玻纖布廠」、南亞科、國巨等強勢入列 台達電、聯發科等龍頭則遭踢出",
-   "link": "https://tw.stock.yahoo.com/news/00894%E6%88%90%E5%88%86%E8%82%A1%E6%8F%9B%E8%A1%8030%E6%AA%94-%E7%8E%BB%E7%BA%96%E5%B8%83%E5%BB%A0-%E5%8D%97%E4%BA%9E%E7%A7%91-%E5%9C%8B%E5%B7%A8%E7%AD%89%E5%BC%B7%E5%8B%A2%E5%85%A5%E5%88%97-%E5%8F%B0%E9%81%94%E9%9B%BB-103000050.html"
+   "title": "德麥前3季EPS達17.52元 以大馬爲戰略中心加速東南亞市場布局",
+   "link": "https://news.cnyes.com/news/id/6675714"
   },
   {
    "held": [
-    "3189 景碩"
+    "1303 南亞"
    ],
-   "title": "鉅亨速報 - Factset 最新調查：景碩(3189-TW)EPS預估上修至13.88元，預估目標價為1310元",
-   "link": "https://news.cnyes.com/news/id/6665256"
+   "title": "台股狂飆1811點！史上第四大漲點 法人看好4大族群",
+   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%8B%82%E9%A3%861811%E9%BB%9E-%E5%8F%B2%E4%B8%8A%E7%AC%AC%E5%9B%9B%E5%A4%A7%E6%BC%B2%E9%BB%9E-%E6%B3%95%E4%BA%BA%E7%9C%8B%E5%A5%BD4%E5%A4%A7%E6%97%8F%E7%BE%A4-095100818.html"
   },
   {
    "held": [
-    "2408 南亞科"
+    "1303 南亞"
    ],
-   "title": "5檔ETF換股！00940「10進10出」 刪英業達、聯發科增南亞科",
-   "link": "https://tw.stock.yahoo.com/news/5%E6%AA%94etf%E6%8F%9B%E8%82%A1%EF%BC%8100940%E3%80%8C10%E9%80%B210%E5%87%BA%E3%80%8D-%E5%88%AA%E8%8B%B1%E6%A5%AD%E9%81%94%E3%80%81%E8%81%AF%E7%99%BC%E7%A7%91%E5%A2%9E%E5%8D%97%E4%BA%9E%E7%A7%91-092511942.html"
+   "title": "深化東南亞布局！上銀馬來西亞新據點成立 AI晶片測試設備2027年出貨",
+   "link": "https://news.cnyes.com/news/id/6675666"
   },
   {
    "held": [
-    "3189 景碩"
+    "7856 漢測"
    ],
-   "title": "台股收跌947點 輝達概念股慘綠 欣興、景碩跌停",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNSkd3c3RXd1Q5Q3FCQjFDX0JxcU9IeWNJeHlSTWExREt5SW5mNGpXTjk4akJYQzZ1cjVfdTFJUzg2TlVMUFRxZHpGenp5ZEs5MEVKSzRaTVY1RWFzU1R3cUFYNWMtaW1KNlloelBWTXJ0WWo3UGNwVThCajBtdEdEbXoxVUNGZzhsY0RvQlJZamswaWxQa3dabTJ1SnA3MVlKNEdncXhrZHh5alBZcHBHN2U4bFlkTzJPeHh2aElpdHhVbE5qS2lBS2tHNHNaM0hfdTJkNko2eVEyalAzMm9vWDJhNExrbDgwVnBQZElaWmdkTUpjaFZocFFzaDV3OTh4ZFMya3ZQd3NFRDZ6clFlRHZvUDNmdE9GNVhxUlQyejd6X19NWGl6QTQ5UkJISTNhcEJFRlBTZ1FIRlU?oc=5"
-  },
-  {
-   "held": [
-    "3189 景碩",
-    "3443 創意"
-   ],
-   "title": "台股繼續崩！開盤23檔墜跌停ABF景碩、水冷健策、ASIC創意全中招「這檔目標價喊到9字頭」一樣沒救",
-   "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxPME1GRnZjUndONVQyRjhob1FYWkNsc3ZUQ2otV0Y0WE5NSThqS2RSemNrVVpXREh0dVF5aHhFNy1VREstMi11Tkh3SU5ZeXl1cUlEVFhTV0dZZUx6MFA5em83Ym9WNXVvcjA5Ny05bUJIakZvZkdKWWVrM0doeEgwa01yT3BsakhsY1FGRGZtUXhUZUNNVUhGY1lHcDBJX0hFRE5JeTQ0bVBlaHFTRnBEb2JvRW1VdVUzcXZDTUZUbTlVYzZsQmc5Y3VJMGRhTlBtdm1JQmhHd2dDTUZoT3dvTkh1dTlrNlRTb3lvTXJxcGFLdjlsLVFnNUtEWFI3TDhtOXZoalUyc1g0cl9ybGthbU9nblpiSWY3RVYxN1B1aG9mYVlXUkRFalFCQUN1bi1JNjRvZXBvSHFTS2FPRnhXWklDMW1YbFJpd21OM1d6cjdScnNDby1qMDZPMkJmNHppY1N3dVQyWUhYdXBWTkctdm4xOFltTE43UjdfT3BHWkhJZlZ2dWRnNmpzb2oxdXZTZXRUdVEtZHY4YkpTZmRCTk91MF92dUVLSHAzVDJmS0pEa2NYUk4zX3ljeVNLRjcwSE53Yk9mTklyZzE0MzBCQ2dtVldHRXZzeloyYm9UemxtUQ?oc=5"
+   "title": "【台股11月風雲榜】昔日抽籤大紅包漢測慘賠164萬元最兇！台燿也賠逾46萬元 上櫃20大衰股出爐",
+   "link": "https://tw.stock.yahoo.com/news/%E3%80%90%E5%8F%B0%E8%82%A111%E6%9C%88%E9%A2%A8%E9%9B%B2%E6%A6%9C%E3%80%91%E6%98%94%E6%97%A5%E6%8A%BD%E7%B1%A4%E5%A4%A7%E7%B4%85%E5%8C%85%E6%BC%A2%E6%B8%AC%E6%85%98%E8%B3%A0164%E8%90%AC%E5%85%83%E6%9C%80%E5%85%87%EF%BC%81%E5%8F%B0%E7%87%BF%E4%B9%9F%E8%B3%A0%E9%80%BE46%E8%90%AC%E5%85%83-%E4%B8%8A%E6%AB%8320%E5%A4%A7%E8%A1%B0%E8%82%A1%E5%87%BA%E7%88%90-064240149.html"
   }
  ],
- "held_mention_count": 5,
+ "held_mention_count": 4,
  "headlines": [
   {
-   "time": "11-17 21:24",
-   "title": "台股再挫947點守40K 股王跌破萬元",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%86%8D%E6%8C%AB947%E9%BB%9E%E5%AE%8840k-%E8%82%A1%E7%8E%8B%E8%B7%8C%E7%A0%B4%E8%90%AC%E5%85%83-132405193.html",
-   "publisher": "yahoo_tw_market",
+   "time": "11-30 21:23",
+   "title": "小型核電的電，到底什麼時候才送得出來？",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85QXpsZ0hTSlhFVDdJZ0Y0RzV6MnlKOG1NX1h6UG1KQ2NURTFkU2RSbGVrc2tzY2ZHT3d3TDhoUDlCa1JTdHVDZg?oc=5",
+   "publisher": "鉅亨號",
    "stocks": []
   },
   {
-   "time": "11-17 21:19",
-   "title": "輝達內部早有預感？外媒爆他3度「拒絕和黃仁勳」見面",
-   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%85%A7%E9%83%A8%E6%97%A9%E6%9C%89%E9%A0%90%E6%84%9F-%E5%A4%96%E5%AA%92%E7%88%86%E4%BB%963%E5%BA%A6-%E6%8B%92%E7%B5%95%E5%92%8C%E9%BB%83%E4%BB%81%E5%8B%B3-%E8%A6%8B%E9%9D%A2-131900610.html",
-   "publisher": "yahoo_intl",
+   "time": "11-30 21:22",
+   "title": "德意志銀行 200 年創新研究：AI 股占美股前百大仍近三成，已觸發三項歷史見頂訊號",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMTZuODJZbWtJT1JoZWtzM09XNjl4LV9RMjdqTzBiZ0stUXFRcnp5Sy1fejZYZlg1cUlfYUNZekdEMzRGcUQxTGNIY3dIbmlWaWw4Zlo0N3RuX3pQNUhjOVlQMzBvWnBUZVkxWjZXYjlzcEtjMWIwai0zbWc4VXh6YUk0aVpucWIyRzBv?oc=5",
+   "publisher": "動區動趨",
    "stocks": []
   },
   {
-   "time": "11-17 21:16",
-   "title": "輝達主管留才 籲黃仁勳回鍋",
-   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E4%B8%BB%E7%AE%A1%E7%95%99%E6%89%8D-%E7%B1%B2%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9B%9E%E9%8D%8B-131647839.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "11-17 21:15",
-   "title": "【美股盤前】機構大砍AI支出預測！點名輝達首當其衝 聯發科TPU也中槍",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E6%A9%9F%E6%A7%8B%E5%A4%A7%E7%A0%8Dai%E6%94%AF%E5%87%BA%E9%A0%90%E6%B8%AC-%E9%BB%9E%E5%90%8D%E8%BC%9D%E9%81%94%E9%A6%96%E7%95%B6%E5%85%B6%E8%A1%9D-%E8%81%AF%E7%99%BC%E7%A7%91tpu%E4%B9%9F%E4%B8%AD%E6%A7%8D-131500699.html",
-   "publisher": "yahoo_tw_market",
-   "stocks": [
-    "2454 聯發科"
-   ]
-  },
-  {
-   "time": "11-17 21:12",
-   "title": "台股連續重挫衝擊投資人信心！證交所搬出3大理由信心喊話：基本面仍穩",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%A3%E7%BA%8C%E9%87%8D%E6%8C%AB%E8%A1%9D%E6%93%8A%E6%8A%95%E8%B3%87%E4%BA%BA%E4%BF%A1%E5%BF%83-%E8%AD%89%E4%BA%A4%E6%89%80%E6%90%AC%E5%87%BA3%E5%A4%A7%E7%90%86%E7%94%B1%E4%BF%A1%E5%BF%83%E5%96%8A%E8%A9%B1-%E5%9F%BA%E6%9C%AC%E9%9D%A2%E4%BB%8D%E7%A9%A9-131228547.html",
-   "publisher": "yahoo_tw_market",
-   "stocks": []
-  },
-  {
-   "time": "11-17 21:10",
-   "title": "40年市場老將押注美股崩跌40%、油價飆至500美元 警告美股恐重演韓股夏季暴跌行情",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQMmFxYllRYnVQQ1E5bWJjMDY3TTBxQVhYODdQNjZNX0d2RExLTUVrYWJucU1xUV9CdVowN3otNDluWmNwZkV2Vi1aMkkyVEk?oc=5",
+   "time": "11-30 21:18",
+   "title": "AI從雲端走向實體 台新009837卡位日本機器人供應鏈商機",
+   "link": "https://news.cnyes.com/news/id/6676112",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "11-17 21:06",
-   "title": "台股賣壓宣洩 面臨40,000點保衛戰…這些中低價股吸引資金轉進",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRNWhPMkVPa3N6SGludm5LQWtsZnhOS1dYV3JqRnIxS2o2aUx5aXVfVHFrQ1FIamtNUzdnenliUHZka3U0VUdOOU4ybEQ4WG5m0gFWQVVfeXFMTW5Hcnh2S3dqUFBXVXk3ZURjdU13VHkzZDhnVDhqZ2NqVWczNDktVGVPNjhVUk5fNENmTXgyMHhFOVBRS2pkRVZtekp3a3JTRy0zYXBkZ0E?oc=5",
-   "publisher": "UDN",
+   "time": "11-30 21:18",
+   "title": "股指期貨上升市場等待最新勞動市場數據美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaWFJZkwyR2JxZ2FJQ3QweWVmQzUxTUY4Z0dwcWc5b3NtN2JIRWhXOXZBV3hXMnh3N3pCY3A4ZWo1VnVSRFFEY2VSYzNMRUw5MXJQbXZhS2llUVlsc3pQY3RmaFM0UHZwdGdYVlpHMnBpMm9ZSzlxZm5tSXBBdExmSFlJWFpGc0JNOUlZ?oc=5",
+   "publisher": "AAstocks",
    "stocks": []
   },
   {
-   "time": "11-17 21:04",
-   "title": "等待輝達財報 台指期夜盤上沖下洗",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wQnVJSlRtU0cyVkNRdTRyMFVtQ29DUnVEWS1tNnA3NkJuQmZ3eGUxUF92SUtyVGtoUF9jRHIyc04wYUpmMEV6d3UwTGhCeU1iV05OM2s5b2RTZmPSAWBBVV95cUxQMUtDQUtYbjloeG9qdHM4cFlTMHo3MVVFNDE0TjQwdkw4Mjl4Y3lRbnpqcmk3QjJtZW1pOTlqSUJYTVYtQ2dLRUk1SWkyUkppc1EwR3ZxT2dVQjFSOG5Yc3c?oc=5",
-   "publisher": "經濟日報",
+   "time": "11-30 21:15",
+   "title": "【美股盤前】AI需求退燒？Anthropic傳退租算力 SpaceX降價求租",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-ai%E9%9C%80%E6%B1%82%E9%80%80%E7%87%92-anthropic%E5%82%B3%E9%80%80%E7%A7%9F%E7%AE%97%E5%8A%9B-spacex%E9%99%8D%E5%83%B9%E6%B1%82%E7%A7%9F-131500107.html",
+   "publisher": "yahoo_intl",
+   "stocks": []
+  },
+  {
+   "time": "11-30 21:08",
+   "title": "〈中信金法說〉AI重點筆記 2026/11/30",
+   "link": "https://news.cnyes.com/news/id/6676111",
+   "publisher": "鉅亨網",
+   "stocks": [
+    "2891 中信金"
+   ]
+  },
+  {
+   "time": "11-30 21:05",
+   "title": "摩根士丹利定調美股調整終結：標普500看8700點，半導體與高貝塔股迎反彈視窗",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yWHBTdGR0b1d3RThJYUdTYjlnbG4yMjFpYk4zb2tYT1RBTXhNMDdNWW5fQ0Z3bnVXOUZ6aTdKM2NWeUZKWWtUcE9CS3kwLXlIZEEzWURHMHlZRlIxZlpobkhScFVRY1dLbzNPbEhEaFNNZnlfYkI3cGVn?oc=5",
+   "publisher": "BigGo 財經",
+   "stocks": []
+  },
+  {
+   "time": "11-30 21:05",
+   "title": "摩根大通：對沖基金資金回流，但四項指標仍未確認美股可持續反彈",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EdEpkZng2TTJ6UGx5ZEx5ZG9fMlZHdWtSUmZpbmVsODU5WlVOWmFlZDJ1MEpTTkFJQ1YtNGl2LS1mWk1FMmlOamZFdUhXSGszekpFbHJIX1pzcUJ2VzRZbDdqRXVTSFl4X0xqYUU0cG9HZXVnRFlHUWJR?oc=5",
+   "publisher": "BigGo 財經",
    "stocks": []
   }
  ],
  "sources": {
   "yahoo_tw_market": "ok (50)",
   "yahoo_intl": "ok (50)",
-  "gnews_tw": "ok (100)",
+  "gnews_tw": "ok (0)",
   "gnews_us": "ok (100)",
   "cnyes_tw_stock": "ok (30)",
   "cnyes_us_stock": "ok (30)"
  },
- "stock_list_size": 1997
+ "stock_list_size": 1996
 }
