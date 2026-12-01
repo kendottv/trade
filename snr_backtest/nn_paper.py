@@ -350,12 +350,11 @@ def rebalance(acct: dict, mon: str, rows: list[dict], cutover: bool = False) -> 
                             "price": round(fill_price, 4), "shares": q})
             elif cur_shares < tgt_shares:
                 fill_price = px[A1_TICKER] * (1 + s["slippage"])
-                available = min(a1["cash"], acct["cash"])
-                max_by_cash = int(available / (fill_price * (1 + s["buy_fee"])))
+                max_by_cash = int(a1["cash"] / (fill_price * (1 + s["buy_fee"])))
                 q = min(tgt_shares - cur_shares, max_by_cash)
                 if q > 0:
                     cost = buy_cost(q, fill_price, COMM_RATE, COMM_MIN)
-                    if cost <= available + 1e-8:
+                    if cost <= a1["cash"] + 1e-8:
                         acct["cash"] -= cost
                         a1["cash"] -= cost
                         a1_pos["shares"] += q
@@ -466,6 +465,9 @@ def _a1_fill(acct: dict, day: str, signal_rec: dict) -> list[dict]:
                 led.append({"date": day, "ticker": A1_TICKER, "action": "BUY", "reason": "a1_on",
                             "price": round(fill_price, 4), "shares": q})
                 a1["state"] = "holding"
+                # AC-5: after buy, ensure a1.cash <= acct.cash (direct assign; no round-up, no inventing cash)
+                if a1["cash"] > acct["cash"]:
+                    a1["cash"] = acct["cash"]
     elif sig == "off" and have > 0:
         fill_price = open_px * (1 - SLIPPAGE)
         sf = sell_fill(have, fill_price, COMM_RATE, COMM_MIN, SELL_TAX)
