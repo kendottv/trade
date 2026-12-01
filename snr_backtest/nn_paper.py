@@ -31,6 +31,7 @@ import stock_names  # noqa: E402
 import proc_lock  # noqa: E402
 from broker import commission_on, sell_fill, buy_cost  # AC-13
 import tw_calendar  # noqa: E402
+import nn_rebalance_day  # noqa: E402
 
 try:
     import quotes  # noqa: E402
@@ -56,11 +57,16 @@ SELL_TAX = 0.003
 
 def _today() -> date:
     """今天（台北時間）。測試可 patch 成固定日期。"""
-    return datetime.now(TZ).date()
+    return now_dt().date()
+
+
+def now_dt() -> datetime:
+    """可被測試 patch 的現在時間（Asia/Taipei）。"""
+    return datetime.now(TZ)
 
 
 def now() -> str:
-    return datetime.now(TZ).strftime("%Y-%m-%d %H:%M:%S%z")
+    return now_dt().strftime("%Y-%m-%d %H:%M:%S%z")
 
 
 def load() -> dict:
@@ -101,7 +107,7 @@ def log(text: str) -> None:
 
 def _shioaji_src(ts) -> str:
     if ts is None:
-        return datetime.now(TZ).strftime("%Y-%m-%d %H:%M")
+        return now_dt().strftime("%Y-%m-%d %H:%M")
     if hasattr(ts, "strftime"):
         try:
             return ts.strftime("%Y-%m-%d %H:%M")
@@ -198,6 +204,92 @@ def fetch_open(ticker: str, day: str) -> float | None:
     return None
 
 
+def fetch_opens(codes: list[str], day: str) -> dict[str, float]:
+    """AC-3：每檔先永豐行情 open（時間戳日期必須等於 day），拿不到再用 yfinance 當天日 K 的 Open
+    （auto_adjust=False，先 .TW 再 .TWO，只在記憶體，不寫快取）。不呼叫 data.get_price。
+    yfinance 1.6.0 單檔與多檔預設都可能回傳兩層欄位（MultiIndex：Price × Ticker）。
+    只要 df.columns 是兩層，不論一檔或多檔，都用該代號（含後綴）取 Open；
+    只有一層時才用 df["Open"]。只取日期等於 day 的那一列；沒有就視為拿不到。
+    """
+    out: dict[str, float] = {}
+    if not codes:
+        return out
+    # 永豐
+    if quotes:
+        try:
+            feed = quotes.get_feed()
+            if getattr(feed, "name", "") == "shioaji":
+                for c in codes:
+                    try:
+                        q = feed.last(c)
+                        if q and getattr(q, "open", None) and q.open > 0:
+                            src_day = _pure_date(str(q.ts) if q.ts else "")
+                            if src_day == day:
+                                out[c] = float(q.open)
+                    except Exception:
+                        continue
+        except Exception:
+            pass
+    missing = [c for c in codes if c not in out]
+    if not missing:
+        return out
+    # yfinance 記憶體，只取日期 == day 的列
+    try:
+        import yfinance as yf
+    except ImportError:
+        return out
+    end_day = (date.fromisoformat(day) + timedelta(days=1)).isoformat()
+    for suf in (".TW", ".TWO"):
+        need = [c for c in missing if c not in out]
+        if not need:
+            break
+        try:
+            df = yf.download([c + suf for c in need], start=day, end=end_day,
+                             progress=False, auto_adjust=False, group_by="ticker", threads=True)
+        except Exception:
+            continue
+        if df is None or (hasattr(df, "empty") and df.empty):
+            continue
+        is_multi = hasattr(df.columns, "nlevels") and df.columns.nlevels > 1
+        for c in need:
+            try:
+                col = c + suf
+                s = None
+                if is_multi:
+                    # 兩層欄位（Price × Ticker 或 Ticker × Price）：用代號取 Open
+                    if hasattr(df.columns, "get_level_values"):
+                        level0 = list(df.columns.get_level_values(0))
+                        level1 = list(df.columns.get_level_values(1)) if df.columns.nlevels > 1 else []
+                        if col in level0:
+                            s = df[col]["Open"] if "Open" in df[col].columns else None
+                        elif col in level1:
+                            # 某些版本第一層是 Price（Open/Close...），第二層是 Ticker
+                            try:
+                                s = df.xs(col, axis=1, level=1)["Open"]
+                            except Exception:
+                                s = None
+                    if s is None and col in getattr(df.columns, "levels", [[]])[0]:
+                        s = df[col]["Open"]
+                else:
+                    # 一層欄位：直接 Open
+                    if "Open" in df.columns:
+                        s = df["Open"]
+                if s is None:
+                    continue
+                s = s.dropna()
+                if hasattr(s, "columns"):
+                    s = s.iloc[:, 0]
+                if len(s) == 0:
+                    continue
+                idx_days = [str(i)[:10] for i in s.index]
+                if day in idx_days:
+                    out[c] = float(s.iloc[idx_days.index(day)])
+                # 沒有當天列就視為拿不到，不取最後一列
+            except Exception:
+                continue
+    return out
+
+
 def _equity(acct: dict, px: dict[str, float]) -> tuple[float, float]:
     mv = sum(p["shares"] * px.get(p["ticker"], p.get("last", p["avg_price"])) for p in acct["positions"])
     return mv, acct["cash"] + mv
@@ -281,23 +373,31 @@ def _do_backup(stamp: str) -> bool:
     return True
 
 
-def rebalance(acct: dict, mon: str, rows: list[dict], cutover: bool = False) -> list[dict]:
+def rebalance(acct: dict, mon: str, rows: list[dict], cutover: bool = False,
+              open_prices: dict[str, float] | None = None) -> list[dict]:
     assert not LIVE_ORDERS_ENABLED
     s = STRATEGY
     codes = sorted({r["code"] for r in rows} | {p["ticker"] for p in acct["positions"]})
-    live = fetch_closes(codes)
-    px, src = {}, {}
-    for r in rows:
-        if r["code"] in live:
-            px[r["code"]], src[r["code"]] = live[r["code"]]
-        else:
-            px[r["code"]], src[r["code"]] = r["close"], f"{mon} 月底收盤(後備)"
-    for p in acct["positions"]:
-        if p["ticker"] not in px:
-            v = live.get(p["ticker"])
-            px[p["ticker"]] = v[0] if v else p.get("last", p["avg_price"])
-            src[p["ticker"]] = v[1] if v else "前次價格"
-    day = _session_day(live)
+    use_open = open_prices is not None
+    if use_open:
+        # AC-3：只用開盤價，不用月底收盤後備
+        px = dict(open_prices)
+        src = {c: f"open {_today().isoformat()}" for c in px}
+        day = _today().isoformat()
+    else:
+        live = fetch_closes(codes)
+        px, src = {}, {}
+        for r in rows:
+            if r["code"] in live:
+                px[r["code"]], src[r["code"]] = live[r["code"]]
+            else:
+                px[r["code"]], src[r["code"]] = r["close"], f"{mon} 月底收盤(後備)"
+        for p in acct["positions"]:
+            if p["ticker"] not in px:
+                v = live.get(p["ticker"])
+                px[p["ticker"]] = v[0] if v else p.get("last", p["avg_price"])
+                src[p["ticker"]] = v[1] if v else "前次價格"
+        day = _session_day(live)
     mv, eq = _equity(acct, px)
     switched = "combo_since" in acct or cutover
     nn_budget = eq * 0.6 if switched else eq
@@ -410,19 +510,35 @@ def rebalance(acct: dict, mon: str, rows: list[dict], cutover: bool = False) -> 
         a1["state"] = "cash"
         a1["last_signal_date"] = None
     for p in acct["positions"]:
-        p["last"] = px[p["ticker"]]
+        p["last"] = px.get(p["ticker"], p.get("last", p["avg_price"]))
         p["price_src"] = src.get(p["ticker"], "")
-    mv, eq = _equity(acct, px)
-    acct["equity"] = round(eq, 2)
+    mv_trade, eq_trade = _equity(acct, px)
+    acct["equity"] = round(eq_trade, 2)
     acct["cash"] = round(acct["cash"], 2)
     acct["last_session"] = day
     acct["last_target"] = mon
     for r in led:
         r["cash"], r["equity"] = acct["cash"], acct["equity"]
     _append("ledger.csv", LEDGER_COLS, led)
-    _append("equity.csv", EQUITY_COLS, [{"date": day, "cash": acct["cash"], "market_value": round(mv, 2),
-                                         "equity": acct["equity"]}])
-    fb = [c for c in want if c not in live]
+    # equity.csv：開盤價路徑用 16:00 的 fetch_closes 重估；舊路徑用交易價
+    if use_open:
+        close_live = fetch_closes([p["ticker"] for p in acct["positions"]])
+        close_px = {}
+        for p in acct["positions"]:
+            if p["ticker"] in close_live:
+                p["last"], p["price_src"] = close_live[p["ticker"]]
+                close_px[p["ticker"]] = close_live[p["ticker"]][0]
+            else:
+                close_px[p["ticker"]] = p.get("last", p["avg_price"])
+        mv_close, eq_close = _equity(acct, close_px)
+        acct["equity"] = round(eq_close, 2)
+        _append("equity.csv", EQUITY_COLS, [{"date": day, "cash": acct["cash"], "market_value": round(mv_close, 2),
+                                             "equity": acct["equity"]}])
+        fb = []
+    else:
+        _append("equity.csv", EQUITY_COLS, [{"date": day, "cash": acct["cash"], "market_value": round(mv_trade, 2),
+                                             "equity": acct["equity"]}])
+        fb = [c for c in want if c not in live]
     log(f"## {day} NN 調倉（目標 {mon}）\n買 {sum(r['action']=='BUY' for r in led)} 筆、賣 "
         f"{sum(r['action']=='SELL' for r in led)} 筆；權益 {acct['equity']:,.0f}，現金 {acct['cash']:,.0f}。"
         + (f"\n抓不到最新收盤、改用月底收盤：{', '.join(fb)}" if fb else ""))
@@ -495,35 +611,70 @@ def daily() -> dict:
         time.sleep(5)
     acct = load() or init()
     t = latest_target()
-    day = _today().isoformat()
+    today = _today()
+    day = today.isoformat()
     switched = "combo_since" in acct
-    if not switched and t and t[0] != acct.get("last_target"):
-        stamp = datetime.now(TZ).strftime("%Y%m%d-%H%M%S")
-        if not _do_backup(stamp):
-            print("備份失敗，取消切換")
-            sys.exit(1)
-        mv, eq = _equity(acct, {})
-        acct["strategy"] = "nn3_60_a1_40"
-        acct["combo_since"] = day
-        a1_target = round(eq * 0.4, 2)
-        a1_cash_cap = min(a1_target, acct["cash"])
-        acct["a1"] = {
-            "target_ntd": a1_target,
-            "cash": a1_cash_cap,
-            "shares": 0,
-            "last_signal_date": None,
-            "state": "cash",
-        }
-        rebalance(acct, *t, cutover=True)
-        log(f"## {day} 切換成 NN3 60% + A1 40%\ncombo_since={day}。A1 先持有現金 {acct['a1']['cash']:,.0f}。"
-            f"NN3 部位已調到總權益 60%。備份於 trade_backups/paper_combo/backup_pre_combo_{stamp}。")
-        _append("ledger.csv", LEDGER_COLS, [{
-            "date": day, "ticker": "", "action": "CUTOVER", "reason": "combo_cutover",
-            "price": 0, "shares": 0, "cash": acct["cash"], "equity": acct["equity"], "snr": ""
-        }])
-    elif switched and t and t[0] != acct.get("last_target"):
-        rebalance(acct, *t)
+    do_rebalance = False
+    mon = None
+    rows = None
+    open_px = None
+
+    # AC-2 / AC-3 / AC-4：新目標要等到換股日 D，且全部開盤價都拿到才換
+    if t and t[0] != acct.get("last_target"):
+        mon, rows = t
+        rec = nn_rebalance_day.get_or_record(
+            mon, now_dt(), recorded_by="nn_paper", paper_dir=PAPER
+        )
+        if "error" in rec:
+            log(f"## {day} 無法取得 {mon} 換股日紀錄：{rec['error']}。今天不換股。")
+        else:
+            D = date.fromisoformat(rec["rebalance_day"])
+            if today < D:
+                log(f"## {day} {mon} 的換股日是 {D.isoformat()}，今天不換股。")
+            else:
+                # d >= D，嘗試用開盤價
+                codes = sorted(
+                    {r["code"] for r in rows} | {p["ticker"] for p in acct["positions"]} | {A1_TICKER}
+                )
+                open_px = fetch_opens(codes, day)
+                missing = [c for c in codes if c not in open_px]
+                if missing:
+                    log(f"## {day} 開盤價拿不到，不成交：{', '.join(missing)}。隔天再用隔天開盤價再試。")
+                else:
+                    do_rebalance = True
+
+    if do_rebalance and mon and rows is not None and open_px is not None:
+        # AC-5：60/40 切換只在實際執行換股時發生
+        if not switched:
+            stamp = now_dt().strftime("%Y%m%d-%H%M%S")
+            if not _do_backup(stamp):
+                print("備份失敗，取消切換")
+                sys.exit(1)
+            # PR #6：rebalance 前先用開盤價算權益，保留 a1.cash（含上限），讓 NN3 買進時不會用到 A1 的現金
+            mv, eq = _equity(acct, open_px)
+            acct["strategy"] = "nn3_60_a1_40"
+            acct["combo_since"] = day
+            a1_target = round(eq * 0.4, 2)
+            a1_cash_cap = min(a1_target, acct["cash"])
+            acct["a1"] = {
+                "target_ntd": a1_target,
+                "cash": a1_cash_cap,
+                "shares": 0,
+                "last_signal_date": None,
+                "state": "cash",
+            }
+            rebalance(acct, mon, rows, cutover=True, open_prices=open_px)
+            log(f"## {day} 切換成 NN3 60% + A1 40%\ncombo_since={day}。A1 先持有現金 {acct['a1']['cash']:,.0f}。"
+                f"NN3 部位已調到總權益 60%。備份於 trade_backups/paper_combo/backup_pre_combo_{stamp}。")
+            _append("ledger.csv", LEDGER_COLS, [{
+                "date": day, "ticker": "", "action": "CUTOVER", "reason": "combo_cutover",
+                "price": 0, "shares": 0, "cash": acct["cash"], "equity": acct["equity"], "snr": ""
+            }])
+        else:
+            rebalance(acct, mon, rows, cutover=False, open_prices=open_px)
+        # last_target 已在 rebalance 內更新
     else:
+        # 一般日子（含等待換股日、開盤價不足）：重估市值，已切換時處理 A1 訊號
         live = fetch_closes([p["ticker"] for p in acct["positions"]])
         for p in acct["positions"]:
             if p["ticker"] in live:
