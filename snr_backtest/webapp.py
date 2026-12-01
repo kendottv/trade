@@ -167,6 +167,7 @@ def _names() -> dict:
 # ---- 持股熱力圖顯示用報價（全域有界 slot + 同碼 dedupe） ----
 _QUOTE_CACHE: dict[str, tuple[float, Any]] = {}
 _QUOTE_TTL = 60.0
+_QUOTE_MISS_TTL = 5.0
 _QUOTE_TIMEOUT = 3.0
 _BATCH_QUOTE_TIMEOUT = 9.0
 _MAX_SLOTS = 4
@@ -219,8 +220,10 @@ def _safe_quote(code: str):
     """單檔報價。有界 slot + 同碼 dedupe；逾時不提前釋放 slot。"""
     now = time.time()
     cached = _QUOTE_CACHE.get(code)
-    if cached and now - cached[0] < _QUOTE_TTL:
-        return cached[1]
+    if cached:
+        ttl = _QUOTE_TTL if cached[1] is not None else _QUOTE_MISS_TTL
+        if now - cached[0] < ttl:
+            return cached[1]
     fut, acquired = _submit_quote(code)
     if fut is None:
         _QUOTE_CACHE[code] = (now, None)

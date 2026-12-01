@@ -43,7 +43,9 @@ _YF_QUIET = False
 # 重連相關
 RECONNECT_MIN_INTERVAL = 90  # 兩次主動重連至少間隔秒數
 TICK_STALE_SEC = 300  # 交易時段內 tick 超過這秒數沒更新視為斷線
-SCHEDULED_SLOTS = ((8, 40), (14, 50))  # 每日主動重連時段 (hour, minute)
+SESSION_MAX_AGE_SEC = 12 * 3600  # 連線開超過 12 小時就主動重登
+QUOTE_FRESH_SEC = 15 * 60  # 舊報價不能當成連線還活著
+SCHEDULED_SLOTS = ((8, 40), (14, 50))  # 每日主動重連時段 (hour, minute)；過了這個時間還沒做，補做一次
 
 
 def _quiet_yfinance() -> None:
@@ -194,6 +196,25 @@ def _cached(key: str, ttl: float, fn):
     return val
 
 
+def _quote_is_fresh(ts: datetime | None) -> bool:
+    """昨收或停住的舊報價不算連線還活著，否則開太久也不會重登。"""
+    if ts is None:
+        return False
+    if ts.tzinfo is None:
+        ts = ts.replace(tzinfo=TZ)
+    else:
+        ts = ts.astimezone(TZ)
+    return abs((now_taipei() - ts).total_seconds()) <= QUOTE_FRESH_SEC
+
+
+def _yahoo_symbols(ticker: str) -> list[str]:
+    """四碼代號 Yahoo 要加後綴。上市 .TW、上櫃 .TWO，呼叫端再挑有資料的。"""
+    t = str(ticker or "").strip()
+    if t.isdigit():
+        return [f"{t}.TW", f"{t}.TWO"]
+    return [t]
+
+
 class YahooFeed:
     """Current live source. Delayed. No account."""
 
@@ -201,68 +222,79 @@ class YahooFeed:
     label = "Yahoo（約延遲 15 分）"
     delayed = True
 
+    def _pull_symbol(self, symbol: str) -> Quote | None:
+        try:
+            import yfinance as yf
+
+            last = None
+            prev = None
+            o = h = l = None
+            ts = None
+            hist = None
+            with _yf_silent():
+                t = yf.Ticker(symbol)
+                fi = getattr(t, "fast_info", None)
+                if fi is not None:
+                    def _get(obj, *keys):
+                        for k in keys:
+                            try:
+                                v = obj[k] if not isinstance(obj, dict) else obj.get(k)
+                            except Exception:
+                                v = getattr(obj, k, None) if not isinstance(obj, dict) else None
+                            if v is not None:
+                                try:
+                                    f = float(v)
+                                except (TypeError, ValueError):
+                                    continue
+                                if f > 0:
+                                    return f
+                        return None
+
+                    last = _get(fi, "lastPrice", "last_price", "regularMarketPrice")
+                    prev = _get(fi, "previousClose", "previous_close")
+                    o = _get(fi, "open", "regularMarketOpen")
+                    h = _get(fi, "dayHigh", "day_high")
+                    l = _get(fi, "dayLow", "day_low")
+                hist = t.history(period="1d", interval="1m")
+            if hist is not None and not hist.empty and "Close" in hist.columns:
+                hist = hist.copy()
+                hist.index = _to_taipei_naive(hist.index)
+                last = float(hist["Close"].iloc[-1])
+                o = float(hist["Open"].iloc[0]) if "Open" in hist.columns else o
+                h = float(hist["High"].max()) if "High" in hist.columns else h
+                l = float(hist["Low"].min()) if "Low" in hist.columns else l
+                ts = pd.Timestamp(hist.index[-1]).to_pydatetime()
+                if ts.tzinfo is None:
+                    ts = ts.replace(tzinfo=TZ)
+            if last is None or last <= 0:
+                return None
+            return Quote(
+                ticker=symbol,
+                last=last,
+                open=o,
+                high=h,
+                low=l,
+                prev_close=prev,
+                ts=ts or now_taipei(),
+                source=self.name,
+                delayed=True,
+            )
+        except Exception:
+            return None
+
     def last(self, ticker: str) -> Quote | None:
         ticker = ticker or INDEX_YAHOO
 
         def _pull() -> Quote | None:
-            try:
-                import yfinance as yf
-
-                last = None
-                prev = None
-                o = h = l = None
-                ts = None
-                hist = None
-                with _yf_silent():
-                    t = yf.Ticker(ticker)
-                    fi = getattr(t, "fast_info", None)
-                    if fi is not None:
-                        def _get(obj, *keys):
-                            for k in keys:
-                                try:
-                                    v = obj[k] if not isinstance(obj, dict) else obj.get(k)
-                                except Exception:
-                                    v = getattr(obj, k, None) if not isinstance(obj, dict) else None
-                                if v is not None:
-                                    try:
-                                        f = float(v)
-                                    except (TypeError, ValueError):
-                                        continue
-                                    if f > 0:
-                                        return f
-                            return None
-
-                        last = _get(fi, "lastPrice", "last_price", "regularMarketPrice")
-                        prev = _get(fi, "previousClose", "previous_close")
-                        o = _get(fi, "open", "regularMarketOpen")
-                        h = _get(fi, "dayHigh", "day_high")
-                        l = _get(fi, "dayLow", "day_low")
-                    hist = t.history(period="1d", interval="1m")
-                if hist is not None and not hist.empty and "Close" in hist.columns:
-                    hist = hist.copy()
-                    hist.index = _to_taipei_naive(hist.index)
-                    last = float(hist["Close"].iloc[-1])
-                    o = float(hist["Open"].iloc[0]) if "Open" in hist.columns else o
-                    h = float(hist["High"].max()) if "High" in hist.columns else h
-                    l = float(hist["Low"].min()) if "Low" in hist.columns else l
-                    ts = pd.Timestamp(hist.index[-1]).to_pydatetime()
-                    if ts.tzinfo is None:
-                        ts = ts.replace(tzinfo=TZ)
-                if last is None or last <= 0:
-                    return None
-                return Quote(
-                    ticker=ticker,
-                    last=last,
-                    open=o,
-                    high=h,
-                    low=l,
-                    prev_close=prev,
-                    ts=ts or now_taipei(),
-                    source=self.name,
-                    delayed=True,
-                )
-            except Exception:
-                return None
+            found = None
+            for symbol in _yahoo_symbols(ticker):
+                q = self._pull_symbol(symbol)
+                if q is None:
+                    continue
+                if q.prev_close:
+                    return q
+                found = found or q
+            return found
 
         return _cached(f"yahoo:last:{ticker}", POLL_SEC, _pull)
 
@@ -360,11 +392,13 @@ class ShioajiFeed:
 
     def __init__(self) -> None:
         self.api = None
-        self._lock = threading.Lock()
+        self._lock = threading.RLock()
         self._ticks: dict[str, Quote] = {}
         self._sub: set[str] = set()
         self._yahoo = YahooFeed()
         self._last_good = 0.0
+        self._login_at = 0.0
+        self._session_down = False
         self._last_reconnect_attempt = 0.0
         self._scheduled_done: set[str] = set()
         self._bg_started = False
@@ -389,10 +423,28 @@ class ShioajiFeed:
         while True:
             try:
                 time.sleep(45)
+                self._maybe_session_down_reconnect()
+                self._maybe_age_reconnect()
                 self._maybe_scheduled_reconnect()
                 self._maybe_stale_reconnect()
+                self._maybe_ensure_login()
             except Exception as exc:
                 log.warning("shioaji bg loop: %s", exc)
+
+    def _maybe_session_down_reconnect(self) -> None:
+        if not self._session_down:
+            return
+        log.info("shioaji session down, re-login")
+        if self.force_reconnect(reason="session down"):
+            self._session_down = False
+
+    def _maybe_age_reconnect(self) -> None:
+        if self.api is None or self._login_at <= 0:
+            return
+        age = time.time() - self._login_at
+        if age >= SESSION_MAX_AGE_SEC:
+            log.info("shioaji session age %.1fh, re-login", age / 3600)
+            self.force_reconnect(reason="session age")
 
     def _maybe_scheduled_reconnect(self) -> None:
         now = now_taipei()
@@ -402,11 +454,16 @@ class ShioajiFeed:
             if slot in self._scheduled_done:
                 continue
             target = now.replace(hour=h, minute=m, second=0, microsecond=0)
-            if abs((now - target).total_seconds()) <= 90:
+            if now < target:
+                continue
+            logged_in_at = datetime.fromtimestamp(self._login_at, TZ) if self._login_at else None
+            if logged_in_at is not None and logged_in_at >= target:
                 self._scheduled_done.add(slot)
-                log.info("shioaji scheduled reconnect at %02d:%02d", h, m)
-                self.force_reconnect(reason=f"schedule {h:02d}:{m:02d}")
-                return
+                continue
+            log.info("shioaji scheduled re-login at %02d:%02d", h, m)
+            if self.force_reconnect(reason=f"schedule {h:02d}:{m:02d}"):
+                self._scheduled_done.add(slot)
+            return
 
     def _maybe_stale_reconnect(self) -> None:
         if self.api is None:
@@ -418,19 +475,29 @@ class ShioajiFeed:
             log.info("shioaji stale ticks (%.0fs), reconnect", age)
             self.force_reconnect(reason="stale ticks")
 
-    def force_reconnect(self, reason: str = "") -> None:
+    def _maybe_ensure_login(self) -> None:
+        """登出後或重登失敗時，下一輪再試，不讓連線空著等到明天。"""
+        if self.api is not None:
+            return
+        log.info("shioaji logged out, re-login")
+        self.force_reconnect(reason="logged out")
+
+    def force_reconnect(self, reason: str = "") -> bool:
+        """重登一次。距離上次嘗試太近就略過。成功回 True。"""
         now = time.time()
         if now - self._last_reconnect_attempt < RECONNECT_MIN_INTERVAL:
-            return
+            return False
         self._last_reconnect_attempt = now
-        log.info("shioaji force reconnect (%s)", reason or "manual")
-        self._logout()
-        self._sub.clear()
-        self._ticks.clear()
-        try:
-            self.connect()
-        except Exception as exc:
-            log.warning("shioaji reconnect failed: %s", exc)
+        with self._lock:
+            log.info("shioaji force reconnect (%s)", reason or "manual")
+            self._logout()
+            self._sub.clear()
+            self._ticks.clear()
+            try:
+                self.connect()
+            except Exception as exc:
+                log.warning("shioaji reconnect failed: %s", exc)
+            return self.api is not None
 
     def _mark_good(self) -> None:
         self._last_good = time.time()
@@ -457,7 +524,10 @@ class ShioajiFeed:
             log.info("shioaji login simulation=True (quotes only, no orders)")
             api.login(api_key=key, secret_key=secret)
             self._bind_ticks(api)
+            self._bind_session_down(api)
             self.api = api
+            self._login_at = time.time()
+            self._session_down = False
             self._mark_good()
             atexit.register(self._logout)
 
@@ -525,6 +595,17 @@ class ShioajiFeed:
         except Exception as exc:
             log.warning("shioaji fop callback: %s", exc)
 
+    def _bind_session_down(self, api) -> None:
+        def _down(*_args) -> None:
+            # SDK 執行緒只做記號。真正登出／重登交給背景迴圈，避免在 callback 裡互相卡住。
+            log.warning("shioaji session down callback")
+            self._session_down = True
+
+        try:
+            api.set_session_down_callback(_down)
+        except Exception as exc:
+            log.warning("shioaji session down callback: %s", exc)
+
     def contract(self, ticker: str):
         self.connect()
         api = self.api
@@ -559,7 +640,17 @@ class ShioajiFeed:
             self.force_reconnect(reason=f"subscribe fail {code}")
 
     def last(self, ticker: str) -> Quote | None:
+        """同一條 Solace 連線不可並行 snapshots。報價本體持有鎖，Yahoo 退回在鎖外。"""
         ticker = ticker or INDEX_YAHOO
+        with self._lock:
+            q = self._last_locked(ticker)
+        if q is not None:
+            return q
+        if str(ticker).upper().startswith("TX"):
+            return None
+        return self._yahoo.last(ticker)
+
+    def _last_locked(self, ticker: str) -> Quote | None:
         code = self.to_contract_id(ticker)
         try:
             self.connect()
@@ -567,9 +658,7 @@ class ShioajiFeed:
         except Exception as exc:
             log.warning("shioaji last (%s): %s", ticker, exc)
             self.force_reconnect(reason="last connect/subscribe")
-            if str(ticker).upper().startswith("TX"):
-                return None
-            return self._yahoo.last(ticker)
+            return None
         hit = self._ticks.get(code) or self._ticks.get(ticker)
         if hit is None and str(code).startswith("TXF"):
             for k, v in self._ticks.items():
@@ -619,7 +708,8 @@ class ShioajiFeed:
             self._ticks[code] = q
             if str(code).startswith("TXF"):
                 self._ticks[TXF_FRONT] = q
-            self._mark_good()
+            if _quote_is_fresh(q.ts):
+                self._mark_good()
             return q
 
         try:
@@ -628,7 +718,7 @@ class ShioajiFeed:
         except Exception as exc:
             log.warning("shioaji snapshot fallback yahoo (%s): %s", ticker, exc)
             self.force_reconnect(reason="snapshot exception")
-            return self._yahoo.last(ticker)
+            return None
 
     def intraday(self, ticker: str) -> pd.DataFrame:
         ticker = ticker or INDEX_YAHOO
