@@ -4,7 +4,7 @@ r"""NN 策略：永豐 Shioaji「模擬環境」自動送單。只准 simulation
   python sim_trader.py                 dry-run：算差額、印出委託，不登入下單（預設）
   python sim_trader.py --submit        送到「模擬」帳戶（先賣後買，零股/整股限價 ROD）
   python sim_trader.py --reconcile     收盤後對帳：成交回報 → sim_orders_YYYY-MM.csv、sim_reconcile_YYYY-MM.csv
-  python sim_trader.py --auto open     排程用：每月第一個交易日送單；第二個交易日補單一次
+  python sim_trader.py --auto open     排程用：換股日 D（新目標出現後第一個 09:30 不早於看到時間的交易日）送 NN 換股；下一個交易日補單一次
   python sim_trader.py --auto close    排程用：送單/補單當天收盤後對帳
   python sim_trader.py --selftest      模擬環境小測：0050 買 1 股（遠低於市價）→ 立刻刪單
 停止開關：paper_nn\SIM_STOP 存在就什麼都不做。
@@ -19,7 +19,7 @@ import math
 import os
 import sys
 import traceback
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -27,6 +27,7 @@ sys.path.insert(0, str(ROOT))
 from nn_strategy import latest_target  # noqa: E402
 from broker import tw_tick  # noqa: E402
 import tw_calendar  # noqa: E402
+import nn_rebalance_day  # noqa: E402
 
 # 測試可用環境變數 PAPER_NN_DIR 覆寫
 PAPER = Path(os.getenv("PAPER_NN_DIR", ROOT / "paper_nn"))
@@ -35,6 +36,8 @@ STATUS_FILE = PAPER / "sim_status.json"
 STATE_FILE = PAPER / "sim_state.json"
 SIGNAL_JSON = PAPER / "a1_signal.json"
 SIM_LOG = PAPER / "sim_trader.log"
+
+TZ = timezone(timedelta(hours=8))
 
 # ---- 硬性規則（不要改；沒有任何旗標可以打開真單）----
 SIMULATION_ONLY = True
@@ -50,17 +53,22 @@ class LiveTradingRefused(RuntimeError):
     pass
 
 
+def now_dt() -> datetime:
+    """可被測試 patch 的現在時間（Asia/Taipei）。"""
+    return datetime.now(TZ)
+
+
 def _today() -> date:
     """今天（台北時間）。測試可 patch 成固定日期。"""
-    return datetime.now().date()  # 與 main 行為一致；測試 patch 此函式
+    return now_dt().date()
 
 
 def now() -> datetime:
-    return datetime.now()
+    return now_dt()
 
 
 def stamp() -> str:
-    return now().strftime("%Y-%m-%d %H:%M:%S")
+    return now_dt().strftime("%Y-%m-%d %H:%M:%S")
 
 
 def _log(msg: str) -> None:
@@ -182,6 +190,25 @@ def _switched() -> bool:
     return False
 
 
+def combo_active_for(mon: str) -> bool:
+    """AC-10：用紙上 account.json 判斷目標月份 mon 要用哪組權重。
+    沒有 combo_since 且 mon != last_target → 60/40；
+    沒有 combo_since 且 mon == last_target → 100% NN3；
+    有 combo_since → 60/40。
+    讀不到時視為沒切換。
+    """
+    try:
+        p = PAPER / "account.json"
+        if not p.exists():
+            return False
+        a = json.loads(p.read_text(encoding="utf-8"))
+        if "combo_since" in a:
+            return True
+        return mon != a.get("last_target")
+    except Exception:
+        return False
+
+
 def _load_signal() -> dict | None:
     if not SIGNAL_JSON.exists():
         return None
@@ -194,6 +221,14 @@ def _load_signal() -> dict | None:
 def _prev_trading_day(d: date) -> date | None:
     for i in range(1, 10):
         cand = d - timedelta(days=i)
+        if tw_calendar.is_trading_day(cand):
+            return cand
+    return None
+
+
+def _next_trading_day(d: date) -> date | None:
+    for i in range(1, 15):
+        cand = d + timedelta(days=i)
         if tw_calendar.is_trading_day(cand):
             return cand
     return None
@@ -215,9 +250,53 @@ def _signal_for_day(day: date) -> tuple[dict | None, bool, str]:
     return rec, False, ""
 
 
-def target_shares(target_rows: list[dict], px: dict, a1_signal: str | None = None, held: dict | None = None, stale: bool = False) -> dict[str, int]:
+def _orders_have_non_a1(mon: str) -> bool:
+    """AC-9：委託檔裡是否有至少一筆非 0050 的委託。"""
+    p = log_path(mon)
+    if not p.exists():
+        return False
+    try:
+        with p.open(encoding="utf-8-sig", newline="") as f:
+            for row in csv.DictReader(f):
+                code = (row.get("code") or "").strip()
+                if code and code != A1_TICKER:
+                    return True
+    except Exception:
+        pass
+    return False
+
+
+def _has_nn_open(mon: str, st: dict) -> bool:
+    """AC-9：M 是否已換股（新鍵 nn_open，或舊鍵 open 且委託檔有非 0050）。"""
+    if "nn_open" in st:
+        return True
+    if "open" in st and _orders_have_non_a1(mon):
+        return True
+    return False
+
+
+def _has_nn_retry(mon: str, st: dict) -> bool:
+    """AC-9：M 是否已補單（新鍵 nn_retry 或舊鍵 retry）。"""
+    return "nn_retry" in st or "retry" in st
+
+
+def _nn_open_day(mon: str, st: dict) -> date | None:
+    """從 nn_open 或舊 open 時間戳取出日期。"""
+    ts = st.get("nn_open") or st.get("open")
+    if not ts:
+        return None
+    try:
+        return datetime.strptime(str(ts)[:10], "%Y-%m-%d").date()
+    except Exception:
+        return None
+
+
+def target_shares(target_rows: list[dict], px: dict, a1_signal: str | None = None, held: dict | None = None, stale: bool = False, mon: str | None = None) -> dict[str, int]:
     """AC-9. When stale, 0050 target = current held (do not sell)."""
-    switched = _switched()
+    if mon is None:
+        t = latest_target()
+        mon = t[0] if t else ""
+    switched = combo_active_for(mon) if mon else _switched()
     nn_budget = BUDGET_NTD * 0.6 if switched else BUDGET_NTD
     out = {}
     for r in target_rows:
@@ -237,8 +316,8 @@ def target_shares(target_rows: list[dict], px: dict, a1_signal: str | None = Non
     return out
 
 
-def plan(target_rows: list[dict], held: dict[str, int], px: dict, a1_signal: str | None = None, stale: bool = False) -> tuple[list[dict], list[str]]:
-    tgt = target_shares(target_rows, px, a1_signal, held=held, stale=stale)
+def plan(target_rows: list[dict], held: dict[str, int], px: dict, a1_signal: str | None = None, stale: bool = False, mon: str | None = None) -> tuple[list[dict], list[str]]:
+    tgt = target_shares(target_rows, px, a1_signal, held=held, stale=stale, mon=mon)
     orders, notes = [], []
     for code in sorted(set(tgt) | set(held)):
         diff = tgt.get(code, 0) - held.get(code, 0)
@@ -358,11 +437,11 @@ def run(submit: bool, kind: str = "open", only_a1: bool = False) -> int:
         except Exception as e:
             print(f"（dry-run：模擬登入失敗，改用目標檔收盤價、持股當作 0：{e}）")
             px = file_prices(rows)
-    orders, notes = plan(rows, held, px, a1_sig, stale=is_stale)
+    orders, notes = plan(rows, held, px, a1_sig, stale=is_stale, mon=mon)
     if only_a1:
         orders = [o for o in orders if o["code"] == A1_TICKER]
     tgt_codes = {r["code"] for r in rows}
-    if _switched():
+    if combo_active_for(mon):
         tgt_codes.add(A1_TICKER)
     legacy = {c: q for c, q in held.items() if c not in tgt_codes and c != A1_TICKER}
     st0 = load_state()
@@ -404,8 +483,11 @@ def run(submit: bool, kind: str = "open", only_a1: bool = False) -> int:
         logs.append(r)
     append_log(mon, logs)
     st = load_state()
-    st.setdefault(mon, {})[kind] = stamp()
-    if orders:  # only set if we actually placed something
+    st.setdefault(mon, {})
+    # AC-9：只有 NN 換股／補單才寫 nn_open / nn_retry；A1 單獨送單（kind 維持 "open"）不寫 nn_* 或 open
+    if kind in ("nn_open", "nn_retry"):
+        st[mon][kind] = stamp()
+    if orders:
         st[mon]["last_trade_day"] = today.isoformat()
     if placed_a1:
         st[mon]["a1_last_day"] = today.isoformat()
@@ -444,7 +526,7 @@ def reconcile() -> int:
     today = _today()
     sig, is_stale, _ = _signal_for_day(today)
     a1_sig = sig.get("signal") if sig and not is_stale else None
-    ts_ = target_shares(rows, px, a1_sig, held=held, stale=is_stale)
+    ts_ = target_shares(rows, px, a1_sig, held=held, stale=is_stale, mon=mon)
     tgt = {r["code"]: (ts_[r["code"]], r.get("name", "")) for r in rows}
     if A1_TICKER in ts_:
         tgt[A1_TICKER] = (ts_[A1_TICKER], "0050")
@@ -472,7 +554,6 @@ def nth_trading_day_of_month(d: date) -> int:
 
 def auto(phase: str, retry: bool) -> int:
     check_stop()
-    n = nth_trading_day_of_month(_today())
     t = latest_target()
     if not t:
         print("沒有目標檔，結束"); return 0
@@ -480,16 +561,45 @@ def auto(phase: str, retry: bool) -> int:
     st = load_state().get(mon, {})
     today = _today()
     if phase == "open":
-        nn_should = (n == 1 and "open" not in st) or (n == 2 and retry and "open" in st and "retry" not in st)
+        # AC-8：不再用 nth_trading_day_of_month 決定 NN；改用共用換股日
+        rec = nn_rebalance_day.get_or_record(
+            mon, now_dt(), recorded_by="sim_trader", paper_dir=PAPER
+        )
+        D = None
+        if "error" in rec:
+            _log(f"無法取得 {mon} 換股日紀錄：{rec['error']}。今天不送 NN 單。")
+        else:
+            try:
+                D = date.fromisoformat(rec["rebalance_day"])
+            except Exception:
+                D = None
+
+        nn_done = _has_nn_open(mon, st)
+        nn_retried = _has_nn_retry(mon, st)
+        nn_should = False
+        kind = None
+        if D is not None and today >= D and not nn_done:
+            nn_should = True
+            kind = "nn_open"
+        elif nn_done and not nn_retried:
+            nn_day = _nn_open_day(mon, st)
+            if nn_day is not None:
+                next_d = _next_trading_day(nn_day)
+                if next_d is not None and today == next_d:
+                    nn_should = True
+                    kind = "nn_retry"
+
+        # AC-11：A1 單獨送單只在非 NN 換股／補單日，且用 AC-10 判斷；kind 維持原本的 "open"
         a1_placed_today = st.get("a1_last_day") == today.isoformat()
         sig, is_stale, why = _signal_for_day(today)
-        a1_need = _switched() and not is_stale and not a1_placed_today
-        if nn_should:
-            return run(True, "open" if n == 1 else "retry", only_a1=False)
+        a1_active = combo_active_for(mon)
+        a1_need = a1_active and not is_stale and not a1_placed_today
+
+        if nn_should and kind:
+            return run(True, kind, only_a1=False)
         elif a1_need:
-            # only A1 on non-1/2 days (AC-10)
             return run(True, "open", only_a1=True)
-        print(f"今天是本月第 {n} 個交易日，不需送單"); return 0
+        print(f"今天不需送 NN 單（D={D}，nn_done={nn_done}，retried={nn_retried}）"); return 0
     if st.get("last_trade_day") == today.isoformat():
         return reconcile()
     print("今天沒有送單，不對帳"); return 0
@@ -532,7 +642,10 @@ def snapshot() -> int:
     st = load_state()
     base = st.get("baseline") or {}
     legacy_raw = set((base.get("legacy_positions") or {}).keys()) if base else set()
-    legacy = {c for c in legacy_raw if not (_switched() and c == A1_TICKER)}
+    # AC-10：legacy 判斷改用 combo_active_for
+    t = latest_target()
+    mon = t[0] if t else ""
+    legacy = {c for c in legacy_raw if not (combo_active_for(mon) and c == A1_TICKER)}
     pos = []
     try:
         for p in api.list_positions(api.stock_account, unit=sj.constant.Unit.Share):

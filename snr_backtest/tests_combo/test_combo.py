@@ -12,13 +12,14 @@ import shutil
 import sys
 import tempfile
 import unittest
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 import importlib
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+TZ = timezone(timedelta(hours=8))
 
 
 class ComboTestBase(unittest.TestCase):
@@ -121,7 +122,14 @@ class TestCutoverAndBackup(ComboTestBase):
     def test_cutover_writes_backup_and_manifest(self):
         rows = [{"code": "2330", "weight": 1.0, "close": 1000.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
         self._write_target("2026-12", rows)
-        with patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test")}), \
+        fixed = date(2026, 12, 1)
+        rec = {"rebalance_day": fixed.isoformat(), "first_seen_at": "2026-12-01 09:00:00+0800", "recorded_by": "test"}
+        with patch.object(self.nn_paper, "_today", return_value=fixed), \
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 12, 1, 9, 0, tzinfo=TZ)), \
+             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test")}), \
+             patch.object(self.nn_paper, "fetch_opens", return_value={"2330": 1000.0, "0050": 100.0}), \
+             patch("nn_rebalance_day.get_or_record", return_value=rec), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"), \
              patch.object(self.nn_paper, "_equity", return_value=(0.0, 1_000_000.0)):
             self.nn_paper.daily()
         a = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
@@ -138,7 +146,14 @@ class TestCutoverAndBackup(ComboTestBase):
     def test_backup_fail_no_cutover(self):
         rows = [{"code": "2330", "weight": 1.0, "close": 1000.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
         self._write_target("2026-12", rows)
-        with patch.object(self.nn_paper, "_do_backup", return_value=False):
+        fixed = date(2026, 12, 1)
+        rec = {"rebalance_day": fixed.isoformat(), "first_seen_at": "2026-12-01 09:00:00+0800", "recorded_by": "test"}
+        with patch.object(self.nn_paper, "_today", return_value=fixed), \
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 12, 1, 9, 0, tzinfo=TZ)), \
+             patch.object(self.nn_paper, "fetch_opens", return_value={"2330": 1000.0, "0050": 100.0}), \
+             patch("nn_rebalance_day.get_or_record", return_value=rec), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"), \
+             patch.object(self.nn_paper, "_do_backup", return_value=False):
             with self.assertRaises(SystemExit):
                 self.nn_paper.daily()
         a = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
@@ -155,7 +170,15 @@ class TestRebalanceAndCash(ComboTestBase):
         (self.paper / "account.json").write_text(json.dumps(a), encoding="utf-8")
         rows = [{"code": "2330", "weight": 1.0, "close": 100.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
         self._write_target("2026-12", rows)
-        with patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (100.0, "test")}):
+        fixed = date(2026, 12, 1)
+        rec = {"rebalance_day": fixed.isoformat(), "first_seen_at": "2026-12-01 09:00:00+0800", "recorded_by": "test"}
+        with patch.object(self.nn_paper, "_today", return_value=fixed), \
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 12, 1, 9, 0, tzinfo=TZ)), \
+             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (100.0, "test")}), \
+             patch.object(self.nn_paper, "fetch_opens", return_value={"2330": 100.0, "0050": 100.0}), \
+             patch("nn_rebalance_day.get_or_record", return_value=rec), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"), \
+             patch.object(self.nn_paper, "latest_target", return_value=("2026-12", rows)):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
         self.assertGreaterEqual(a2["a1"]["cash"], 399_000)
@@ -237,7 +260,14 @@ class TestBackupLocation(ComboTestBase):
     def test_backup_outside_paper_nn(self):
         rows = [{"code": "2330", "weight": 1.0, "close": 1000.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
         self._write_target("2026-12", rows)
-        with patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test")}):
+        fixed = date(2026, 12, 1)
+        rec = {"rebalance_day": fixed.isoformat(), "first_seen_at": "2026-12-01 09:00:00+0800", "recorded_by": "test"}
+        with patch.object(self.nn_paper, "_today", return_value=fixed), \
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 12, 1, 9, 0, tzinfo=TZ)), \
+             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test")}), \
+             patch.object(self.nn_paper, "fetch_opens", return_value={"2330": 1000.0, "0050": 100.0}), \
+             patch("nn_rebalance_day.get_or_record", return_value=rec), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         self.assertFalse(any(self.paper.rglob("backup_pre_combo_*")))
         self.assertTrue(any(self.backup.glob("backup_pre_combo_*")))
@@ -282,8 +312,11 @@ class TestAC10OnlyA1(ComboTestBase):
         sig = {"date": prev, "close": 25000, "ma200": 24000, "signal": "on", "source": "test", "stale": False}
         (self.paper / "a1_signal.json").write_text(json.dumps(sig), encoding="utf-8")
         self._write_target("2026-11", [{"code": "2330", "weight": 1.0, "close": 100.0, "rank": 1, "score": 1.0, "industry": "SEMI"}])
+        future_rec = {"rebalance_day": "2099-01-01", "first_seen_at": "2026-11-18 09:00:00+0800", "recorded_by": "test"}
         with patch.object(self.sim_trader, "_today", return_value=fixed), \
+             patch.object(self.sim_trader, "now_dt", return_value=datetime(2026, 11, 18, 9, 0, tzinfo=TZ)), \
              patch.object(self.sim_trader, "nth_trading_day_of_month", return_value=5), \
+             patch("nn_rebalance_day.get_or_record", return_value=future_rec), \
              patch.object(self.sim_trader, "login") as mlogin, \
              patch.object(self.sim_trader, "safe_place") as mplace, \
              patch.object(self.sim_trader, "make_order", return_value=MagicMock()), \
@@ -317,8 +350,11 @@ class TestAC10OnlyA1(ComboTestBase):
         prev = (fixed - timedelta(days=1)).isoformat()
         sig = {"date": prev, "close": 25000, "ma200": 24000, "signal": "on", "source": "test", "stale": False}
         (self.paper / "a1_signal.json").write_text(json.dumps(sig), encoding="utf-8")
+        future_rec = {"rebalance_day": "2099-01-01", "first_seen_at": "2026-11-18 09:00:00+0800", "recorded_by": "test"}
         with patch.object(self.sim_trader, "_today", return_value=fixed), \
+             patch.object(self.sim_trader, "now_dt", return_value=datetime(2026, 11, 18, 9, 0, tzinfo=TZ)), \
              patch.object(self.sim_trader, "nth_trading_day_of_month", return_value=5), \
+             patch("nn_rebalance_day.get_or_record", return_value=future_rec), \
              patch.object(self.sim_trader, "login") as mlogin, \
              patch.object(self.sim_trader, "safe_place") as mplace, \
              patch.object(self.sim_trader, "latest_target", return_value=("2026-11", [{"code": "2330", "weight": 1.0, "close": 100.0}])):
@@ -412,9 +448,13 @@ class TestNoOpenNoFill(ComboTestBase):
         (self.paper / "a1_signal.json").write_text(json.dumps(sig), encoding="utf-8")
         fixed = date(2026, 11, 18)
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 11, 18, 9, 0, tzinfo=TZ)), \
              patch.object(self.nn_paper, "fetch_open", return_value=None), \
+             patch.object(self.nn_paper, "fetch_opens", side_effect=AssertionError("network")), \
              patch.object(self.nn_paper, "fetch_closes", return_value={}), \
-             patch.object(self.nn_paper.tw_calendar, "is_trading_day", return_value=True):
+             patch.object(self.nn_paper.tw_calendar, "is_trading_day", return_value=True), \
+             patch.object(self.nn_paper, "latest_target", return_value=None), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
         self.assertEqual(a2["a1"]["shares"], 0)
@@ -430,8 +470,13 @@ class TestCutoverSplit(ComboTestBase):
         rows = [{"code": "2330", "weight": 1.0, "close": 1000.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
         self._write_target("2026-12", rows)
         fixed = date(2026, 11, 18)
+        rec = {"rebalance_day": fixed.isoformat(), "first_seen_at": "2026-11-18 09:00:00+0800", "recorded_by": "test"}
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
-             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test")}):
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 11, 18, 9, 0, tzinfo=TZ)), \
+             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test")}), \
+             patch.object(self.nn_paper, "fetch_opens", return_value={"2330": 1000.0, "0050": 100.0}), \
+             patch("nn_rebalance_day.get_or_record", return_value=rec), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
         self.assertIn("combo_since", a)
@@ -470,8 +515,13 @@ class TestMonthlyRebalance(ComboTestBase):
         rows = [{"code": "2330", "weight": 1.0, "close": 1500.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
         self._write_target("2026-12", rows)
         fixed = date(2026, 12, 1)
+        rec = {"rebalance_day": fixed.isoformat(), "first_seen_at": "2026-12-01 09:00:00+0800", "recorded_by": "test"}
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
-             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1500.0, "test"), "0050": (100.0, "test")}):
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 12, 1, 9, 0, tzinfo=TZ)), \
+             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1500.0, "test"), "0050": (100.0, "test")}), \
+             patch.object(self.nn_paper, "fetch_opens", return_value={"2330": 1500.0, "0050": 100.0}), \
+             patch("nn_rebalance_day.get_or_record", return_value=rec), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
         eq = a2["equity"]
@@ -500,8 +550,13 @@ class TestMonthlyRebalance(ComboTestBase):
         rows = [{"code": "2330", "weight": 1.0, "close": 700.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
         self._write_target("2026-12", rows)
         fixed = date(2026, 12, 1)
+        rec = {"rebalance_day": fixed.isoformat(), "first_seen_at": "2026-12-01 09:00:00+0800", "recorded_by": "test"}
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
-             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (700.0, "test")}):
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 12, 1, 9, 0, tzinfo=TZ)), \
+             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (700.0, "test")}), \
+             patch.object(self.nn_paper, "fetch_opens", return_value={"2330": 700.0, "0050": 100.0}), \
+             patch("nn_rebalance_day.get_or_record", return_value=rec), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
         eq = a2["equity"]
@@ -533,8 +588,13 @@ class TestMonthlyRebalance(ComboTestBase):
         rows = [{"code": "2330", "weight": 1.0, "close": 1000.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
         self._write_target("2026-12", rows)
         fixed = date(2026, 12, 1)
+        rec = {"rebalance_day": fixed.isoformat(), "first_seen_at": "2026-12-01 09:00:00+0800", "recorded_by": "test"}
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
-             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test"), "0050": (100.0, "test")}):
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 12, 1, 9, 0, tzinfo=TZ)), \
+             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test"), "0050": (100.0, "test")}), \
+             patch.object(self.nn_paper, "fetch_opens", return_value={"2330": 1000.0, "0050": 100.0}), \
+             patch("nn_rebalance_day.get_or_record", return_value=rec), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
         a1_shares = next(p["shares"] for p in a2["positions"] if p["ticker"] == "0050")
@@ -560,9 +620,13 @@ class TestPositionNextDay(ComboTestBase):
         fixed = date(2026, 11, 17)
         open_px = 100.0
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 11, 17, 9, 0, tzinfo=TZ)), \
              patch.object(self.nn_paper, "fetch_open", return_value=open_px), \
+             patch.object(self.nn_paper, "fetch_opens", side_effect=AssertionError("network")), \
              patch.object(self.nn_paper, "fetch_closes", return_value={}), \
-             patch.object(self.nn_paper.tw_calendar, "is_trading_day", side_effect=lambda d: d.weekday() < 5):
+             patch.object(self.nn_paper.tw_calendar, "is_trading_day", side_effect=lambda d: d.weekday() < 5), \
+             patch.object(self.nn_paper, "latest_target", return_value=None), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
         self.assertGreater(a2["a1"]["shares"], 0)
@@ -581,9 +645,13 @@ class TestPositionNextDay(ComboTestBase):
         (self.paper / "a1_signal.json").write_text(json.dumps(sig), encoding="utf-8")
         fixed = date(2026, 11, 17)
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 11, 17, 9, 0, tzinfo=TZ)), \
              patch.object(self.nn_paper, "fetch_open", return_value=100.0), \
+             patch.object(self.nn_paper, "fetch_opens", side_effect=AssertionError("network")), \
              patch.object(self.nn_paper, "fetch_closes", return_value={}), \
-             patch.object(self.nn_paper.tw_calendar, "is_trading_day", return_value=True):
+             patch.object(self.nn_paper.tw_calendar, "is_trading_day", return_value=True), \
+             patch.object(self.nn_paper, "latest_target", return_value=None), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
         self.assertEqual(a2["a1"]["shares"], 0)
@@ -610,9 +678,13 @@ class TestSellTaxPath(ComboTestBase):
         cash_before = a["cash"]
         a1_cash_before = a["a1"]["cash"]
         with patch.object(self.nn_paper, "_today", return_value=fixed), \
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 11, 17, 9, 0, tzinfo=TZ)), \
              patch.object(self.nn_paper, "fetch_open", return_value=open_px), \
+             patch.object(self.nn_paper, "fetch_opens", side_effect=AssertionError("network")), \
              patch.object(self.nn_paper, "fetch_closes", return_value={}), \
-             patch.object(self.nn_paper.tw_calendar, "is_trading_day", side_effect=lambda d: d.weekday() < 5):
+             patch.object(self.nn_paper.tw_calendar, "is_trading_day", side_effect=lambda d: d.weekday() < 5), \
+             patch.object(self.nn_paper, "latest_target", return_value=None), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"):
             self.nn_paper.daily()
         a2 = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
         fill_price = open_px * 0.999
@@ -717,7 +789,14 @@ class TestA1CashCap(ComboTestBase):
         (self.paper / "account.json").write_text(json.dumps(a), encoding="utf-8")
         rows = [{"code": "2330", "weight": 1.0, "close": 1000.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
         self._write_target("2026-12", rows)
-        with patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test")}), \
+        fixed = date(2026, 12, 1)
+        rec = {"rebalance_day": fixed.isoformat(), "first_seen_at": "2026-12-01 09:00:00+0800", "recorded_by": "test"}
+        with patch.object(self.nn_paper, "_today", return_value=fixed), \
+             patch.object(self.nn_paper, "now_dt", return_value=datetime(2026, 12, 1, 9, 0, tzinfo=TZ)), \
+             patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test")}), \
+             patch.object(self.nn_paper, "fetch_opens", return_value={"2330": 1000.0, "0050": 100.0}), \
+             patch("nn_rebalance_day.get_or_record", return_value=rec), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"), \
              patch.object(self.nn_paper, "_do_backup", return_value=True):
             self.nn_paper.daily()
         a_after = json.loads((self.paper / "account.json").read_text(encoding="utf-8"))
