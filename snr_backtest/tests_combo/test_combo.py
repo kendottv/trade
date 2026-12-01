@@ -781,5 +781,46 @@ class TestA1CashCap(ComboTestBase):
         self.assertGreaterEqual(a["cash"], 0.0)
         self.assertLessEqual(a["a1"]["cash"], a["cash"] + 1e-4)
 
+    def test_rebalance_first_a1_cash_write_respects_cap(self):
+        """AC-6 補強：攔截 rebalance 中 a1['cash'] 第一次被寫入的值，斷言 <= 當下 acct['cash']。
+        對應 :335。拿掉 :335 時第一次寫入的大值會 > 帳戶現金，斷言失敗。
+        """
+        class TrackingA1(dict):
+            def __init__(self, acct, *args, **kwargs):
+                super().__init__(*args, **kwargs)
+                self._acct = acct
+                self.first_cash = None
+                self.acct_cash_at_first = None
+            def __setitem__(self, key, value):
+                if key == "cash" and self.first_cash is None:
+                    self.first_cash = value
+                    self.acct_cash_at_first = self._acct.get("cash")
+                super().__setitem__(key, value)
+
+        a = {
+            "cash": 30000.0,
+            "equity": 1005000.0,
+            "positions": [
+                {"ticker": "2330", "name": "TSMC", "shares": 970, "avg_price": 1000.0, "last": 1000.0,
+                 "entry_date": "2026-11-01", "entry_snr": None, "time_stop_count": 0, "trail_armed": False,
+                 "nn_rank": 1, "nn_score": 1, "industry": "SEMI"},
+                {"ticker": "0050", "name": "元大台灣50", "shares": 50, "avg_price": 100.0, "last": 100.0,
+                 "entry_date": "2026-11-01", "entry_snr": None, "time_stop_count": 0, "trail_armed": False,
+                 "nn_rank": None, "nn_score": None, "industry": "ETF"},
+            ],
+            "combo_since": "2026-11-01",
+            "strategy": "nn3_60_a1_40",
+            "last_target": "2026-11",
+            "paper_only": True,
+        }
+        a["a1"] = TrackingA1(a, target_ntd=400000.0, cash=10000.0, shares=50, state="holding")
+        rows = [{"code": "2330", "weight": 1.0, "close": 1000.0, "rank": 1, "score": 1.0, "industry": "SEMI"}]
+        with patch.object(self.nn_paper, "fetch_closes", return_value={"2330": (1000.0, "test"), "0050": (100.0, "test")}), \
+             patch.object(self.nn_paper.stock_names, "refresh_if_old"), \
+             patch.object(self.nn_paper, "_session_day", return_value="2026-12-01"):
+            self.nn_paper.rebalance(a, "2026-12", rows, cutover=False)
+        self.assertIsNotNone(a["a1"].first_cash)
+        self.assertLessEqual(a["a1"].first_cash, a["a1"].acct_cash_at_first + 1e-4)
+
 if __name__ == "__main__":
     unittest.main()

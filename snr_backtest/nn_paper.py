@@ -350,11 +350,12 @@ def rebalance(acct: dict, mon: str, rows: list[dict], cutover: bool = False) -> 
                             "price": round(fill_price, 4), "shares": q})
             elif cur_shares < tgt_shares:
                 fill_price = px[A1_TICKER] * (1 + s["slippage"])
-                max_by_cash = int(a1["cash"] / (fill_price * (1 + s["buy_fee"])))
+                available = min(a1["cash"], acct["cash"])
+                max_by_cash = int(available / (fill_price * (1 + s["buy_fee"])))
                 q = min(tgt_shares - cur_shares, max_by_cash)
                 if q > 0:
                     cost = buy_cost(q, fill_price, COMM_RATE, COMM_MIN)
-                    if cost <= a1["cash"] + 1e-8:
+                    if cost <= available + 1e-8:
                         acct["cash"] -= cost
                         a1["cash"] -= cost
                         a1_pos["shares"] += q
