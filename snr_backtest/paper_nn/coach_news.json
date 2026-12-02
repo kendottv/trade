@@ -1,216 +1,169 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-01 21:30:10+08:00",
+ "as_of": "2026-12-02 21:30:07+08:00",
  "window_hours": 24,
- "news_count": 314,
+ "news_count": 315,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 63
+   "count": 71
   },
   {
    "keyword": "輝達",
-   "count": 44
+   "count": 49
   },
   {
    "keyword": "半導體",
-   "count": 21
+   "count": 38
   },
   {
    "keyword": "Fed/利率",
-   "count": 20
-  },
-  {
-   "keyword": "PCB/載板",
-   "count": 9
-  },
-  {
-   "keyword": "匯率",
-   "count": 8
-  },
-  {
-   "keyword": "記憶體",
-   "count": 5
+   "count": 10
   },
   {
    "keyword": "關稅/貿易",
-   "count": 4
-  },
-  {
-   "keyword": "航運",
-   "count": 3
+   "count": 8
   },
   {
    "keyword": "伺服器",
-   "count": 2
+   "count": 6
+  },
+  {
+   "keyword": "機器人",
+   "count": 6
+  },
+  {
+   "keyword": "金融",
+   "count": 5
+  },
+  {
+   "keyword": "匯率",
+   "count": 3
+  },
+  {
+   "keyword": "電動車",
+   "count": 3
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 31
+   "count": 34
   },
   {
    "code": "2317",
    "name": "鴻海",
-   "count": 10
+   "count": 11
+  },
+  {
+   "code": "2881",
+   "name": "富邦金",
+   "count": 7
   },
   {
    "code": "2454",
    "name": "聯發科",
-   "count": 9
-  },
-  {
-   "code": "2890",
-   "name": "永豐金",
-   "count": 8
-  },
-  {
-   "code": "3037",
-   "name": "欣興",
-   "count": 6
-  },
-  {
-   "code": "2313",
-   "name": "華通",
-   "count": 5
-  },
-  {
-   "code": "1303",
-   "name": "南亞",
-   "count": 3
-  },
-  {
-   "code": "3231",
-   "name": "緯創",
-   "count": 3
+   "count": 4
   },
   {
    "code": "6526",
    "name": "達發",
+   "count": 3
+  },
+  {
+   "code": "6443",
+   "name": "元晶",
+   "count": 3
+  },
+  {
+   "code": "3491",
+   "name": "昇達科",
+   "count": 3
+  },
+  {
+   "code": "4716",
+   "name": "大立",
    "count": 2
   },
   {
-   "code": "1473",
-   "name": "台南",
+   "code": "5410",
+   "name": "國眾",
+   "count": 2
+  },
+  {
+   "code": "2367",
+   "name": "燿華",
    "count": 2
   }
  ],
- "held_mentions": [
-  {
-   "held": [
-    "1303 南亞"
-   ],
-   "title": "迎向實體AI時代！經部砸5.7億攜手車輛中心啟用T-City 與漢翔打造陸空驗證網",
-   "link": "https://news.cnyes.com/news/id/6677424"
-  },
-  {
-   "held": [
-    "2408 南亞科"
-   ],
-   "title": "12／1台股雷達｜大盤續上攻南亞科、華通、永光強勢漲停原因曝- 證券",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UamxkR055bENXS0YzYnhhWnU3MUNYVlplT2JfUEFnUE1XQms1cG1ITm5UZWtpSXBUUnpPdnVKaS1XaU5fLUNFdk5nUjdndXl6ZUlQVlJPOURaeGpBZ3Bj?oc=5"
-  },
-  {
-   "held": [
-    "1303 南亞"
-   ],
-   "title": "台塑化：因應業務需求斥資8.03億元 向南亞採購電力生產設備",
-   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNc2VWeURWWEQzYlg4WWlMWkQzVDNLUG8yUTRLTlFxZVM1Z1FVSWRBWTBhLWk3a1ZKVURtc0RETW1ZYzFLbzZhR0FHZGR2UC1UZU1sekQwTGcySjlnUFE4Unl5LVkwekRJOVIxRU13dUxtUk9ydHFHdm1aVWVTcGNjSzgwNFVaQXk4RkQwbHV5OTNwOFBBRk1iOWdFVW9GMFlzQXRPYmlzNHdMTWRuczZjRVhSMk1lLW84aTZWS1J5MXY4QjRWT1dNUlJFazlpUTRidFZLaWdPMmRwcXFmbmVtLWZBUXJUYkR5UE9sRjc1RW5pQmd2RHlOcG45a3hvb2xnVHE3MThnQlFSRER3UTBjbGJaUkhFZTJ3VmE3SG1TdktFbkV3Vk9iRlZNMVVodWl5eFZEZU1VWEpqR1JSTEFmaTJEU3M4WjFXYlU3MWxOdjg5ZTdoVnpHbDJoWl85bDdJNW1iYXkxSXd6N2hWNzBJYmRsZ3ZGU1hiR3dpZFBMbGp3RVU?oc=5"
-  },
-  {
-   "held": [
-    "1303 南亞"
-   ],
-   "title": "亞洲準譯12月8日登興櫃 鎖定台灣與日本市場",
-   "link": "https://news.cnyes.com/news/id/6677303"
-  },
-  {
-   "held": [
-    "3443 創意"
-   ],
-   "title": "〈永豐金投資展望〉2027迎「MAIGA」時代！資金轉進ASIC與太空商機 標普500上看9000點",
-   "link": "https://news.cnyes.com/news/id/6677022"
-  },
-  {
-   "held": [
-    "3189 景碩"
-   ],
-   "title": "【1201台股盤後】台幣貶壓壓回台積電、櫃買強彈逾4%！明日緊盯小非農與科技財報，投本比鎖定【全新】、【景碩】、【富世達】",
-   "link": "https://news.google.com/rss/articles/CBMikwVBVV95cUxPODlBMUstVTlDWVdIR2ZkckZEaUFyTkJEOEt0R1o0U3lSWmZONzc0bkFqOVRrMHQ4aFVqbkZxY0NLTnVlWVY1YzhwVTRqT09HbTFxNVU0ZzEza0J2X3R5N1BOdWthcXJjUFZYOERCNFdoQXVLLW1kUE5kbDNYVlp2a0RNTEdSN0NLa1d4WHJZTVZjdEVRQkpPazZXS3dlSDUxdUs4TTJ1OVJ3MmNybnYwWm0tYXRFN2R2aVBqZ0dMNml4MGZuNzNlbFhSVU9HQko2Uk00czhUVFBqQWV2cFZicmRZcXAxekgzbE1tVUFkU3FYSlZ4OS1VZ1BrNC1NaWhGSjM1d0YwWElXLURlWUdGQ3V0ZXJ3WklWMVRreHhjV2pnai1pNjk3SVQzcDl3OHVDUHIzVkVBQTdyVDM2MTZacGtSSHR2cDNvM3Nha09wa1lFU2dzc1h6YW5CcWowdnRfekV2QnEwSDlGTWt6dllHamRaeEhNV3VBNnBFX3hhVFdYYml2MHhkY2pKV0I4a1pnYVJzdGdrMERGV1hzLTY4UXJXMUxZMi1nZ2U3WmxvNVp1NkZIOXJMSFRSbXNnQ25SNl9jc0lOYlpXaUtMN1FlOC1RRHpuMGhaRWoxYWg4dTFTcVA2bDIxYk9lbDJRZUNXQktnTEhleHBobVZxS254bnI0VkNodFVYVE1ELXhhMnRTY0NVY0MzSWVpQmVROU81RFdDa0NuS2p5MDFweEhGRU82S1lrQjVidW5LSlE5R3ViOUlMM3BaeUN3aFZTaGxUUFZ5b2I1R1NUbnlzNUZJZzlDS0hrVmNvb2lPdnlyXzZWT18wd245anJVRjRNSmtVMWpkbU8yVU5BMDladUlmMnlEQQ?oc=5"
-  },
-  {
-   "held": [
-    "3189 景碩"
-   ],
-   "title": "台股PCB「11匹脫疆馬」直衝漲停！欣興連2根秒轟112億、景碩狂炸136億 南電也硬起來了",
-   "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOVjNmV1lRbDNqczJVajI0NzJjVkdDUWxKZWRocjRTNHdlZ1RYSldrRzRDY2JIX1VSRXdEY09CcFlLa2NRbmFSTzNDaGc1ekRnOGxmM1JaV2l3T3dSbld3eHA0ZnR1SVo4YUNJbHdOTm9vcGNXbmRWdnRpcm1pV1VrT2NFeUZiREIzaHVLMXBkMGhxcTd4aHF3UnlzSjJkajU5MGFtREZoS1NUM3VMY2FCc1FaT0N0SGdZQWlFLTZfVXVnNWthWWI2N2hHZFU3QlZYSmNSTzA4WTBfQVVldjFtZjRuVHlFYW1lcDk3Q3NpWWhzWXBienRNR1JEU0R6bldQWGl0ZTZDRlMzZEgtRFIwd3ZHdFV6VkJMNlFqUC1kMzI3MFUxR2Z6MDF0S3IyQjBlTzJsWkVlYnBsX08yV2hIb0dGbmFfUmZLNzZaM1pXVjZjbGh2aHZ6N2lvZGtLbl9wZXFqTzNzZ0lBOUx6c0FjUjE4RGNOel9F?oc=5"
-  }
- ],
- "held_mention_count": 7,
+ "held_mentions": [],
+ "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-01 21:28",
-   "title": "金礦ETF掛牌遇逆風！貝萊德009834、009835雙雙收跌平盤以下",
-   "link": "https://news.cnyes.com/news/id/6676865",
+   "time": "12-02 21:23",
+   "title": "機械公會攜工研院推動AI落地 加速百工百業智慧升級布局全球",
+   "link": "https://news.cnyes.com/news/id/6678504",
+   "publisher": "鉅亨網",
+   "stocks": [
+    "6579 研揚",
+    "6603 富強鑫"
+   ]
+  },
+  {
+   "time": "12-02 21:20",
+   "title": "美國11月小非農就業新增7.6萬人 略優預期",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93TS1YVi1mUnhRSW5GZ0c0Y216NVFkbXRwTk95NTRGY05TaXp6MGVNaVVFUTYtOFB2My1LZnZuVkwyYlltUGk2QXJlb1VrLTA?oc=5",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "12-01 21:18",
-   "title": "迎向實體AI時代！經部砸5.7億攜手車輛中心啟用T-City 與漢翔打造陸空驗證網",
-   "link": "https://news.cnyes.com/news/id/6677424",
+   "time": "12-02 21:15",
+   "title": "【美股盤前】Duo中國銷量崩盤！蘋果傳減產 螢幕破裂免費換機也沒了？",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-duo%E4%B8%AD%E5%9C%8B%E9%8A%B7%E9%87%8F%E5%B4%A9%E7%9B%A4-%E8%98%8B%E6%9E%9C%E5%82%B3%E6%B8%9B%E7%94%A2-%E8%9E%A2%E5%B9%95%E7%A0%B4%E8%A3%82%E5%85%8D%E8%B2%BB%E6%8F%9B%E6%A9%9F%E4%B9%9F%E6%B2%92%E4%BA%86-131500766.html",
+   "publisher": "yahoo_intl",
+   "stocks": []
+  },
+  {
+   "time": "12-02 21:10",
+   "title": "莊大立看明年機械業景氣穩步向上 AI助攻迎向高附加價值轉型",
+   "link": "https://news.cnyes.com/news/id/6678515",
    "publisher": "鉅亨網",
    "stocks": [
-    "1303 南亞",
-    "2458 義隆",
-    "2634 漢翔"
+    "4716 大立"
    ]
   },
   {
-   "time": "12-01 21:15",
-   "title": "【美股盤前】黃仁勳今22點接受閉門問話 2巨頭再喊放慢AI開發！真相曝",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E9%BB%83%E4%BB%81%E5%8B%B3%E4%BB%8A22%E9%BB%9E%E6%8E%A5%E5%8F%97%E9%96%89%E9%96%80%E5%95%8F%E8%A9%B1-2%E5%B7%A8%E9%A0%AD%E5%86%8D%E5%96%8A%E6%94%BE%E6%85%A2ai%E9%96%8B%E7%99%BC-%E7%9C%9F%E7%9B%B8%E6%9B%9D-131500465.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "12-01 21:12",
-   "title": "台股站上41000還能進場？杜金龍曝95％持股布局 《鋒燦晶算師》解析12月選股策略",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PVEpnTzlDQUQ5WE1VQXRmZXBlcGlMSnR4N1M1Tnl0b09hckRTdHhpbjF4YUFxUFB5ZEswQmVkVjVLdDFVYlktX1BYbw?oc=5",
-   "publisher": "FTNN新聞",
-   "stocks": []
-  },
-  {
-   "time": "12-01 21:09",
-   "title": "〈社論〉美國關稅攻勢不斷，台灣能保自主性？",
-   "link": "https://tw.news.yahoo.com/%E7%A4%BE%E8%AB%96-%E7%BE%8E%E5%9C%8B%E9%97%9C%E7%A8%85%E6%94%BB%E5%8B%A2%E4%B8%8D%E6%96%B7-%E5%8F%B0%E7%81%A3%E8%83%BD%E4%BF%9D%E8%87%AA%E4%B8%BB%E6%80%A7-130917004.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "12-01 21:06",
-   "title": "【即時新聞】美股iShares BB評級企業債券ETF(HYBB)宣布配息0.2373美元，殖利率達6.88%",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd3h2NjYwQ3NoRzV3VklrZG9LV0d4YmNsRUVoTjdZN3NHZjZicTZBTUhFZjVTdUwtUmUyc011V05ZaHBXOF9heEh1WGowNkhuOU5YdW1ReWJVc005Y1dNRTVNcldrLVZsM1BWanRCMzZMZUJZU05WTjA3LW9RNDVBRVVMZDdRdHRZa3paU1Rnam0?oc=5",
-   "publisher": "CMoney投資網誌",
-   "stocks": []
-  },
-  {
-   "time": "12-01 21:04",
-   "title": "輝達明年「發射太空AI」 聯手SpaceX打造軌道資料中心",
-   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%98%8E%E5%B9%B4-%E7%99%BC%E5%B0%84%E5%A4%AA%E7%A9%BAai-%E8%81%AF%E6%89%8Bspacex%E6%89%93%E9%80%A0%E8%BB%8C%E9%81%93%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83-130400933.html",
-   "publisher": "yahoo_intl",
+   "time": "12-02 21:08",
+   "title": "「天降黃金雨要拿水桶接！」創下逾6萬倍報酬的巴菲特留下的6大投資箴言",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CTXUyX3Ffak1TYk80TlZpWE50Z2tzOEdsMzZ1S0RBNVZxeEFNSkctSUV1UVZUS205MnVJcEliZ1VhMnRNWUJyM1lQaVIwU1k?oc=5",
+   "publisher": "鉅亨網",
    "stocks": [
-    "4585 達明"
+    "4503 金雨"
    ]
   },
   {
-   "time": "12-01 21:02",
-   "title": "TWA00 加權指數 - 美股動態 強強聯手 輝達和 Cerebras 宣布重磅合作... - 股市爆料同學會",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4aXZMdWtBbEM1QVVPOTRia3BkbzNLdDZ6bWRlcEs2aGdvd0lNY0Itb0xjT0VsNUQtb1BaSVVMYUxVdU1KTVc1ZHN4UWxrWEtxUllyZHVCLWg?oc=5",
-   "publisher": "CMoney",
+   "time": "12-02 21:06",
+   "title": "輝達偕SpaceX進軍太空運算！「這太陽能廠」受此激勵直衝漲停 三大法人連買5日又掃入5824張",
+   "link": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E5%81%95spacex%E9%80%B2%E8%BB%8D%E5%A4%AA%E7%A9%BA%E9%81%8B%E7%AE%97-%E9%80%99%E5%A4%AA%E9%99%BD%E8%83%BD%E5%BB%A0-%E5%8F%97%E6%AD%A4%E6%BF%80%E5%8B%B5%E7%9B%B4%E8%A1%9D%E6%BC%B2%E5%81%9C-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E9%80%A3%E8%B2%B75%E6%97%A5%E5%8F%88%E6%8E%83%E5%85%A55824%E5%BC%B5-130600734.html",
+   "publisher": "yahoo_intl",
    "stocks": []
+  },
+  {
+   "time": "12-02 21:04",
+   "title": "黃仁勳國會聽證…美股漲跌不一 台指期夜盤以盤待變",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QdzZWaE9aNU9sQ283Q2h2MW5DbzJFMG4ydlJzcDlsWjBmTkllTjNQanZpemxybnlJdkJLQjZSbnFSMzhYTHd4aUpiRmt3NU110gFWQVVfeXFMUFBwaTRfS2tncHBvdEtRaXdkdjMzVS1JaXlrZHA2ajF0Q09oek5xa2VGb2Q3eU04UHR4X3N6SHhJck8yWi1EMHMyNXNxN041VUpNaTk0OHc?oc=5",
+   "publisher": "UDN",
+   "stocks": []
+  },
+  {
+   "time": "12-02 21:01",
+   "title": "巴菲特曾「重押台積電」又全數出清！錯過180億美元獲利 生前親吐原因",
+   "link": "https://tw.news.yahoo.com/%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%9B%BE-%E9%87%8D%E6%8A%BC%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%8F%88%E5%85%A8%E6%95%B8%E5%87%BA%E6%B8%85-%E9%8C%AF%E9%81%8E180%E5%84%84%E7%BE%8E%E5%85%83%E7%8D%B2%E5%88%A9-%E7%94%9F%E5%89%8D%E8%A6%AA%E5%90%90%E5%8E%9F%E5%9B%A0-130108490.html",
+   "publisher": "yahoo_tw_market",
+   "stocks": [
+    "2330 台積電"
+   ]
   }
  ],
  "sources": {

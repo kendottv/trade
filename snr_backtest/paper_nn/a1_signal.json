@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-02",
+  "close": 41252.01,
+  "ma200": 41831.1469,
+  "signal": "off",
+  "source": "data/yahoo",
+  "stale": false
+}
