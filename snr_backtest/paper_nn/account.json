@@ -1,6 +1,6 @@
 {
-  "cash": 337753.77,
-  "equity": 856347.42,
+  "cash": 80.66478680633008,
+  "equity": 845973.62,
   "initial_cash": 1000000.0,
   "positions": [
     {
@@ -15,8 +15,8 @@
       "nn_rank": 33,
       "nn_score": 0.0071637826,
       "industry": "食品工業",
-      "last": 24.3,
-      "price_src": "shioaji 2026-12-03 13:30"
+      "last": 24.45,
+      "price_src": "shioaji 2026-12-04 13:30"
     },
     {
       "ticker": "6870",
@@ -30,8 +30,8 @@
       "nn_rank": 38,
       "nn_score": 0.0067313476,
       "industry": "數位雲端",
-      "last": 659.0,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "last": 624.0,
+      "price_src": "shioaji 2026-12-04 14:30"
     },
     {
       "ticker": "1260",
@@ -45,8 +45,8 @@
       "nn_rank": 1,
       "nn_score": 0.013062224,
       "industry": "未知",
-      "last": 30.5,
-      "price_src": "shioaji 2026-12-03 11:40"
+      "last": 29.45,
+      "price_src": "shioaji 2026-12-04 13:56"
     },
     {
       "ticker": "6958",
@@ -60,8 +60,8 @@
       "nn_rank": 2,
       "nn_score": 0.0123186745,
       "industry": "其他業",
-      "last": 15.1,
-      "price_src": "shioaji 2026-12-03 13:30"
+      "last": 15.4,
+      "price_src": "shioaji 2026-12-04 13:30"
     },
     {
       "ticker": "2923",
@@ -75,8 +75,8 @@
       "nn_rank": 3,
       "nn_score": 0.0119404895,
       "industry": "建材營造業",
-      "last": 35.45,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "last": 32.9,
+      "price_src": "shioaji 2026-12-04 14:30"
     },
     {
       "ticker": "2252",
@@ -90,8 +90,8 @@
       "nn_rank": 4,
       "nn_score": 0.011815391,
       "industry": "未知",
-      "last": 31.5,
-      "price_src": "shioaji 2026-12-03 14:58"
+      "last": 33.05,
+      "price_src": "shioaji 2026-12-04 14:02"
     },
     {
       "ticker": "6707",
@@ -105,8 +105,8 @@
       "nn_rank": 5,
       "nn_score": 0.011482785,
       "industry": "未知",
-      "last": 25.85,
-      "price_src": "shioaji 2026-12-03 14:56"
+      "last": 25.5,
+      "price_src": "shioaji 2026-12-04 14:59"
     },
     {
       "ticker": "1742",
@@ -120,8 +120,8 @@
       "nn_rank": 6,
       "nn_score": 0.010955205,
       "industry": "化學工業",
-      "last": 18.7,
-      "price_src": "shioaji 2026-12-03 13:30"
+      "last": 18.0,
+      "price_src": "shioaji 2026-12-04 14:30"
     },
     {
       "ticker": "5450",
@@ -135,8 +135,8 @@
       "nn_rank": 7,
       "nn_score": 0.009997881,
       "industry": "其他業",
-      "last": 13.0,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "last": 12.85,
+      "price_src": "shioaji 2026-12-04 14:30"
     },
     {
       "ticker": "2065",
@@ -150,8 +150,8 @@
       "nn_rank": 9,
       "nn_score": 0.008890947,
       "industry": "鋼鐵工業",
-      "last": 32.45,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "last": 32.0,
+      "price_src": "shioaji 2026-12-04 14:30"
     },
     {
       "ticker": "4706",
@@ -165,8 +165,8 @@
       "nn_rank": 11,
       "nn_score": 0.008435079,
       "industry": "化學工業",
-      "last": 42.65,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "last": 40.2,
+      "price_src": "shioaji 2026-12-04 14:30"
     },
     {
       "ticker": "1454",
@@ -181,7 +181,7 @@
       "nn_score": 0.008120408,
       "industry": "紡織纖維",
       "last": 12.3,
-      "price_src": "shioaji 2026-12-03 13:30"
+      "price_src": "shioaji 2026-12-04 13:30"
     },
     {
       "ticker": "6506",
@@ -196,7 +196,7 @@
       "nn_score": 0.007726767,
       "industry": "紡織纖維",
       "last": 18.05,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "price_src": "shioaji 2026-12-04 13:18"
     },
     {
       "ticker": "6021",
@@ -210,8 +210,8 @@
       "nn_rank": 14,
       "nn_score": 0.0077134967,
       "industry": "金融保險業",
-      "last": 42.3,
-      "price_src": "shioaji 2026-12-03 13:30"
+      "last": 41.3,
+      "price_src": "shioaji 2026-12-04 14:30"
     },
     {
       "ticker": "4807",
@@ -225,8 +225,8 @@
       "nn_rank": 15,
       "nn_score": 0.0075182677,
       "industry": "貿易百貨業",
-      "last": 33.15,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "last": 32.3,
+      "price_src": "shioaji 2026-12-04 14:30"
     },
     {
       "ticker": "3631",
@@ -240,8 +240,8 @@
       "nn_rank": 16,
       "nn_score": 0.007513506,
       "industry": "電子零組件業",
-      "last": 40.65,
-      "price_src": "shioaji 2026-12-03 13:30"
+      "last": 39.6,
+      "price_src": "shioaji 2026-12-04 14:30"
     },
     {
       "ticker": "1459",
@@ -255,8 +255,8 @@
       "nn_rank": 21,
       "nn_score": 0.006861874,
       "industry": "紡織纖維",
-      "last": 16.65,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "last": 16.6,
+      "price_src": "shioaji 2026-12-04 13:24"
     },
     {
       "ticker": "2527",
@@ -270,8 +270,8 @@
       "nn_rank": 22,
       "nn_score": 0.0068059443,
       "industry": "建材營造業",
-      "last": 39.55,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "last": 39.15,
+      "price_src": "shioaji 2026-12-04 13:30"
     },
     {
       "ticker": "3713",
@@ -285,8 +285,8 @@
       "nn_rank": 23,
       "nn_score": 0.006775871,
       "industry": "綠能環保",
-      "last": 14.5,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "last": 14.05,
+      "price_src": "shioaji 2026-12-04 13:30"
     },
     {
       "ticker": "3296",
@@ -300,23 +300,38 @@
       "nn_rank": 26,
       "nn_score": 0.006595967,
       "industry": "電子零組件業",
-      "last": 17.5,
-      "price_src": "shioaji 2026-12-03 14:30"
+      "last": 16.85,
+      "price_src": "shioaji 2026-12-04 14:30"
+    },
+    {
+      "ticker": "0050",
+      "name": "0050 元大台灣50",
+      "shares": 3377,
+      "avg_price": 99.992,
+      "entry_date": "2026-12-04",
+      "entry_snr": null,
+      "time_stop_count": 0,
+      "trail_armed": false,
+      "nn_rank": null,
+      "nn_score": null,
+      "industry": "ETF",
+      "last": 99.84974999999999,
+      "price_src": "open 2026-12-04"
     }
   ],
   "pending": [],
   "strategy": "nn3_60_a1_40",
   "created_at": "2026-10-29 23:52:41+0800",
-  "last_session": "2026-12-03",
+  "last_session": "2026-12-04",
   "last_target": "2026-11",
   "paper_only": true,
-  "updated_at": "2026-12-03 16:00:03+0800",
+  "updated_at": "2026-12-04 16:00:03+0800",
   "combo_since": "2026-12-02",
   "a1": {
     "target_ntd": 341622.01,
-    "cash": 337753.77,
-    "shares": 0,
-    "last_signal_date": "2026-12-02",
-    "state": "cash"
+    "cash": 80.66478680633008,
+    "shares": 3377,
+    "last_signal_date": "2026-12-03",
+    "state": "holding"
   }
 }

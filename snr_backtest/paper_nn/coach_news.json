@@ -1,16 +1,16 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-03 21:30:07+08:00",
+ "as_of": "2026-12-04 21:30:08+08:00",
  "window_hours": 24,
- "news_count": 222,
+ "news_count": 301,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 51
+   "count": 53
   },
   {
    "keyword": "輝達",
-   "count": 42
+   "count": 45
   },
   {
    "keyword": "半導體",
@@ -18,38 +18,43 @@
   },
   {
    "keyword": "Fed/利率",
-   "count": 8
-  },
-  {
-   "keyword": "機器人",
-   "count": 4
-  },
-  {
-   "keyword": "記憶體",
-   "count": 4
+   "count": 11
   },
   {
    "keyword": "匯率",
+   "count": 8
+  },
+  {
+   "keyword": "記憶體",
+   "count": 6
+  },
+  {
+   "keyword": "先進製程/封裝",
+   "count": 5
+  },
+  {
+   "keyword": "電動車",
+   "count": 4
+  },
+  {
+   "keyword": "機器人",
    "count": 3
   },
   {
-   "keyword": "金融",
+   "keyword": "PCB/載板",
    "count": 3
-  },
-  {
-   "keyword": "關稅/貿易",
-   "count": 2
-  },
-  {
-   "keyword": "航運",
-   "count": 2
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 17
+   "count": 37
+  },
+  {
+   "code": "2454",
+   "name": "聯發科",
+   "count": 11
   },
   {
    "code": "2317",
@@ -57,112 +62,118 @@
    "count": 8
   },
   {
-   "code": "2883",
-   "name": "凱基金",
+   "code": "2308",
+   "name": "台達電",
+   "count": 7
+  },
+  {
+   "code": "1301",
+   "name": "台塑",
+   "count": 6
+  },
+  {
+   "code": "2890",
+   "name": "永豐金",
+   "count": 4
+  },
+  {
+   "code": "6669",
+   "name": "緯穎",
+   "count": 4
+  },
+  {
+   "code": "3050",
+   "name": "鈺德",
    "count": 3
   },
   {
-   "code": "3038",
-   "name": "全台",
-   "count": 2
+   "code": "2449",
+   "name": "京元電子",
+   "count": 3
   },
   {
-   "code": "2855",
-   "name": "統一證",
-   "count": 2
-  },
-  {
-   "code": "5410",
-   "name": "國眾",
-   "count": 2
-  },
-  {
-   "code": "3372",
-   "name": "典範",
-   "count": 2
-  },
-  {
-   "code": "3017",
-   "name": "奇鋐",
-   "count": 2
-  },
-  {
-   "code": "2303",
-   "name": "聯電",
-   "count": 2
-  },
-  {
-   "code": "2409",
-   "name": "友達",
-   "count": 1
+   "code": "2383",
+   "name": "台光電",
+   "count": 3
   }
  ],
- "held_mentions": [],
- "held_mention_count": 0,
+ "held_mentions": [
+  {
+   "held": [
+    "6870 騰雲"
+   ],
+   "title": "台股下周一新增3檔處置股！「這檔散熱」近6日飆漲33%入列 聯一光處置期間到15日",
+   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8-%E6%96%B0%E5%A2%9E3%E6%AA%94%E8%99%95%E7%BD%AE%E8%82%A1-%E9%80%99%E6%AA%94%E6%95%A3%E7%86%B1-%E8%BF%916%E6%97%A5%E9%A3%86%E6%BC%B233-%E5%85%A5%E5%88%97-131500467.html"
+  }
+ ],
+ "held_mention_count": 1,
  "headlines": [
   {
-   "time": "12-03 21:15",
-   "title": "【美股盤前】英特爾估晶片缺貨延燒2027 現在是進場好時機？",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E8%8B%B1%E7%89%B9%E7%88%BE%E4%BC%B0%E6%99%B6%E7%89%87%E7%BC%BA%E8%B2%A8%E5%BB%B6%E7%87%922027-%E7%8F%BE%E5%9C%A8%E6%98%AF%E9%80%B2%E5%A0%B4%E5%A5%BD%E6%99%82%E6%A9%9F-131500778.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "12-03 21:12",
-   "title": "79%CEO將AI列投資首選 人形機器人迎量產潮 KPMG曝台灣2大突圍關鍵",
-   "link": "https://news.cnyes.com/news/id/6679655",
+   "time": "12-04 21:16",
+   "title": "450億美元NAND廠喊停！SK海力士子公司撤案 紐約州府點名川普政府",
+   "link": "https://news.cnyes.com/news/id/6680819",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "12-03 21:06",
-   "title": "美股23小時交易12/6上路 金管會：4家複委託券商搶頭香、14家陸續上線",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TWFF2R3lNYnRCTl9MNWRHUjU5dzgwV004V1ZaUVEzaFpzTWhBRzBWRjNIcWgtMWltLVc4aUVIN1A3SHN3VjU4dEUtbGlJMFE?oc=5",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-03 21:04",
-   "title": "德媒：德國將推太空武器計畫 投資金額達67億歐元",
-   "link": "https://tw.news.yahoo.com/%E5%BE%B7%E5%AA%92-%E5%BE%B7%E5%9C%8B%E5%B0%87%E6%8E%A8%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8%E8%A8%88%E7%95%AB-%E6%8A%95%E8%B3%87%E9%87%91%E9%A1%8D%E9%81%9467%E5%84%84%E6%AD%90%E5%85%83-130437428.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "12-03 21:01",
-   "title": "ChatGPT問世四年 付費用戶破億 比肩蘋果、微軟",
-   "link": "https://news.cnyes.com/news/id/6679665",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-03 21:00",
-   "title": "美股延長交易12/7上路 兆豐證無縫接軌推夜盤複委託",
-   "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E5%BB%B6%E9%95%B7%E4%BA%A4%E6%98%9312-7%E4%B8%8A%E8%B7%AF-%E5%85%86%E8%B1%90%E8%AD%89%E7%84%A1%E7%B8%AB%E6%8E%A5%E8%BB%8C%E6%8E%A8%E5%A4%9C%E7%9B%A4%E8%A4%87%E5%A7%94%E8%A8%97-130041683.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "12-03 21:00",
-   "title": "台股量縮熱門股也受影響？「這雙虎」齊收紅、三大法人掃貨近3.3萬張 敲進友達2萬張、投入5.37億元",
-   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E7%86%B1%E9%96%80%E8%82%A1%E4%B9%9F%E5%8F%97%E5%BD%B1%E9%9F%BF-%E9%80%99%E9%9B%99%E8%99%8E-%E9%BD%8A%E6%94%B6%E7%B4%85-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E6%8E%83%E8%B2%A8%E8%BF%913-3%E8%90%AC%E5%BC%B5-130000012.html",
+   "time": "12-04 21:15",
+   "title": "台股下周一新增3檔處置股！「這檔散熱」近6日飆漲33%入列 聯一光處置期間到15日",
+   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8-%E6%96%B0%E5%A2%9E3%E6%AA%94%E8%99%95%E7%BD%AE%E8%82%A1-%E9%80%99%E6%AA%94%E6%95%A3%E7%86%B1-%E8%BF%916%E6%97%A5%E9%A3%86%E6%BC%B233-%E5%85%A5%E5%88%97-131500467.html",
    "publisher": "yahoo_tw_market",
    "stocks": [
-    "2409 友達"
+    "6870 騰雲",
+    "8996 高力"
    ]
   },
   {
-   "time": "12-03 20:59",
-   "title": "美股延長交易12/7上路兆豐證無縫接軌推夜盤複委託| 證券",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVLXZWSnAtdmpGSGstLWcydmRhTmV6YzRBd29DNzlTcHhwdnRmM1RBZFdwWS1jeVk3ZHFPT3RYUVM1cTdmQi1LdjJrZWZKZHZFQ3NjRzVWZ1llb2FYVXc?oc=5",
-   "publisher": "中央社 CNA",
+   "time": "12-04 21:15",
+   "title": "【美股盤前】SpaceX和特斯拉終要合併？「這天」傳有希望",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-spacex%E5%92%8C%E7%89%B9%E6%96%AF%E6%8B%89%E7%B5%82%E8%A6%81%E5%90%88%E4%BD%B5-%E9%80%99%E5%A4%A9-%E5%82%B3%E6%9C%89%E5%B8%8C%E6%9C%9B-131500509.html",
+   "publisher": "yahoo_intl",
+   "stocks": []
+  },
+  {
+   "time": "12-04 21:11",
+   "title": "黃仁勳回鍋 輝達還得付出什麼代價？《WSJ》專欄作家這樣看",
+   "link": "https://news.cnyes.com/news/id/6680772",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-04 21:06",
+   "title": "蘇威元：全國唯一CMP研磨廠頌勝科技 台積先進製程夥伴毛利率57.3%",
+   "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQdll3RTRrX2VOZXlzY2hsVTJsX094X3BvQ2puNDBQQWRTcEpleHdqT285Yl83TjRCblVLQ1hPcWNUajVYakIya25CSERGOC02ak1JWE9BWlRhU1l6X3dnZHlvMzdaNXhHem0tMlR1VVIxUGEzNDlLX0N1d0NrNzg5Mmd3b1R2eTJ5QVhaSV94alJQQklhZUt4aWZwV3JzYkdUbnJSWjdBamNBUHBpZ0psSXlrSERScWk5cGNlN3lEU2cwV3JsQ2MxZ2dvS2lNVkJfSks0Z1JFQzhhY0FGZVY3X09vX3VpMTZ3RlMwd0xiTkdGdG5MQUdsTmxqa1VqbGtMckFrSXZGZzU1Q1VnTncySHNNeXBtMDZsMFlTMXVTTVJ5X3ZKMnB4R09VZmxIeC15dXJwc3dZU3pXcVRLSktOTjlsdFR6d2diMXRBUDRFTUxQUEpjVnVDSF8zX3k3T09UMXd3cmQ4NzNnVElMQmp2SHdUZHN0RlBuX2lPd0NJd3NLcndyVFgxQg?oc=5",
+   "publisher": "Yahoo股市",
+   "stocks": [
+    "7768 頌勝科技"
+   ]
+  },
+  {
+   "time": "12-04 21:02",
+   "title": "台股單日重挫千點｜新聞事件整理與重點摘要",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yUnBiNzNqNS15cDc0NUtybXc4a2ZJZ0hZNWNiN1lqaFNzUUZQaWJaZzl3NVpVbDRtT0hZSWhxd0E4RzREbmRaRk9UbVVvUE1tbkN5UlNkVFhZclJEM2daOHYwWGVyLUpGWnJDbUk4QlVRMFhsdlZkQ1doWGNRdw?oc=5",
+   "publisher": "Yahoo新聞",
+   "stocks": []
+  },
+  {
+   "time": "12-04 21:00",
+   "title": "AI推論｜Token用量增至年初44倍OpenRouter支出自10月初近乎持平",
+   "link": "https://news.cnyes.com/news/id/6680817",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-04 21:00",
+   "title": "升息預期升溫！美國貨幣基金單周吸金1243億美元 創六年半新高",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzTmk3b0dJUUROa20zWWE0LU5ncW1zbGxLQjNZc2tWeVhrMTdVM093LUZNRnp4YnRoZ2o2YkFNNGt6dTluZ0JCc0tiQnBxbjg?oc=5",
+   "publisher": "鉅亨網",
    "stocks": []
   }
  ],
  "sources": {
   "yahoo_tw_market": "ok (50)",
   "yahoo_intl": "ok (50)",
-  "gnews_tw": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+  "gnews_tw": "ok (100)",
   "gnews_us": "ok (100)",
   "cnyes_tw_stock": "ok (30)",
   "cnyes_us_stock": "ok (30)"
