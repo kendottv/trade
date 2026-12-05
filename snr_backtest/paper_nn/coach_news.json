@@ -1,172 +1,164 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-04 21:30:08+08:00",
+ "as_of": "2026-12-05 21:30:10+08:00",
  "window_hours": 24,
- "news_count": 301,
+ "news_count": 299,
  "hot_keywords": [
   {
-   "keyword": "AI",
-   "count": 53
+   "keyword": "輝達",
+   "count": 100
   },
   {
-   "keyword": "輝達",
-   "count": 45
+   "keyword": "AI",
+   "count": 61
   },
   {
    "keyword": "半導體",
-   "count": 25
+   "count": 39
   },
   {
-   "keyword": "Fed/利率",
+   "keyword": "伺服器",
    "count": 11
   },
   {
-   "keyword": "匯率",
-   "count": 8
+   "keyword": "Fed/利率",
+   "count": 10
   },
   {
    "keyword": "記憶體",
-   "count": 6
+   "count": 9
   },
   {
-   "keyword": "先進製程/封裝",
-   "count": 5
+   "keyword": "AI伺服器",
+   "count": 8
+  },
+  {
+   "keyword": "關稅/貿易",
+   "count": 3
   },
   {
    "keyword": "電動車",
-   "count": 4
-  },
-  {
-   "keyword": "機器人",
-   "count": 3
+   "count": 2
   },
   {
    "keyword": "PCB/載板",
-   "count": 3
+   "count": 2
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 37
-  },
-  {
-   "code": "2454",
-   "name": "聯發科",
-   "count": 11
+   "count": 42
   },
   {
    "code": "2317",
    "name": "鴻海",
-   "count": 8
+   "count": 10
   },
   {
-   "code": "2308",
-   "name": "台達電",
-   "count": 7
+   "code": "5706",
+   "name": "鳳凰",
+   "count": 9
   },
   {
-   "code": "1301",
-   "name": "台塑",
-   "count": 6
-  },
-  {
-   "code": "2890",
-   "name": "永豐金",
-   "count": 4
-  },
-  {
-   "code": "6669",
-   "name": "緯穎",
-   "count": 4
-  },
-  {
-   "code": "3050",
-   "name": "鈺德",
+   "code": "2324",
+   "name": "仁寶",
    "count": 3
   },
   {
-   "code": "2449",
-   "name": "京元電子",
+   "code": "2892",
+   "name": "第一金",
    "count": 3
   },
   {
-   "code": "2383",
-   "name": "台光電",
+   "code": "2303",
+   "name": "聯電",
    "count": 3
+  },
+  {
+   "code": "6568",
+   "name": "宏觀",
+   "count": 3
+  },
+  {
+   "code": "2357",
+   "name": "華碩",
+   "count": 2
+  },
+  {
+   "code": "3008",
+   "name": "大立光",
+   "count": 2
+  },
+  {
+   "code": "2454",
+   "name": "聯發科",
+   "count": 2
   }
  ],
- "held_mentions": [
-  {
-   "held": [
-    "6870 騰雲"
-   ],
-   "title": "台股下周一新增3檔處置股！「這檔散熱」近6日飆漲33%入列 聯一光處置期間到15日",
-   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8-%E6%96%B0%E5%A2%9E3%E6%AA%94%E8%99%95%E7%BD%AE%E8%82%A1-%E9%80%99%E6%AA%94%E6%95%A3%E7%86%B1-%E8%BF%916%E6%97%A5%E9%A3%86%E6%BC%B233-%E5%85%A5%E5%88%97-131500467.html"
-  }
- ],
- "held_mention_count": 1,
+ "held_mentions": [],
+ "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-04 21:16",
-   "title": "450億美元NAND廠喊停！SK海力士子公司撤案 紐約州府點名川普政府",
-   "link": "https://news.cnyes.com/news/id/6680819",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-04 21:15",
-   "title": "台股下周一新增3檔處置股！「這檔散熱」近6日飆漲33%入列 聯一光處置期間到15日",
-   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8-%E6%96%B0%E5%A2%9E3%E6%AA%94%E8%99%95%E7%BD%AE%E8%82%A1-%E9%80%99%E6%AA%94%E6%95%A3%E7%86%B1-%E8%BF%916%E6%97%A5%E9%A3%86%E6%BC%B233-%E5%85%A5%E5%88%97-131500467.html",
-   "publisher": "yahoo_tw_market",
+   "time": "12-05 21:16",
+   "title": "傳輝達突「審查台灣AI供應鏈」 外媒曝2台廠遭令暫停出貨",
+   "link": "https://tw.news.yahoo.com/%E5%82%B3%E8%BC%9D%E9%81%94%E7%AA%81-%E5%AF%A9%E6%9F%A5%E5%8F%B0%E7%81%A3ai%E4%BE%9B%E6%87%89%E9%8F%88-%E5%A4%96%E5%AA%92%E6%9B%9D2%E5%8F%B0%E5%BB%A0%E9%81%AD%E4%BB%A4%E6%9A%AB%E5%81%9C%E5%87%BA%E8%B2%A8-131600968.html",
+   "publisher": "yahoo_intl",
    "stocks": [
-    "6870 騰雲",
-    "8996 高力"
+    "2324 仁寶",
+    "2357 華碩"
    ]
   },
   {
-   "time": "12-04 21:15",
-   "title": "【美股盤前】SpaceX和特斯拉終要合併？「這天」傳有希望",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-spacex%E5%92%8C%E7%89%B9%E6%96%AF%E6%8B%89%E7%B5%82%E8%A6%81%E5%90%88%E4%BD%B5-%E9%80%99%E5%A4%A9-%E5%82%B3%E6%9C%89%E5%B8%8C%E6%9C%9B-131500509.html",
-   "publisher": "yahoo_intl",
+   "time": "12-05 21:15",
+   "title": "12月台股近10年勝率80％！盤點「16檔寵兒」迎內資作帳行情 達人曝「它」戰績十拿九穩",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZSjNRT1F5dEd0aVZDMlJwZ2M1M1RWdmgwcXMzazhSU2llSHZHeWhnQUUzTE1KaXlEOVc1WWFoeVZWZllSdDV1ejU1Zw?oc=5",
+   "publisher": "FTNN新聞",
    "stocks": []
   },
   {
-   "time": "12-04 21:11",
-   "title": "黃仁勳回鍋 輝達還得付出什麼代價？《WSJ》專欄作家這樣看",
-   "link": "https://news.cnyes.com/news/id/6680772",
+   "time": "12-05 21:10",
+   "title": "英法密談要烏克蘭打到2029年？「秘密通話紀錄」引爆外交風波、俄羅斯怒召英法大使",
+   "link": "https://news.cnyes.com/news/id/6681441",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "12-04 21:06",
-   "title": "蘇威元：全國唯一CMP研磨廠頌勝科技 台積先進製程夥伴毛利率57.3%",
-   "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQdll3RTRrX2VOZXlzY2hsVTJsX094X3BvQ2puNDBQQWRTcEpleHdqT285Yl83TjRCblVLQ1hPcWNUajVYakIya25CSERGOC02ak1JWE9BWlRhU1l6X3dnZHlvMzdaNXhHem0tMlR1VVIxUGEzNDlLX0N1d0NrNzg5Mmd3b1R2eTJ5QVhaSV94alJQQklhZUt4aWZwV3JzYkdUbnJSWjdBamNBUHBpZ0psSXlrSERScWk5cGNlN3lEU2cwV3JsQ2MxZ2dvS2lNVkJfSks0Z1JFQzhhY0FGZVY3X09vX3VpMTZ3RlMwd0xiTkdGdG5MQUdsTmxqa1VqbGtMckFrSXZGZzU1Q1VnTncySHNNeXBtMDZsMFlTMXVTTVJ5X3ZKMnB4R09VZmxIeC15dXJwc3dZU3pXcVRLSktOTjlsdFR6d2diMXRBUDRFTUxQUEpjVnVDSF8zX3k3T09UMXd3cmQ4NzNnVElMQmp2SHdUZHN0RlBuX2lPd0NJd3NLcndyVFgxQg?oc=5",
+   "time": "12-05 21:00",
+   "title": "三星驗證4奈米CPO光引擎光電整合邁入收發測試",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85UUFmdzg5Z2ZodGZQWGhFZWNWaUJBNGxWRkN5MnBxUzAtZHBPeUtGbG9kdHpIQzBDS29kQlE5TVhxcU1fdVc2dzBRU1p3aTQ?oc=5",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-05 21:00",
+   "title": "鎧俠斥19億日圓取得北上廠鄰地明年整地、用途未定",
+   "link": "https://news.cnyes.com/news/id/6681662",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-05 21:00",
+   "title": "幣安啟動千萬美元抗量子計畫先強化冷錢包、資助區塊鏈升級",
+   "link": "https://news.cnyes.com/news/id/6681660",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-05 21:00",
+   "title": "明年股利拚逾2.5元！中信金前十月可配股EPS達7.57元利多仍被外資賣「這金融」爆土洋對作遭砍19萬張淪賣超王",
+   "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQMGdWTjdTRzVpRWhBTzZ1MWpxN0NFRmx3Sml5X2JpTExOc0V3Rm1JWFI4cUx3VEt4WEJGejJZMWEwYk1hLWx0a29IV2tLZlMteDdmX1g4NjI4Y3FyWXpjemtGUU9TMU9CTC1SdVlrVUtjNHN0Y1hhRWRmR1l0R2FOVVpQMnJFb0ZEa1ZqbC02N1VmQWY3ME1fVWw1WnBUSnAzU1FGUUZjNHVtUlJyT0NBNldlYmhISGV3dWJlNE9HOENlVkJjZ1kxUWFZUHNUV3hzS0JXNnJPTXFBcnZhSEY5Z0JUX3BwSW5GSFdxSWhmY29xX29uQkU3MXFoWHliMzJQYkhiZ3hZd2N4MmhHSEpsLVlyTmh4NXBqTEoxem5aUVBQVmotY0drX1VJY205VXo3akNFczQ3cTA1cm0wYkJmQUdWSUJFZ1hGU3J6VHoyVkEtRlQ2eDZYTDRDMWxsZ0xad0JMOE5Vd1dkdjZuek1SZGQ1X01ZbHFKVGEtV1FiZ2tZUWlaTDdNRXk2VTQ4SlNVd2ZKMEMxTjlPV3RCN3hRVThucW1nZkZvRE9XR0Y2cmk3bDdXRmw5TW85TQ?oc=5",
    "publisher": "Yahoo股市",
    "stocks": [
-    "7768 頌勝科技"
+    "2891 中信金"
    ]
   },
   {
-   "time": "12-04 21:02",
-   "title": "台股單日重挫千點｜新聞事件整理與重點摘要",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yUnBiNzNqNS15cDc0NUtybXc4a2ZJZ0hZNWNiN1lqaFNzUUZQaWJaZzl3NVpVbDRtT0hZSWhxd0E4RzREbmRaRk9UbVVvUE1tbkN5UlNkVFhZclJEM2daOHYwWGVyLUpGWnJDbUk4QlVRMFhsdlZkQ1doWGNRdw?oc=5",
-   "publisher": "Yahoo新聞",
-   "stocks": []
-  },
-  {
-   "time": "12-04 21:00",
-   "title": "AI推論｜Token用量增至年初44倍OpenRouter支出自10月初近乎持平",
-   "link": "https://news.cnyes.com/news/id/6680817",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-04 21:00",
-   "title": "升息預期升溫！美國貨幣基金單周吸金1243億美元 創六年半新高",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzTmk3b0dJUUROa20zWWE0LU5ncW1zbGxLQjNZc2tWeVhrMTdVM093LUZNRnp4YnRoZ2o2YkFNNGt6dTluZ0JCc0tiQnBxbjg?oc=5",
-   "publisher": "鉅亨網",
+   "time": "12-05 20:45",
+   "title": "輝達跌破140美元能進場嗎？專家示警3大風險",
+   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E8%B7%8C%E7%A0%B4140%E7%BE%8E%E5%85%83%E8%83%BD%E9%80%B2%E5%A0%B4%E5%97%8E-%E5%B0%88%E5%AE%B6%E7%A4%BA%E8%AD%A63%E5%A4%A7%E9%A2%A8%E9%9A%AA-124558410.html",
+   "publisher": "yahoo_intl",
    "stocks": []
   }
  ],
