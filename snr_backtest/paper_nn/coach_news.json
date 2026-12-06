@@ -1,47 +1,47 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-05 21:30:10+08:00",
+ "as_of": "2026-12-06 21:30:07+08:00",
  "window_hours": 24,
- "news_count": 299,
+ "news_count": 267,
  "hot_keywords": [
   {
    "keyword": "輝達",
-   "count": 100
+   "count": 92
   },
   {
    "keyword": "AI",
-   "count": 61
+   "count": 66
   },
   {
    "keyword": "半導體",
-   "count": 39
+   "count": 57
   },
   {
    "keyword": "伺服器",
-   "count": 11
-  },
-  {
-   "keyword": "Fed/利率",
-   "count": 10
-  },
-  {
-   "keyword": "記憶體",
-   "count": 9
+   "count": 25
   },
   {
    "keyword": "AI伺服器",
-   "count": 8
+   "count": 23
   },
   {
-   "keyword": "關稅/貿易",
-   "count": 3
+   "keyword": "Fed/利率",
+   "count": 15
   },
   {
    "keyword": "電動車",
+   "count": 3
+  },
+  {
+   "keyword": "先進製程/封裝",
    "count": 2
   },
   {
-   "keyword": "PCB/載板",
+   "keyword": "關稅/貿易",
+   "count": 2
+  },
+  {
+   "keyword": "記憶體",
    "count": 2
   }
  ],
@@ -49,51 +49,51 @@
   {
    "code": "2330",
    "name": "台積電",
-   "count": 42
-  },
-  {
-   "code": "2317",
-   "name": "鴻海",
-   "count": 10
-  },
-  {
-   "code": "5706",
-   "name": "鳳凰",
-   "count": 9
+   "count": 35
   },
   {
    "code": "2324",
    "name": "仁寶",
-   "count": 3
-  },
-  {
-   "code": "2892",
-   "name": "第一金",
-   "count": 3
-  },
-  {
-   "code": "2303",
-   "name": "聯電",
-   "count": 3
-  },
-  {
-   "code": "6568",
-   "name": "宏觀",
-   "count": 3
+   "count": 22
   },
   {
    "code": "2357",
    "name": "華碩",
-   "count": 2
+   "count": 22
   },
   {
-   "code": "3008",
-   "name": "大立光",
-   "count": 2
+   "code": "2317",
+   "name": "鴻海",
+   "count": 8
   },
   {
-   "code": "2454",
-   "name": "聯發科",
+   "code": "5706",
+   "name": "鳳凰",
+   "count": 5
+  },
+  {
+   "code": "1303",
+   "name": "南亞",
+   "count": 3
+  },
+  {
+   "code": "1101",
+   "name": "台泥",
+   "count": 3
+  },
+  {
+   "code": "2891",
+   "name": "中信金",
+   "count": 3
+  },
+  {
+   "code": "2308",
+   "name": "台達電",
+   "count": 3
+  },
+  {
+   "code": "5410",
+   "name": "國眾",
    "count": 2
   }
  ],
@@ -101,9 +101,46 @@
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-05 21:16",
-   "title": "傳輝達突「審查台灣AI供應鏈」 外媒曝2台廠遭令暫停出貨",
-   "link": "https://tw.news.yahoo.com/%E5%82%B3%E8%BC%9D%E9%81%94%E7%AA%81-%E5%AF%A9%E6%9F%A5%E5%8F%B0%E7%81%A3ai%E4%BE%9B%E6%87%89%E9%8F%88-%E5%A4%96%E5%AA%92%E6%9B%9D2%E5%8F%B0%E5%BB%A0%E9%81%AD%E4%BB%A4%E6%9A%AB%E5%81%9C%E5%87%BA%E8%B2%A8-131600968.html",
+   "time": "12-06 21:25",
+   "title": "客戶根本找不到第二家！外媒點破台積電「最狂護城河」：現在買進最明智",
+   "link": "https://tw.news.yahoo.com/%E5%AE%A2%E6%88%B6%E6%A0%B9%E6%9C%AC%E6%89%BE%E4%B8%8D%E5%88%B0%E7%AC%AC%E4%BA%8C%E5%AE%B6-%E5%A4%96%E5%AA%92%E9%BB%9E%E7%A0%B4%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%9C%80%E7%8B%82%E8%AD%B7%E5%9F%8E%E6%B2%B3-%E7%8F%BE%E5%9C%A8%E8%B2%B7%E9%80%B2%E6%9C%80%E6%98%8E%E6%99%BA-132500481.html",
+   "publisher": "yahoo_tw_market",
+   "stocks": [
+    "2330 台積電"
+   ]
+  },
+  {
+   "time": "12-06 21:15",
+   "title": "超車大盤、力壓0050！「這ETF」搭低軌衛星順風車7天彈27% 阮慕驊揭反攻關鍵",
+   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNbUtuN0hTemFibXdyRGtrdGdoVTdITkp0bFhtd0NHUU5ncHdURHNQMXptOUxENzBmaWo2YkhkRk5hdTlzdFp5c1JYX3ZXVWgxX2NxMXoxekNFN0drV2tnaFlRNXFJQUhjZlhPUldzdG9aTW9WX1hCMHpHUklBSkRCV2xGYnp5WVNud21JeTFPNUVDN0xBcXM5Y3BWWkVYZjdqMWMzaDB6ODh2RVZHM05fZEhHQlNVRlh1WUYxSHNNNkk1M1RDZHNhbERHZG9rME02OERxX3E1VVp1aE1HTVMzZUtva0h3STg2eVhET3RmNFN3bXdKbktTU3pDRDhjbGh2WFVZWHRoVWxwdnI3S1pDem5ReU5ER0I3RFRycFp4eWQ4OTVoOUE5cm1weVJJU1FhM0E3ZnJjWUhzX2x1ajNSRi1lcXlIZU5rajdWc2drS0E0N0IxcDdxbVRQTEo4Q2ZvQWNZLVdtcHRTYmpXVmYxZjZ3Yl9ERjFpbmJicTZfYkNPTFlYQ0thaEYxbmdhR1NSeEJwVDFEVlBuQQ?oc=5",
+   "publisher": "Yahoo股市",
+   "stocks": []
+  },
+  {
+   "time": "12-06 21:10",
+   "title": "輝達晶片遭走私引關注 經濟部：研議擴大高階晶片等出口管制",
+   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E9%81%AD%E8%B5%B0%E7%A7%81%E5%BC%95%E9%97%9C%E6%B3%A8-%E7%B6%93%E6%BF%9F%E9%83%A8%EF%BC%9A%E7%A0%94%E8%AD%B0%E6%93%B4%E5%A4%A7%E9%AB%98%E9%9A%8E%E6%99%B6%E7%89%87%E7%AD%89%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-131005104.html",
+   "publisher": "yahoo_intl",
+   "stocks": []
+  },
+  {
+   "time": "12-06 21:10",
+   "title": "AI資安疑慮成投資新題材！比特幣重挫至2年低點、Cloudflare等資安股逆勢飆升",
+   "link": "https://news.cnyes.com/news/id/6681961",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-06 21:00",
+   "title": "銀彈狂砸188億元！「玻纖布廠」前三季賺逾1個股本投信11月補貨6.55萬張、再搶4檔金融股51萬張",
+   "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxOTjkzVHcwdVJwd25kQnJWSXZTQWdpdHNYTERBMEI4VlZwbjlEUGpidXM0VDZ0YXVibU91S0doQXU5RkJEcjFaczhUWkRETTJMaDVuRlRDbzdGa0hiQlBJSUdvQndvdmtlUUtGbXRvdC1pSmsyWkJ0elJrOVBZZTZ1N0wzTmx3SldNclJuT0lvVWVNV01RNmRUaFVTcXNuQ2NZUUZEZEhWZVlyNURCdGVtUm9YQ29FZl8xbzMxYTZxa0dVTEFwX0t3ZHBLQ3ZLNUtLd1NaUFpnSDVZZkxEZ25WbVhTMWl0NnRscTNFZERNR21Bc1dkQ2ZpRmlSUHhjdEZucDEyODBiMGh2MVZkVE5ETGR0V0tkdjJFMm1fYkZ1SV81SDJoVlgzNU11clhiTTUyRlNYMGRoRWFDOFhHcjBvQlRzcktiUkNwVGZSaGkyZUx1Sl83RHZjcjdYbHJYTTJaUUtfbzFjaG5QNVppX2w4SkVzX00xYXBuU3ZaaDRiVl92UGNBXzdvUmEtanpIWjFvSllWWTZoZk0?oc=5",
+   "publisher": "Yahoo股市",
+   "stocks": []
+  },
+  {
+   "time": "12-06 20:53",
+   "title": "輝達卡出貨? 仁寶華碩否認",
+   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%8D%A1%E5%87%BA%E8%B2%A8-%E4%BB%81%E5%AF%B6%E8%8F%AF%E7%A2%A9%E5%90%A6%E8%AA%8D-125359950.html",
    "publisher": "yahoo_intl",
    "stocks": [
     "2324 仁寶",
@@ -111,54 +148,17 @@
    ]
   },
   {
-   "time": "12-05 21:15",
-   "title": "12月台股近10年勝率80％！盤點「16檔寵兒」迎內資作帳行情 達人曝「它」戰績十拿九穩",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZSjNRT1F5dEd0aVZDMlJwZ2M1M1RWdmgwcXMzazhSU2llSHZHeWhnQUUzTE1KaXlEOVc1WWFoeVZWZllSdDV1ejU1Zw?oc=5",
-   "publisher": "FTNN新聞",
-   "stocks": []
-  },
-  {
-   "time": "12-05 21:10",
-   "title": "英法密談要烏克蘭打到2029年？「秘密通話紀錄」引爆外交風波、俄羅斯怒召英法大使",
-   "link": "https://news.cnyes.com/news/id/6681441",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-05 21:00",
-   "title": "三星驗證4奈米CPO光引擎光電整合邁入收發測試",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85UUFmdzg5Z2ZodGZQWGhFZWNWaUJBNGxWRkN5MnBxUzAtZHBPeUtGbG9kdHpIQzBDS29kQlE5TVhxcU1fdVc2dzBRU1p3aTQ?oc=5",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-05 21:00",
-   "title": "鎧俠斥19億日圓取得北上廠鄰地明年整地、用途未定",
-   "link": "https://news.cnyes.com/news/id/6681662",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-05 21:00",
-   "title": "幣安啟動千萬美元抗量子計畫先強化冷錢包、資助區塊鏈升級",
-   "link": "https://news.cnyes.com/news/id/6681660",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-05 21:00",
-   "title": "明年股利拚逾2.5元！中信金前十月可配股EPS達7.57元利多仍被外資賣「這金融」爆土洋對作遭砍19萬張淪賣超王",
-   "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQMGdWTjdTRzVpRWhBTzZ1MWpxN0NFRmx3Sml5X2JpTExOc0V3Rm1JWFI4cUx3VEt4WEJGejJZMWEwYk1hLWx0a29IV2tLZlMteDdmX1g4NjI4Y3FyWXpjemtGUU9TMU9CTC1SdVlrVUtjNHN0Y1hhRWRmR1l0R2FOVVpQMnJFb0ZEa1ZqbC02N1VmQWY3ME1fVWw1WnBUSnAzU1FGUUZjNHVtUlJyT0NBNldlYmhISGV3dWJlNE9HOENlVkJjZ1kxUWFZUHNUV3hzS0JXNnJPTXFBcnZhSEY5Z0JUX3BwSW5GSFdxSWhmY29xX29uQkU3MXFoWHliMzJQYkhiZ3hZd2N4MmhHSEpsLVlyTmh4NXBqTEoxem5aUVBQVmotY0drX1VJY205VXo3akNFczQ3cTA1cm0wYkJmQUdWSUJFZ1hGU3J6VHoyVkEtRlQ2eDZYTDRDMWxsZ0xad0JMOE5Vd1dkdjZuek1SZGQ1X01ZbHFKVGEtV1FiZ2tZUWlaTDdNRXk2VTQ4SlNVd2ZKMEMxTjlPV3RCN3hRVThucW1nZkZvRE9XR0Y2cmk3bDdXRmw5TW85TQ?oc=5",
-   "publisher": "Yahoo股市",
-   "stocks": [
-    "2891 中信金"
-   ]
-  },
-  {
-   "time": "12-05 20:45",
-   "title": "輝達跌破140美元能進場嗎？專家示警3大風險",
-   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E8%B7%8C%E7%A0%B4140%E7%BE%8E%E5%85%83%E8%83%BD%E9%80%B2%E5%A0%B4%E5%97%8E-%E5%B0%88%E5%AE%B6%E7%A4%BA%E8%AD%A63%E5%A4%A7%E9%A2%A8%E9%9A%AA-124558410.html",
+   "time": "12-06 20:45",
+   "title": "黃仁勳認了！親口證實輝達和中國有「非公開協議」 美議員痛批出賣國家、擬傳喚全體董事",
+   "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%AA%8D%E4%BA%86-%E8%A6%AA%E5%8F%A3%E8%AD%89%E5%AF%A6%E8%BC%9D%E9%81%94%E5%92%8C%E4%B8%AD%E5%9C%8B%E6%9C%89-%E9%9D%9E%E5%85%AC%E9%96%8B%E5%8D%94%E8%AD%B0-%E7%BE%8E%E8%AD%B0%E5%93%A1%E7%97%9B%E6%89%B9%E5%87%BA%E8%B3%A3%E5%9C%8B%E5%AE%B6-%E6%93%AC%E5%82%B3%E5%96%9A%E5%85%A8%E9%AB%94%E8%91%A3%E4%BA%8B-124500909.html",
    "publisher": "yahoo_intl",
+   "stocks": []
+  },
+  {
+   "time": "12-06 20:22",
+   "title": "TWA00 加權指數- 費半出現空方缺口轉弱，明天開始美股全天候交易，台股留意波動。 - 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OOFlMZEtwZXVqTmpuNlVBZ09tTVBvR1dVcC1kWEpBVFYzNUVGNVdaQUVRbTJheER3dGxqeVppTk9SMk1fdEdjZ2V1U3dWNGRtWjloMHllekc?oc=5",
+   "publisher": "CMoney",
    "stocks": []
   }
  ],
