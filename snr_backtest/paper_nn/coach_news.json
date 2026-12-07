@@ -1,47 +1,47 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-06 21:30:07+08:00",
+ "as_of": "2026-12-07 21:30:08+08:00",
  "window_hours": 24,
- "news_count": 267,
+ "news_count": 287,
  "hot_keywords": [
   {
    "keyword": "輝達",
-   "count": 92
+   "count": 54
   },
   {
    "keyword": "AI",
-   "count": 66
+   "count": 41
   },
   {
    "keyword": "半導體",
-   "count": 57
-  },
-  {
-   "keyword": "伺服器",
-   "count": 25
-  },
-  {
-   "keyword": "AI伺服器",
-   "count": 23
+   "count": 19
   },
   {
    "keyword": "Fed/利率",
-   "count": 15
+   "count": 11
   },
   {
    "keyword": "電動車",
-   "count": 3
+   "count": 7
   },
   {
-   "keyword": "先進製程/封裝",
-   "count": 2
+   "keyword": "匯率",
+   "count": 7
   },
   {
-   "keyword": "關稅/貿易",
-   "count": 2
+   "keyword": "伺服器",
+   "count": 5
   },
   {
    "keyword": "記憶體",
+   "count": 5
+  },
+  {
+   "keyword": "關稅/貿易",
+   "count": 5
+  },
+  {
+   "keyword": "PCB/載板",
    "count": 2
   }
  ],
@@ -49,51 +49,51 @@
   {
    "code": "2330",
    "name": "台積電",
-   "count": 35
+   "count": 25
+  },
+  {
+   "code": "2356",
+   "name": "英業達",
+   "count": 3
   },
   {
    "code": "2324",
    "name": "仁寶",
-   "count": 22
+   "count": 3
+  },
+  {
+   "code": "2002",
+   "name": "中鋼",
+   "count": 2
+  },
+  {
+   "code": "6245",
+   "name": "立端",
+   "count": 2
+  },
+  {
+   "code": "3529",
+   "name": "力旺",
+   "count": 2
   },
   {
    "code": "2357",
    "name": "華碩",
-   "count": 22
+   "count": 2
   },
   {
-   "code": "2317",
-   "name": "鴻海",
-   "count": 8
-  },
-  {
-   "code": "5706",
-   "name": "鳳凰",
-   "count": 5
-  },
-  {
-   "code": "1303",
-   "name": "南亞",
-   "count": 3
-  },
-  {
-   "code": "1101",
-   "name": "台泥",
-   "count": 3
-  },
-  {
-   "code": "2891",
-   "name": "中信金",
-   "count": 3
+   "code": "2383",
+   "name": "台光電",
+   "count": 2
   },
   {
    "code": "2308",
    "name": "台達電",
-   "count": 3
+   "count": 2
   },
   {
-   "code": "5410",
-   "name": "國眾",
+   "code": "2317",
+   "name": "鴻海",
    "count": 2
   }
  ],
@@ -101,64 +101,65 @@
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-06 21:25",
-   "title": "客戶根本找不到第二家！外媒點破台積電「最狂護城河」：現在買進最明智",
-   "link": "https://tw.news.yahoo.com/%E5%AE%A2%E6%88%B6%E6%A0%B9%E6%9C%AC%E6%89%BE%E4%B8%8D%E5%88%B0%E7%AC%AC%E4%BA%8C%E5%AE%B6-%E5%A4%96%E5%AA%92%E9%BB%9E%E7%A0%B4%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%9C%80%E7%8B%82%E8%AD%B7%E5%9F%8E%E6%B2%B3-%E7%8F%BE%E5%9C%A8%E8%B2%B7%E9%80%B2%E6%9C%80%E6%98%8E%E6%99%BA-132500481.html",
+   "time": "12-07 21:29",
+   "title": "特斯拉終止SpaceX合併談判！估值未達共識 馬斯克整合受阻",
+   "link": "https://tw.news.yahoo.com/%E7%89%B9%E6%96%AF%E6%8B%89%E7%B5%82%E6%AD%A2spacex%E5%90%88%E4%BD%B5%E8%AB%87%E5%88%A4%EF%BC%81%E4%BC%B0%E5%80%BC%E6%9C%AA%E9%81%94%E5%85%B1%E8%AD%98-%E9%A6%AC%E6%96%AF%E5%85%8B%E6%95%B4%E5%90%88%E5%8F%97%E9%98%BB-132905757.html",
+   "publisher": "yahoo_intl",
+   "stocks": []
+  },
+  {
+   "time": "12-07 21:21",
+   "title": "卡達不去了！荷蘭貿易部長改赴華府 力阻美國擴大管制ASML",
+   "link": "https://news.cnyes.com/news/id/6683456",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-07 21:15",
+   "title": "【美股盤前】美國非農就業意外減少 聯準會本週仍會升息嗎？",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E7%BE%8E%E5%9C%8B%E9%9D%9E%E8%BE%B2%E5%B0%B1%E6%A5%AD%E6%84%8F%E5%A4%96%E6%B8%9B%E5%B0%91-%E8%81%AF%E6%BA%96%E6%9C%83%E6%9C%AC%E9%80%B1%E4%BB%8D%E6%9C%83%E5%8D%87%E6%81%AF%E5%97%8E-131500150.html",
+   "publisher": "yahoo_intl",
+   "stocks": []
+  },
+  {
+   "time": "12-07 21:08",
+   "title": "美股延長交易首日 台股崩2千點 史上第4慘",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%BB%B6%E9%95%B7%E4%BA%A4%E6%98%93%E9%A6%96%E6%97%A5-%E5%8F%B0%E8%82%A1%E5%B4%A92%E5%8D%83%E9%BB%9E-%E5%8F%B2%E4%B8%8A%E7%AC%AC4%E6%85%98-130804526.html",
    "publisher": "yahoo_tw_market",
    "stocks": [
     "2330 台積電"
    ]
   },
   {
-   "time": "12-06 21:15",
-   "title": "超車大盤、力壓0050！「這ETF」搭低軌衛星順風車7天彈27% 阮慕驊揭反攻關鍵",
-   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNbUtuN0hTemFibXdyRGtrdGdoVTdITkp0bFhtd0NHUU5ncHdURHNQMXptOUxENzBmaWo2YkhkRk5hdTlzdFp5c1JYX3ZXVWgxX2NxMXoxekNFN0drV2tnaFlRNXFJQUhjZlhPUldzdG9aTW9WX1hCMHpHUklBSkRCV2xGYnp5WVNud21JeTFPNUVDN0xBcXM5Y3BWWkVYZjdqMWMzaDB6ODh2RVZHM05fZEhHQlNVRlh1WUYxSHNNNkk1M1RDZHNhbERHZG9rME02OERxX3E1VVp1aE1HTVMzZUtva0h3STg2eVhET3RmNFN3bXdKbktTU3pDRDhjbGh2WFVZWHRoVWxwdnI3S1pDem5ReU5ER0I3RFRycFp4eWQ4OTVoOUE5cm1weVJJU1FhM0E3ZnJjWUhzX2x1ajNSRi1lcXlIZU5rajdWc2drS0E0N0IxcDdxbVRQTEo4Q2ZvQWNZLVdtcHRTYmpXVmYxZjZ3Yl9ERjFpbmJicTZfYkNPTFlYQ0thaEYxbmdhR1NSeEJwVDFEVlBuQQ?oc=5",
-   "publisher": "Yahoo股市",
+   "time": "12-07 21:06",
+   "title": "美股台股連動 入夜新聞直接影響股價",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%8F%B0%E8%82%A1%E9%80%A3%E5%8B%95-%E5%85%A5%E5%A4%9C%E6%96%B0%E8%81%9E%E7%9B%B4%E6%8E%A5%E5%BD%B1%E9%9F%BF%E8%82%A1%E5%83%B9-130649307.html",
+   "publisher": "yahoo_tw_market",
    "stocks": []
   },
   {
-   "time": "12-06 21:10",
-   "title": "輝達晶片遭走私引關注 經濟部：研議擴大高階晶片等出口管制",
-   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E9%81%AD%E8%B5%B0%E7%A7%81%E5%BC%95%E9%97%9C%E6%B3%A8-%E7%B6%93%E6%BF%9F%E9%83%A8%EF%BC%9A%E7%A0%94%E8%AD%B0%E6%93%B4%E5%A4%A7%E9%AB%98%E9%9A%8E%E6%99%B6%E7%89%87%E7%AD%89%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-131005104.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "12-06 21:10",
-   "title": "AI資安疑慮成投資新題材！比特幣重挫至2年低點、Cloudflare等資安股逆勢飆升",
-   "link": "https://news.cnyes.com/news/id/6681961",
+   "time": "12-07 21:03",
+   "title": "穩懋自結10月獲利年增超過3倍 外資連3賣、股價受壓貫破5日線",
+   "link": "https://news.cnyes.com/news/id/6683483",
    "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-06 21:00",
-   "title": "銀彈狂砸188億元！「玻纖布廠」前三季賺逾1個股本投信11月補貨6.55萬張、再搶4檔金融股51萬張",
-   "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxOTjkzVHcwdVJwd25kQnJWSXZTQWdpdHNYTERBMEI4VlZwbjlEUGpidXM0VDZ0YXVibU91S0doQXU5RkJEcjFaczhUWkRETTJMaDVuRlRDbzdGa0hiQlBJSUdvQndvdmtlUUtGbXRvdC1pSmsyWkJ0elJrOVBZZTZ1N0wzTmx3SldNclJuT0lvVWVNV01RNmRUaFVTcXNuQ2NZUUZEZEhWZVlyNURCdGVtUm9YQ29FZl8xbzMxYTZxa0dVTEFwX0t3ZHBLQ3ZLNUtLd1NaUFpnSDVZZkxEZ25WbVhTMWl0NnRscTNFZERNR21Bc1dkQ2ZpRmlSUHhjdEZucDEyODBiMGh2MVZkVE5ETGR0V0tkdjJFMm1fYkZ1SV81SDJoVlgzNU11clhiTTUyRlNYMGRoRWFDOFhHcjBvQlRzcktiUkNwVGZSaGkyZUx1Sl83RHZjcjdYbHJYTTJaUUtfbzFjaG5QNVppX2w4SkVzX00xYXBuU3ZaaDRiVl92UGNBXzdvUmEtanpIWjFvSllWWTZoZk0?oc=5",
-   "publisher": "Yahoo股市",
-   "stocks": []
-  },
-  {
-   "time": "12-06 20:53",
-   "title": "輝達卡出貨? 仁寶華碩否認",
-   "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%8D%A1%E5%87%BA%E8%B2%A8-%E4%BB%81%E5%AF%B6%E8%8F%AF%E7%A2%A9%E5%90%A6%E8%AA%8D-125359950.html",
-   "publisher": "yahoo_intl",
    "stocks": [
-    "2324 仁寶",
-    "2357 華碩"
+    "3105 穩懋"
    ]
   },
   {
-   "time": "12-06 20:45",
-   "title": "黃仁勳認了！親口證實輝達和中國有「非公開協議」 美議員痛批出賣國家、擬傳喚全體董事",
-   "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%AA%8D%E4%BA%86-%E8%A6%AA%E5%8F%A3%E8%AD%89%E5%AF%A6%E8%BC%9D%E9%81%94%E5%92%8C%E4%B8%AD%E5%9C%8B%E6%9C%89-%E9%9D%9E%E5%85%AC%E9%96%8B%E5%8D%94%E8%AD%B0-%E7%BE%8E%E8%AD%B0%E5%93%A1%E7%97%9B%E6%89%B9%E5%87%BA%E8%B3%A3%E5%9C%8B%E5%AE%B6-%E6%93%AC%E5%82%B3%E5%96%9A%E5%85%A8%E9%AB%94%E8%91%A3%E4%BA%8B-124500909.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
+   "time": "12-07 21:02",
+   "title": "「中保無限+CARE VIEW」及資安服務 將成中保科AI成長新動能",
+   "link": "https://news.cnyes.com/news/id/6683477",
+   "publisher": "鉅亨網",
+   "stocks": [
+    "9917 中保科"
+   ]
   },
   {
-   "time": "12-06 20:22",
-   "title": "TWA00 加權指數- 費半出現空方缺口轉弱，明天開始美股全天候交易，台股留意波動。 - 股市爆料同學會",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OOFlMZEtwZXVqTmpuNlVBZ09tTVBvR1dVcC1kWEpBVFYzNUVGNVdaQUVRbTJheER3dGxqeVppTk9SMk1fdEdjZ2V1U3dWNGRtWjloMHllekc?oc=5",
-   "publisher": "CMoney",
+   "time": "12-07 21:02",
+   "title": "馬斯克整合大計受挫！特斯拉與SpaceX合併談判正式破局 兩家公司盤前股價走勢兩樣情",
+   "link": "https://tw.stock.yahoo.com/news/%E9%A6%AC%E6%96%AF%E5%85%8B%E6%95%B4%E5%90%88%E5%A4%A7%E8%A8%88%E5%8F%97%E6%8C%AB-%E7%89%B9%E6%96%AF%E6%8B%89%E8%88%87spacex%E5%90%88%E4%BD%B5%E8%AB%87%E5%88%A4%E6%AD%A3%E5%BC%8F%E7%A0%B4%E5%B1%80-%E5%85%A9%E5%AE%B6%E5%85%AC%E5%8F%B8%E7%9B%A4%E5%89%8D%E8%82%A1%E5%83%B9%E8%B5%B0%E5%8B%A2%E5%85%A9%E6%A8%A3%E6%83%85-130200042.html",
+   "publisher": "yahoo_intl",
    "stocks": []
   }
  ],
