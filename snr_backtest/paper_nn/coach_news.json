@@ -1,172 +1,170 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-07 21:30:08+08:00",
+ "as_of": "2026-12-08 21:30:06+08:00",
  "window_hours": 24,
- "news_count": 287,
+ "news_count": 239,
  "hot_keywords": [
   {
-   "keyword": "輝達",
-   "count": 54
+   "keyword": "AI",
+   "count": 52
   },
   {
-   "keyword": "AI",
-   "count": 41
+   "keyword": "輝達",
+   "count": 47
   },
   {
    "keyword": "半導體",
-   "count": 19
+   "count": 31
   },
   {
    "keyword": "Fed/利率",
-   "count": 11
+   "count": 19
   },
   {
    "keyword": "電動車",
+   "count": 16
+  },
+  {
+   "keyword": "伺服器",
+   "count": 11
+  },
+  {
+   "keyword": "AI伺服器",
    "count": 7
   },
   {
    "keyword": "匯率",
-   "count": 7
+   "count": 5
   },
   {
-   "keyword": "伺服器",
-   "count": 5
+   "keyword": "光通訊",
+   "count": 4
   },
   {
    "keyword": "記憶體",
-   "count": 5
-  },
-  {
-   "keyword": "關稅/貿易",
-   "count": 5
-  },
-  {
-   "keyword": "PCB/載板",
-   "count": 2
+   "count": 4
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 25
+   "count": 22
   },
   {
-   "code": "2356",
-   "name": "英業達",
-   "count": 3
-  },
-  {
-   "code": "2324",
-   "name": "仁寶",
-   "count": 3
-  },
-  {
-   "code": "2002",
-   "name": "中鋼",
-   "count": 2
-  },
-  {
-   "code": "6245",
-   "name": "立端",
-   "count": 2
-  },
-  {
-   "code": "3529",
-   "name": "力旺",
-   "count": 2
+   "code": "2454",
+   "name": "聯發科",
+   "count": 7
   },
   {
    "code": "2357",
    "name": "華碩",
-   "count": 2
+   "count": 6
   },
   {
-   "code": "2383",
-   "name": "台光電",
-   "count": 2
-  },
-  {
-   "code": "2308",
-   "name": "台達電",
-   "count": 2
+   "code": "1303",
+   "name": "南亞",
+   "count": 6
   },
   {
    "code": "2317",
    "name": "鴻海",
-   "count": 2
+   "count": 6
+  },
+  {
+   "code": "2324",
+   "name": "仁寶",
+   "count": 5
+  },
+  {
+   "code": "2382",
+   "name": "廣達",
+   "count": 4
+  },
+  {
+   "code": "3038",
+   "name": "全台",
+   "count": 3
+  },
+  {
+   "code": "1101",
+   "name": "台泥",
+   "count": 3
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "count": 3
   }
  ],
  "held_mentions": [],
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-07 21:29",
-   "title": "特斯拉終止SpaceX合併談判！估值未達共識 馬斯克整合受阻",
-   "link": "https://tw.news.yahoo.com/%E7%89%B9%E6%96%AF%E6%8B%89%E7%B5%82%E6%AD%A2spacex%E5%90%88%E4%BD%B5%E8%AB%87%E5%88%A4%EF%BC%81%E4%BC%B0%E5%80%BC%E6%9C%AA%E9%81%94%E5%85%B1%E8%AD%98-%E9%A6%AC%E6%96%AF%E5%85%8B%E6%95%B4%E5%90%88%E5%8F%97%E9%98%BB-132905757.html",
-   "publisher": "yahoo_intl",
+   "time": "12-08 21:18",
+   "title": "台股盤中暴跌逾600點一堆人不敢看盤？專家揭「真・眼不見為淨」絕招",
+   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%9B%A4%E4%B8%AD%E6%9A%B4%E8%B7%8C%E9%80%BE600%E9%BB%9E-%E5%A0%86%E4%BA%BA%E4%B8%8D%E6%95%A2%E7%9C%8B%E7%9B%A4-%E5%B0%88%E5%AE%B6%E6%8F%AD-%E7%9C%9F-%E7%9C%BC%E4%B8%8D%E8%A6%8B%E7%82%BA%E6%B7%A8-131800365.html",
+   "publisher": "yahoo_tw_market",
    "stocks": []
   },
   {
-   "time": "12-07 21:21",
-   "title": "卡達不去了！荷蘭貿易部長改赴華府 力阻美國擴大管制ASML",
-   "link": "https://news.cnyes.com/news/id/6683456",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-07 21:15",
-   "title": "【美股盤前】美國非農就業意外減少 聯準會本週仍會升息嗎？",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E7%BE%8E%E5%9C%8B%E9%9D%9E%E8%BE%B2%E5%B0%B1%E6%A5%AD%E6%84%8F%E5%A4%96%E6%B8%9B%E5%B0%91-%E8%81%AF%E6%BA%96%E6%9C%83%E6%9C%AC%E9%80%B1%E4%BB%8D%E6%9C%83%E5%8D%87%E6%81%AF%E5%97%8E-131500150.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "12-07 21:08",
-   "title": "美股延長交易首日 台股崩2千點 史上第4慘",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%BB%B6%E9%95%B7%E4%BA%A4%E6%98%93%E9%A6%96%E6%97%A5-%E5%8F%B0%E8%82%A1%E5%B4%A92%E5%8D%83%E9%BB%9E-%E5%8F%B2%E4%B8%8A%E7%AC%AC4%E6%85%98-130804526.html",
+   "time": "12-08 21:15",
+   "title": "滿手台積電、0050心很慌？阮慕驊點名「這ETF」：比0056、00878更抗震 最後買進日曝",
+   "link": "https://tw.stock.yahoo.com/news/%E6%BB%BF%E6%89%8B%E5%8F%B0%E7%A9%8D%E9%9B%BB-0050%E5%BF%83%E5%BE%88%E6%85%8C-%E9%98%AE%E6%85%95%E9%A9%8A%E9%BB%9E%E5%90%8D-%E9%80%99etf-%E6%AF%940056-131500253.html",
    "publisher": "yahoo_tw_market",
    "stocks": [
     "2330 台積電"
    ]
   },
   {
-   "time": "12-07 21:06",
-   "title": "美股台股連動 入夜新聞直接影響股價",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%8F%B0%E8%82%A1%E9%80%A3%E5%8B%95-%E5%85%A5%E5%A4%9C%E6%96%B0%E8%81%9E%E7%9B%B4%E6%8E%A5%E5%BD%B1%E9%9F%BF%E8%82%A1%E5%83%B9-130649307.html",
-   "publisher": "yahoo_tw_market",
+   "time": "12-08 21:15",
+   "title": "【美股盤前】黃仁勳將三赴國會作證！季報補交先曝「枕邊人交易」？",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%B0%87%E4%B8%89%E8%B5%B4%E5%9C%8B%E6%9C%83%E4%BD%9C%E8%AD%89-%E5%AD%A3%E5%A0%B1%E8%A3%9C%E4%BA%A4%E5%85%88%E6%9B%9D-%E6%9E%95%E9%82%8A%E4%BA%BA%E4%BA%A4%E6%98%93-131500023.html",
+   "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "12-07 21:03",
-   "title": "穩懋自結10月獲利年增超過3倍 外資連3賣、股價受壓貫破5日線",
-   "link": "https://news.cnyes.com/news/id/6683483",
+   "time": "12-08 21:13",
+   "title": "台日攜手「晶」進！台積電2030年在地採購拚6成 日系半導體廠擴大來台投資",
+   "link": "https://news.cnyes.com/news/id/6685130",
    "publisher": "鉅亨網",
    "stocks": [
-    "3105 穩懋"
+    "2330 台積電"
    ]
   },
   {
-   "time": "12-07 21:02",
-   "title": "「中保無限+CARE VIEW」及資安服務 將成中保科AI成長新動能",
-   "link": "https://news.cnyes.com/news/id/6683477",
+   "time": "12-08 21:09",
+   "title": "繼梁傑財案後 紐約地鐵又傳亞裔女子遭黑人持棍襲擊",
+   "link": "https://news.cnyes.com/news/id/6685127",
    "publisher": "鉅亨網",
-   "stocks": [
-    "9917 中保科"
-   ]
+   "stocks": []
   },
   {
-   "time": "12-07 21:02",
-   "title": "馬斯克整合大計受挫！特斯拉與SpaceX合併談判正式破局 兩家公司盤前股價走勢兩樣情",
-   "link": "https://tw.stock.yahoo.com/news/%E9%A6%AC%E6%96%AF%E5%85%8B%E6%95%B4%E5%90%88%E5%A4%A7%E8%A8%88%E5%8F%97%E6%8C%AB-%E7%89%B9%E6%96%AF%E6%8B%89%E8%88%87spacex%E5%90%88%E4%BD%B5%E8%AB%87%E5%88%A4%E6%AD%A3%E5%BC%8F%E7%A0%B4%E5%B1%80-%E5%85%A9%E5%AE%B6%E5%85%AC%E5%8F%B8%E7%9B%A4%E5%89%8D%E8%82%A1%E5%83%B9%E8%B5%B0%E5%8B%A2%E5%85%A9%E6%A8%A3%E6%83%85-130200042.html",
-   "publisher": "yahoo_intl",
+   "time": "12-08 21:05",
+   "title": "像管核能一樣管AI？微軟籲嚴管尖端模型、限制民間部署破解加密的AI",
+   "link": "https://news.cnyes.com/news/id/6685114",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-08 21:00",
+   "title": "華潤置地擬籌233億港元加碼中國住宅與商場",
+   "link": "https://news.cnyes.com/news/id/6685134",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-08 20:49",
+   "title": "【即時新聞】輝達(NVDA)盤前上揚逾1%，AI類股跌深反彈與聯準會決策成美股焦點",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeVZxdW92eXV4NzhsUFlkNDlhYTVxdDZuNmFxUFJEYXRWck5Kb0h3bEJBZVdxY2s2ZzJyeFEycFphclhaTUp4RG1LU2xGY3BQdkJhS3NTTjhpQU1UN3NvMktuOVNpaEZRNU9hSkdxd1VnLUZVMnBnY0JNaGs4RWJOcGtIMFBKWjVJam9PMHdMWmE?oc=5",
+   "publisher": "CMoney投資網誌",
    "stocks": []
   }
  ],
  "sources": {
   "yahoo_tw_market": "ok (50)",
   "yahoo_intl": "ok (50)",
-  "gnews_tw": "ok (100)",
+  "gnews_tw": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
   "gnews_us": "ok (100)",
   "cnyes_tw_stock": "ok (30)",
   "cnyes_us_stock": "ok (30)"
