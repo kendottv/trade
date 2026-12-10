@@ -1,164 +1,161 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-09 21:30:27+08:00",
+ "as_of": "2026-12-10 21:30:10+08:00",
  "window_hours": 24,
- "news_count": 264,
+ "news_count": 315,
  "hot_keywords": [
   {
    "keyword": "輝達",
-   "count": 52
-  },
-  {
-   "keyword": "Fed/利率",
-   "count": 35
+   "count": 60
   },
   {
    "keyword": "AI",
-   "count": 27
+   "count": 54
+  },
+  {
+   "keyword": "Fed/利率",
+   "count": 47
   },
   {
    "keyword": "半導體",
-   "count": 24
+   "count": 40
   },
   {
    "keyword": "伺服器",
-   "count": 7
-  },
-  {
-   "keyword": "匯率",
-   "count": 6
-  },
-  {
-   "keyword": "PCB/載板",
-   "count": 5
+   "count": 13
   },
   {
    "keyword": "機器人",
-   "count": 3
+   "count": 8
   },
   {
-   "keyword": "電動車",
-   "count": 2
+   "keyword": "匯率",
+   "count": 7
   },
   {
    "keyword": "AI伺服器",
-   "count": 2
+   "count": 5
+  },
+  {
+   "keyword": "記憶體",
+   "count": 4
+  },
+  {
+   "keyword": "電動車",
+   "count": 3
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 39
+   "count": 41
   },
   {
    "code": "2454",
    "name": "聯發科",
-   "count": 7
+   "count": 16
   },
   {
-   "code": "3038",
-   "name": "全台",
-   "count": 6
-  },
-  {
-   "code": "3044",
-   "name": "健鼎",
-   "count": 6
-  },
-  {
-   "code": "2345",
-   "name": "智邦",
-   "count": 5
-  },
-  {
-   "code": "2308",
-   "name": "台達電",
-   "count": 4
-  },
-  {
-   "code": "6438",
-   "name": "迅得",
-   "count": 4
+   "code": "2376",
+   "name": "技嘉",
+   "count": 14
   },
   {
    "code": "2317",
    "name": "鴻海",
-   "count": 4
-  },
-  {
-   "code": "1303",
-   "name": "南亞",
-   "count": 3
+   "count": 5
   },
   {
    "code": "1301",
    "name": "台塑",
+   "count": 4
+  },
+  {
+   "code": "2359",
+   "name": "所羅門",
+   "count": 4
+  },
+  {
+   "code": "1802",
+   "name": "台玻",
    "count": 3
+  },
+  {
+   "code": "3045",
+   "name": "台灣大",
+   "count": 3
+  },
+  {
+   "code": "3038",
+   "name": "全台",
+   "count": 2
+  },
+  {
+   "code": "2891",
+   "name": "中信金",
+   "count": 2
   }
  ],
  "held_mentions": [],
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-09 21:18",
-   "title": "張忠謀罕見吐真言！不認同「台積電是矽盾」 揭海外建廠關鍵：台灣缺電",
-   "link": "https://tw.news.yahoo.com/%E5%BC%B5%E5%BF%A0%E8%AC%80%E7%BD%95%E8%A6%8B%E5%90%90%E7%9C%9F%E8%A8%80-%E4%B8%8D%E8%AA%8D%E5%90%8C-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%98%AF%E7%9F%BD%E7%9B%BE-%E6%8F%AD%E6%B5%B7%E5%A4%96%E5%BB%BA%E5%BB%A0%E9%97%9C%E9%8D%B5-%E5%8F%B0%E7%81%A3%E7%BC%BA%E9%9B%BB-131800428.html",
-   "publisher": "yahoo_tw_market",
-   "stocks": [
-    "2330 台積電"
-   ]
-  },
-  {
-   "time": "12-09 21:12",
-   "title": "【美股盤前】別被黃仁勳風暴嚇到！外媒力薦買輝達 揭1關鍵指標",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IWlJ1c0Jzd0o0MkV6R0hWM25fNEx4dVloWmxsTkFRRHV3c1Zqb0JBWTRYa01FQkJBVzYxelotQzlLWFV1ZUp5OFdtdw?oc=5",
-   "publisher": "三立新聞",
-   "stocks": []
-  },
-  {
-   "time": "12-09 21:02",
-   "title": "【最新消息】台股跌破年線後，AI資安題材升溫，中華資安、大世科等3檔量增有撐-起漲K線",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2RsYndhV3ZKdjhyWWRzSDF6SHJqZTlvb1FqdkF4N1hoamd0VHcwWlExWkQzSVVleTJjSDdaZ25jTmlSYkN3MjdOaDhKTFM1aXl2TTY0ZnZtSmdqOEo4MHZiSnAwVklMWndQS1VhMXZzZG10djNuSEdndUZ6S1Rkc1lOeXQ?oc=5",
+   "time": "12-10 21:24",
+   "title": "標題 : 美股期指受鷹派Fed衝擊下挫、美元飆向21個月高點，AI供應鏈疑雲拖累NVIDIA與市場情緒",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZmVyMDZyYmsxdGxJVWFCOElkcDV4dFVDTy1URWpZTmVuQXVJQ0hMeXNTek5HVTRGejQtR2Z0Y0tMbWcwcU15aGpfb3Q0QTFmNFZWTVJXTWhhSzdyNjBUbEJwMlVodXhtR2o2czg5UktNN0R2SDhybzQxX1MyMENzNm0tbUJ4VmdKazlPeV9n?oc=5",
    "publisher": "CMoney投資網誌",
-   "stocks": [
-    "7765 中華資安",
-    "8099 大世科"
-   ]
-  },
-  {
-   "time": "12-09 21:00",
-   "title": "前11月營收攻破10兆元！「伺服器代工廠」今震盪小跌0.69% 三大法人仍力挺1582張、投入3.4億元",
-   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPV053SjVRNWRWQXNtUFplWmxpMzhzTkNQbFAwSjI0Z2ktMWFHeWNmbldpd1NfckxZcFU5dlA4SUhsQy1OSXhaNUlOZ0FtN0poVXk1d09HenNSQXZXeEdxRTZwMHNHeV9NR1JzQmJpVUs3RVhLMkdZZ2c2ZzI3RzR2YVBNWGV6d0JnZTZnei1iVld5eDg2SlRSV3Z3NnJMc09vSkNWMkNwOGxreVhBM1ZyQXpIVm81cFE0SThCcjJ6aFN1YnRzdEFnN19lSnNoNDVkeXZKZFNaQzF0dHZ3MFNKTlQ5OFpMZjBWb0pzZGEtR2tCN2UyUGdmb3Q4dFBIM2JGN1RBYnZNWk1FWnd5TURBdzV5WWl6QzZ4RVY0Z2JSelEtMzR5SlRBSE44U0x4SnFhR3EyM1JDNGxDRUYtR2JRR09iR1didVZDcGttZ0tzWkc4bk1ZLWJwVEhDeXZkc1dTUERMRzdoVm4yME1RTk9aSmNmM2NUYl91UTY5eUpvX2c5WWNoN25peGNBV09YRkVpRUdkMU1ZVlQ0YllIeFdZZHlMaTlZUHFYSzBfcDlWX0FnU3M?oc=5",
-   "publisher": "Yahoo股市",
    "stocks": []
   },
   {
-   "time": "12-09 20:52",
-   "title": "黃仁勳回歸輝達前 川普相關持股帳面恐虧逾1億美元",
-   "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9B%9E%E6%AD%B8%E8%BC%9D%E9%81%94%E5%89%8D-%E5%B7%9D%E6%99%AE%E7%9B%B8%E9%97%9C%E6%8C%81%E8%82%A1%E5%B8%B3%E9%9D%A2%E6%81%90%E8%99%A7%E9%80%BE1%E5%84%84%E7%BE%8E%E5%85%83-125214564.html",
+   "time": "12-10 21:15",
+   "title": "【美股盤前】聯準會再升1碼！2027年料再升息2次 投資人應緊盯1指標",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E8%81%AF%E6%BA%96%E6%9C%83%E5%86%8D%E5%8D%871%E7%A2%BC-2027%E5%B9%B4%E6%96%99%E5%86%8D%E5%8D%87%E6%81%AF2%E6%AC%A1-%E6%8A%95%E8%B3%87%E4%BA%BA%E6%87%89%E7%B7%8A%E7%9B%AF1%E6%8C%87%E6%A8%99-131500123.html",
    "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "12-09 20:43",
-   "title": "【即時新聞】輝達(NVDA)等逾60家美企拒絕！川普政府推動美股代幣化遇阻",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOUNCMVQyQno4cUIxaEUtbGQ3Sk9tMF9HdGs3TERzUVROY1NNMXoxRjhac21FQ0F4c182bUZMdXc1Yl8xbzAwUUNnQWM2Uy05YkFDNmw4OHV3RU9RQUJwRndOQlE5dk8zM1FWOVEwc0dmZjd5c2Q4VzVJZExWZ1JMUVlpdUxIM0EzVmhOc0FORWM?oc=5",
-   "publisher": "CMoney投資網誌",
+   "time": "12-10 21:15",
+   "title": "台股全村希望換人當？資安股暴起「4檔黑馬」它亮紅燈最飆 專家曝進場甜蜜點憂漲多",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhT1IwZWRVWU5mWU1UZ25RdmNKODdxZS1sdWcyRUdKSXlHQlBlQVRLWGFJaXZGd2F2eW40cTFrZ0tDd2gyaEo2RjJVRQ?oc=5",
+   "publisher": "FTNN 新聞網",
    "stocks": []
   },
   {
-   "time": "12-09 20:40",
-   "title": "今晚，美股迎來最關鍵時刻",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BRklRM3N2ckJUZzduWlA5RVlEZmxLN2hkUC1Ya3V6QTQ3NWF0ZDF4aXdxRHlzN2lOYzY2R3EzZF9NUU5fb0I4R29RYzI5MEVpeTU2MGxJZ1NuYTA5Qzl1Wi1vNU1hQVlvOHc?oc=5",
-   "publisher": "TradingView",
+   "time": "12-10 21:12",
+   "title": "財報壓線公布 輝達涉台晶片輸陸 恐遭重罰",
+   "link": "https://tw.news.yahoo.com/%E8%B2%A1%E5%A0%B1%E5%A3%93%E7%B7%9A%E5%85%AC%E5%B8%83-%E8%BC%9D%E9%81%94%E6%B6%89%E5%8F%B0%E6%99%B6%E7%89%87%E8%BC%B8%E9%99%B8-%E6%81%90%E9%81%AD%E9%87%8D%E7%BD%B0-131228016.html",
+   "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "12-09 20:34",
-   "title": "美股盤前要點｜美聯儲今夜加息幾無懸念？普華永道或考慮辭任英偉達審計師",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxNzFId2ZxTlhhNGxBeW5YdFBGYjNRY3hYYW1JVFJtNUZBbnplOTJQZ2tLTm1sUDFHaTdsZFVSUDNoaXR4dHJCczVDWHhCN0lvbU50THBCazByM2s5aEtveS1SbXg0ck1vUWc?oc=5",
-   "publisher": "TradingView",
+   "time": "12-10 21:05",
+   "title": "盧比歐願赴國會 談輝達晶片銷陸",
+   "link": "https://tw.news.yahoo.com/%E7%9B%A7%E6%AF%94%E6%AD%90%E9%A1%98%E8%B5%B4%E5%9C%8B%E6%9C%83-%E8%AB%87%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E9%8A%B7%E9%99%B8-130531596.html",
+   "publisher": "yahoo_intl",
+   "stocks": []
+  },
+  {
+   "time": "12-10 21:03",
+   "title": "純網銀誰最賺？惠譽點名LINE Bank市佔最強 樂天銀、將來銀突圍關鍵曝光",
+   "link": "https://news.cnyes.com/news/id/6675578",
+   "publisher": "鉅亨網",
+   "stocks": [
+    "3038 全台"
+   ]
+  },
+  {
+   "time": "12-10 21:00",
+   "title": "大同11月營收35.98億元年減 電力事業群營收月增逾3成表現突出",
+   "link": "https://news.cnyes.com/news/id/6684350",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-10 21:00",
+   "title": "美股盤前要聞一覽：SpaceX 500億美元數據中心項目獲許可",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VOHRNRnpTSHpZNFBsM3lXNjBtY1JjWWU5UG9zS01hS1NMSXdyS21qWlNSU1RSUXdUSFhKTktGWjZjT3NkYVdvN1FyMlNCcTQ?oc=5",
+   "publisher": "鉅亨網",
    "stocks": []
   }
  ],
@@ -168,7 +165,7 @@
   "gnews_tw": "ok (100)",
   "gnews_us": "ok (100)",
   "cnyes_tw_stock": "ok (30)",
-  "cnyes_us_stock": "error: ReadTimeout: HTTPSConnectionPool(host='api.cnyes.com', port=443): Read timed out. (read timeout=15)"
+  "cnyes_us_stock": "ok (30)"
  },
  "stock_list_size": 1998
 }
