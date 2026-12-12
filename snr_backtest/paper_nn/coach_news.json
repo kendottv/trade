@@ -1,161 +1,163 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-11 21:30:07+08:00",
+ "as_of": "2026-12-12 21:30:07+08:00",
  "window_hours": 24,
- "news_count": 309,
+ "news_count": 277,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 79
-  },
-  {
-   "keyword": "Fed/利率",
-   "count": 55
+   "count": 54
   },
   {
    "keyword": "輝達",
-   "count": 31
+   "count": 37
   },
   {
    "keyword": "半導體",
-   "count": 16
+   "count": 29
   },
   {
-   "keyword": "匯率",
-   "count": 8
-  },
-  {
-   "keyword": "記憶體",
-   "count": 4
-  },
-  {
-   "keyword": "PCB/載板",
-   "count": 3
-  },
-  {
-   "keyword": "電動車",
-   "count": 3
-  },
-  {
-   "keyword": "金融",
-   "count": 3
+   "keyword": "Fed/利率",
+   "count": 19
   },
   {
    "keyword": "關稅/貿易",
-   "count": 3
+   "count": 8
+  },
+  {
+   "keyword": "金融",
+   "count": 1
+  },
+  {
+   "keyword": "航運",
+   "count": 1
+  },
+  {
+   "keyword": "記憶體",
+   "count": 1
+  },
+  {
+   "keyword": "重電/電力",
+   "count": 1
+  },
+  {
+   "keyword": "機器人",
+   "count": 1
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 34
+   "count": 27
   },
   {
-   "code": "1303",
-   "name": "南亞",
-   "count": 6
-  },
-  {
-   "code": "2454",
-   "name": "聯發科",
-   "count": 6
-  },
-  {
-   "code": "2609",
-   "name": "陽明",
-   "count": 5
-  },
-  {
-   "code": "2308",
-   "name": "台達電",
-   "count": 5
-  },
-  {
-   "code": "2465",
-   "name": "麗臺",
+   "code": "3231",
+   "name": "緯創",
    "count": 3
   },
   {
-   "code": "2605",
-   "name": "新興",
+   "code": "1802",
+   "name": "台玻",
    "count": 2
   },
   {
-   "code": "1473",
-   "name": "台南",
+   "code": "1795",
+   "name": "美時",
    "count": 2
   },
   {
-   "code": "1259",
-   "name": "安心",
+   "code": "2002",
+   "name": "中鋼",
    "count": 2
   },
   {
-   "code": "2357",
-   "name": "華碩",
+   "code": "3037",
+   "name": "欣興",
    "count": 2
+  },
+  {
+   "code": "1301",
+   "name": "台塑",
+   "count": 1
+  },
+  {
+   "code": "2892",
+   "name": "第一金",
+   "count": 1
+  },
+  {
+   "code": "1713",
+   "name": "國化",
+   "count": 1
+  },
+  {
+   "code": "8081",
+   "name": "致新",
+   "count": 1
   }
  ],
  "held_mentions": [],
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-11 21:23",
-   "title": "【即時新聞】美股 Essential 40 Stock ETF(ESN)宣布配發年度股息每股0.196美元，除息日訂於12月11日",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMGwzU0tIYlRud0ZDM3JVTmtZek9ubUNWbGpnSUNGZkd0cUwwalQzV3ozaUhaSVphb0R6Vno4MkNkZ25LN0s4MWNvZHJHRjNoakV5anZ0ZjlfcVRoTzVOaUlKTHR6d3FQTTFJY1VQQ2RoR3pXWGpGVDVPRzlid3RJd2FlZUVjMGppVVpucE02N3Q?oc=5",
-   "publisher": "CMoney投資網誌",
+   "time": "12-12 21:15",
+   "title": "台股血流成河它卻一路亮燈！「這檔」持PQC題材連亮6紅燈 Q3 EPS大賺1.22元成焦點",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oejljellTX1RnMXVHMDctNGN1cXhnWlVYWmE2WlVwOU9ta3BIT3N0Z0VTSG95VUI1YUs2VE1XTUFHSzBkMnRQWXlMWQ?oc=5",
+   "publisher": "FTNN 新聞網",
    "stocks": []
   },
   {
-   "time": "12-11 21:15",
-   "title": "【美股盤前】輝達金援的算力中心停工 AI泡沫警訊？",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E9%87%91%E6%8F%B4%E7%9A%84%E7%AE%97%E5%8A%9B%E4%B8%AD%E5%BF%83%E5%81%9C%E5%B7%A5-ai%E6%B3%A1%E6%B2%AB%E8%AD%A6%E8%A8%8A-131500088.html",
-   "publisher": "yahoo_intl",
+   "time": "12-12 21:06",
+   "title": "雙12也有800萬獎金！今彩539今晚開獎 暴富5碼出爐",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPN2NhdVBSQkotWGR1Y0JOdTRzRU9BOTE3ZHU3MkozczZDZFBwTnNYSk5pNzdSMzJFMHFORDU3ZFZ6N0ZzaXRxbGY0OFBIZTJidzNZczJQT2xtNHl2SWVQYWc2OXdjbnlDalA2S3N0QzBvbzZfUnZuWDI1azYwZmZmVnkyVVN6WXVzaXdYdEp0MGdqcDJ2bGkxM0JNZzlseGRsMDgtUWNyaGNYa2hXZDN5YjV1b3ZqMHcyazZBSFRUV0dfZGpLcWtYOTJ4YVlOUGxnNFN3cHItbmttX3I0MFl6OHd3NzV6SnRmbFF6MmdGX1ZLLVlyRTJkTzJkamJKM28zWHpoZ2RJNFFXZ05rWUlaVW05SDg2b3N6V1BMN09TTUNyTmFKN0xvWVRseDlfcDloQmpVNzZR?oc=5",
+   "publisher": "Yahoo股市",
+   "stocks": []
+  },
+  {
+   "time": "12-12 21:05",
+   "title": "年底旺季發威！「這檔」11月營收年增26.61％仍被賣台塑油價重挫、客戶拉貨轉保守遭投信狂砍25億淪賣超王",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxObTFXbk9jNVVrOWd2a3J4RXdBMlhyMG9zVXhCRkJyZG9aS0hURThTRlRyTVJvNnFQN21uS1Z6Vm4xSGtudF9lcTVoQXlHNHdDbElITkVUS0Njc0ZydE0yb2VTUnF5MUQtdXJITEtYZ01teVBYV1FsX05VVkttU3hYeUUyYmhESVNjQmFsbEcwLW5JNVpsU195X2N2ZzdPZkR6dzhOLVloRzMtTGFOXzlMUUY4UVhYSERRZmE5RVdHMEZvUWd3RU9DUHlCeXUzVUJaQ2hQSW00S2ttYml4WDJkdGt1RFcxaThHaEl6ems4WE84dXlRUHFxMS0zSGNSVG42bERjX2JmU3pIU1BiZXBsb0FYUGkzeXg0MWdoMUVFOVZycU5wdGI4SQ?oc=5",
+   "publisher": "Yahoo股市",
    "stocks": [
-    "2605 新興"
+    "1301 台塑"
    ]
   },
   {
-   "time": "12-11 21:12",
-   "title": "台股當日創史上第六大跌點金管會說話了| 股市要聞| 股市",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02T0VoQVpkdXZ2aFpRelpSVVhnazJUREpTLTh4QVRuMjRIZVVvSFY3dDZtQ0dSNnhLVWlJUkpTdTlUNTAyXy1TcWdaajRweHdz?oc=5",
-   "publisher": "UDN",
-   "stocks": []
-  },
-  {
-   "time": "12-11 21:04",
-   "title": "美眾院閉門聽證會前宣布 防轉售 黃仁勳：輝達系統只租不賣",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E7%9C%BE%E9%99%A2%E9%96%89%E9%96%80%E8%81%BD%E8%AD%89%E6%9C%83%E5%89%8D%E5%AE%A3%E5%B8%83-%E9%98%B2%E8%BD%89%E5%94%AE-%E9%BB%83%E4%BB%81%E5%8B%B3-%E8%BC%9D%E9%81%94%E7%B3%BB%E7%B5%B1%E5%8F%AA%E7%A7%9F%E4%B8%8D%E8%B3%A3-130447487.html",
+   "time": "12-12 21:01",
+   "title": "馬斯克資料中心太吵引民怨 擬建6層樓高牆阻隔噪音",
+   "link": "https://tw.news.yahoo.com/%E9%A6%AC%E6%96%AF%E5%85%8B%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E5%A4%AA%E5%90%B5%E5%BC%95%E6%B0%91%E6%80%A8-%E6%93%AC%E5%BB%BA6%E5%B1%A4%E6%A8%93%E9%AB%98%E7%89%86%E9%98%BB%E9%9A%94%E5%99%AA%E9%9F%B3-130107111.html",
    "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "12-11 21:04",
-   "title": "國際油價重挫、美股電子盤黑翻紅 台指期夜盤戰37K",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sZmwzZjRuTFhJTEZQUFhpSzhhaEF2ZndScFJ1YVBHWlNFWm5GMVpBOGU2U0tCNF85aVFXaEsxckhjVFlHVF83OWVLSTVwR21Q0gFWQVVfeXFMTy1UQUNMS0hKWUxTckVvV3pYUXZQdDZRUi15N1ZpcW11RjNLTUl3c2xwQ3RaYmh1X012T2hDbm1zRUh2ZThzdk12Y1JROVhXVHN3VUlzTXc?oc=5",
-   "publisher": "UDN",
+   "time": "12-12 20:50",
+   "title": "台股重挫逾1成！這檔主動式ETF日均爆量84.3萬張 兩檔正2成交量突破50萬張",
+   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB%E9%80%BE1%E6%88%90-%E9%80%99%E6%AA%94%E4%B8%BB%E5%8B%95%E5%BC%8Fetf%E6%97%A5%E5%9D%87%E7%88%86%E9%87%8F84-3%E8%90%AC%E5%BC%B5-%E5%85%A9%E6%AA%94%E6%AD%A32%E6%88%90%E4%BA%A4%E9%87%8F%E7%AA%81%E7%A0%B450%E8%90%AC%E5%BC%B5-125000044.html",
+   "publisher": "yahoo_tw_market",
    "stocks": []
   },
   {
-   "time": "12-11 21:01",
-   "title": "美股何時見底？美銀列條件 股市流出千億美元只是其一",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vSDk3X0UtZ0NLVElWb3cxM0o3Y1JLZjNGOVFzZHZFaDZiYVJsMm5vME5aekItS2ZZX2VPdmpTSmt2N1VBR3B0SGxvY3otWkk?oc=5",
-   "publisher": "鉅亨網",
+   "time": "12-12 20:47",
+   "title": "AI股回血！美股深跌反彈 台股下周有望開高",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wNXc0bkNBTmJTY3czbTdPSWlGZDM3M2tpbjBYOFZ5TmFYcVFKWGlkOW5tNV9zbVpadVpZWW1pMnduWTVRWVNUVS1ROFJCRWZ5VUdDbUZBRQ?oc=5",
+   "publisher": "東森新聞",
    "stocks": []
   },
   {
-   "time": "12-11 21:00",
-   "title": "利率風暴重創避險天堂：黃金、白銀暴跌，美股 AI 資金鏈拉警報",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2JjV0RveS0xaHRlWHFHcDJxdnhQTHMyVzNEWGZ1SDFrWlRpWmVmczUtN2ZBdmdVeEZCb21FZ0NOck0xYTRndEtvUzNYUURicXhGbUdjQVV6M3lrdkozOTdacWk1azhuc0VNdk8wLVZTX3dUQktoVGU3N0tTX1lHMUFpX29mcjdydFY5amxn?oc=5",
-   "publisher": "CMoney投資網誌",
-   "stocks": []
+   "time": "12-12 20:35",
+   "title": "鎖定這幾檔狂賣！台玻連9月營收年增仍遭自營商大砍3億淪賣超王「這檔」電子材料助攻11月營收年增80.5％也入榜",
+   "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOSFVSUnZNZEhiVVBPc1luc2YyX0d3QjhXMnhJSHZ5QUdtMUctdzFORzhHLXpjNjRjLXZ0Q0YtcHpkZG5NS3BMUkNPSWd0TUVTQmtHWERkYklHMGtDMjhHN3d1M2tXSGRIRWpjU0VpMFZsWnF3Mmc3Nl9xSmRWOW5xT0lSanZxT253Um93aURhTWVoWXFNQ3VRUzRNaHB2ajZLT2FQQm41SHo3S2R2UlBfYVpGU245Q0g2RnlqUDd3UjR2UXBDbFBVM3Rwa1lSY2NYX3k0RWtRSm9wTVk3QmFEZkwybmJEMER0cUxUMWZWSWdFUFRWZHdBSmJtU01ucXhvMHFXNkJ6cmNOd2VtbEJpR0pyMkx3VnhjQlBFbW1XRnRUQUIzTWdpWTVhYkNPWUdXTHRPdjU2UXV6SlBDT0VxbE4wWlVTeklyUkFEY1pRTWNUTDh6b2k2VkEzeERyQ1Nvd09qaEI2Um1MZ3gza1ZXVEtCM0V1Nl9NOUxGbm5SYWxhekRiNDlpbEo3a1VpSlVCb19IeklPcnZKVUlZdTNmWE9LcFJiZXM5c2d3UDZwVXNaUDgxaUtjcjFsTDRmelhQdHdsWnRMZVZ3T3FuN1dvQXlBNE9xZG9ybGNzM2xrUWtHdTVhS3dVdDRDSXlDVi1udThvWGV4U2M3VDZxMDBwS3MyNnV5dmtWN21WN0VHam1BN3JETkZQbGVwd2puOTZOeTJwSnBkZXdTSlZCMnR6WGpienMwUWh5UFJsTktWXzJUS2xKMXZBSGpR?oc=5",
+   "publisher": "Yahoo股市",
+   "stocks": [
+    "1802 台玻"
+   ]
   },
   {
-   "time": "12-11 21:00",
-   "title": "債蛙終於笑了？分析師揭台美股暴跌「資金外溢潮來了」：錢全部往這裡逃 | 張大任 | 新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHb0JueTdjYmU0YmlHRTZXU1UxMll0d2lpNU5oblJLTXNydFVfcDZzOGpEYlNlNjNCQU9KamZYSDBoNGJJMGU4NDNoZTJZdw?oc=5",
-   "publisher": "風傳媒",
+   "time": "12-12 20:34",
+   "title": "開除老闆的少年股神歸位上班？台股摔回3萬6 不敗教主慘賠好幾台法拉利",
+   "link": "https://tw.news.yahoo.com/%E9%96%8B%E9%99%A4%E8%80%81%E9%97%86%E7%9A%84%E5%B0%91%E5%B9%B4%E8%82%A1%E7%A5%9E%E6%AD%B8%E4%BD%8D%E4%B8%8A%E7%8F%AD-%E5%8F%B0%E8%82%A1%E6%91%94%E5%9B%9E3%E8%90%AC6-%E4%B8%8D%E6%95%97%E6%95%99%E4%B8%BB%E6%85%98%E8%B3%A0%E5%A5%BD%E5%B9%BE%E5%8F%B0%E6%B3%95%E6%8B%89%E5%88%A9-123400875.html",
+   "publisher": "yahoo_tw_market",
    "stocks": []
   }
  ],
