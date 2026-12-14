@@ -1,159 +1,165 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-13 21:30:08+08:00",
+ "as_of": "2026-12-14 21:30:11+08:00",
  "window_hours": 24,
- "news_count": 251,
+ "news_count": 310,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 57
+   "count": 80
   },
   {
    "keyword": "輝達",
-   "count": 34
+   "count": 27
   },
   {
    "keyword": "半導體",
-   "count": 30
+   "count": 25
   },
   {
    "keyword": "Fed/利率",
-   "count": 14
+   "count": 19
   },
   {
-   "keyword": "關稅/貿易",
-   "count": 6
+   "keyword": "匯率",
+   "count": 9
   },
   {
    "keyword": "記憶體",
-   "count": 5
-  },
-  {
-   "keyword": "PCB/載板",
-   "count": 3
-  },
-  {
-   "keyword": "AI伺服器",
-   "count": 2
+   "count": 7
   },
   {
    "keyword": "伺服器",
-   "count": 2
+   "count": 6
   },
   {
-   "keyword": "機器人",
-   "count": 2
+   "keyword": "電動車",
+   "count": 5
+  },
+  {
+   "keyword": "關稅/貿易",
+   "count": 4
+  },
+  {
+   "keyword": "PCB/載板",
+   "count": 4
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 28
+   "count": 40
   },
   {
-   "code": "2345",
-   "name": "智邦",
+   "code": "2454",
+   "name": "聯發科",
+   "count": 4
+  },
+  {
+   "code": "2465",
+   "name": "麗臺",
    "count": 3
   },
   {
-   "code": "6285",
-   "name": "啟碁",
+   "code": "1303",
+   "name": "南亞",
    "count": 3
-  },
-  {
-   "code": "5410",
-   "name": "國眾",
-   "count": 2
   },
   {
    "code": "2317",
    "name": "鴻海",
+   "count": 3
+  },
+  {
+   "code": "2605",
+   "name": "新興",
    "count": 2
   },
   {
-   "code": "2609",
-   "name": "陽明",
-   "count": 1
+   "code": "3081",
+   "name": "聯亞",
+   "count": 2
   },
   {
-   "code": "2327",
-   "name": "國巨*",
-   "count": 1
+   "code": "6672",
+   "name": "騰輝電子-KY",
+   "count": 2
   },
   {
-   "code": "3450",
-   "name": "聯鈞",
-   "count": 1
+   "code": "2368",
+   "name": "金像電",
+   "count": 2
   },
   {
-   "code": "1473",
-   "name": "台南",
-   "count": 1
-  },
-  {
-   "code": "5287",
-   "name": "數字",
-   "count": 1
+   "code": "3037",
+   "name": "欣興",
+   "count": 2
   }
  ],
  "held_mentions": [],
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-13 21:16",
-   "title": "川普G20峰會再掀關稅大戲！印度、越南有望與美國簽署貿易協議 關稅稅率曝光",
-   "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AEg20%E5%B3%B0%E6%9C%83%E5%86%8D%E6%8E%80%E9%97%9C%E7%A8%85%E5%A4%A7%E6%88%B2-%E5%8D%B0%E5%BA%A6-%E8%B6%8A%E5%8D%97%E6%9C%89%E6%9C%9B%E8%88%87%E7%BE%8E%E5%9C%8B%E7%B0%BD%E7%BD%B2%E8%B2%BF%E6%98%93%E5%8D%94%E8%AD%B0-%E9%97%9C%E7%A8%85%E7%A8%85%E7%8E%87%E6%9B%9D%E5%85%89-131600642.html",
-   "publisher": "yahoo_intl",
+   "time": "12-14 21:22",
+   "title": "台股一周2天跌超2000點！股添樂拎一周泡麵結帳：揭00406A不會歸零真相| 存股族愛ETF | 股市",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CU0p4Y1liT21hcWo1eV9xTDRwLVVDcTExWk9YQTZEbWdfM2tzaFR0VXRTZ19wNjJEUmF1WWtGZUxfQ053aGF4NF9uclZfRVhSVnZF?oc=5",
+   "publisher": "UDN",
    "stocks": []
   },
   {
-   "time": "12-13 21:10",
-   "title": "AI晶片突破記憶體瓶頸？SK海力士布局存算一體、三大技術路線全面解析",
-   "link": "https://news.cnyes.com/news/id/6692046",
+   "time": "12-14 21:21",
+   "title": "9大投行看旺美股 標普500指數2027年底有望大漲20%",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOODVSaTJBU3VRWUEyUmFmOEhNZDhWRVMxX3JHVGt3TjRHTWJZQ0RLcVNaQW1VUkZ0ZXVvTUpPT2owaWlJdUxvSUd0ODBmaHVvdDJLbGFfemZ4MVZ0TzByaFJ1U24tT3V0RXBDRHpkUlVXZ0FhS3czLWVvcXNYbjhsbE1hY9IBYkFVX3lxTE51OC1yZXFMQ3lUdC1oSXg4a3dGQTJ0ZXFHM09sb3Z1TEoxTVNFeXE4c3lJVVR1bHMzRkFndHEtZlYzMDhwdUVoYWRMWGs3aUVpTWwtVGhLVXZYZC01Z2c4azFn?oc=5",
+   "publisher": "經濟日報",
+   "stocks": []
+  },
+  {
+   "time": "12-14 21:17",
+   "title": "國泰證券擴大美股交易時段 台灣白天也能買美股",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93Z09CSDJ1eDE1US1GcUY0NFVVYllwcUxxUVQwa3h0QlVZZjdyYnFRcm1MR3pKUDJ5Tkh1aTBIQzhsWnIyNXR4ZDVpZjdDUHdpbGdIVFdwU0E?oc=5",
+   "publisher": "自由時報",
+   "stocks": []
+  },
+  {
+   "time": "12-14 21:15",
+   "title": "【美股盤前】輝達「親兒子」被踢出！那指100大換血 這天生效",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94-%E8%A6%AA%E5%85%92%E5%AD%90-%E8%A2%AB%E8%B8%A2%E5%87%BA-%E9%82%A3%E6%8C%87100%E5%A4%A7%E6%8F%9B%E8%A1%80-131500938.html",
+   "publisher": "yahoo_intl",
+   "stocks": [
+    "2605 新興"
+   ]
+  },
+  {
+   "time": "12-14 21:10",
+   "title": "9大投行看多2027年美股！標普500上看8500點 AI獲利集中成隱憂| 台股雜談| 股市",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWT25Ick5qWFRWT192Z2dYbkxGYVgtbk5mUHJ6TlZfZHEtZEVGS1RFU01MNjNkVHpoSkl6TnVDUmlDSmxERW1jZjBJOWJaZHlQM2c?oc=5",
+   "publisher": "UDN",
+   "stocks": []
+  },
+  {
+   "time": "12-14 21:03",
+   "title": "黃仁勳風波也擋不住！小摩：散戶大跌不接了 唯獨輝達照買",
+   "link": "https://news.cnyes.com/news/id/6693173",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "12-13 21:04",
-   "title": "量先價行成台股止跌指標，靜待補量消化賣壓，資金轉向六大漲價題材黑馬！",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YRDcwTkFfOGlzNEFLOFFGY0JRNTFnOFJ5ZWZoRVhVMHh4aVI5TGRyMnFqZVJQdGMxUlhBckhCTTRkbmJfak91NU9zOF8?oc=5",
-   "publisher": "聚財網",
-   "stocks": []
+   "time": "12-14 21:03",
+   "title": "公股4金2銀前11月賺1518億創高 兆豐稱雙冠王 華南彰銀躍3百億及2百億俱樂部",
+   "link": "https://news.cnyes.com/news/id/6693224",
+   "publisher": "鉅亨網",
+   "stocks": [
+    "2801 彰銀",
+    "2880 華南金",
+    "2886 兆豐金"
+   ]
   },
   {
-   "time": "12-13 20:48",
-   "title": "美股23小時交易改變投資生態 外銀示警風險",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lOUFDNkpIeHRtWjBHWklRZEVmeGpRcEsxOEV5VW1NRXNZUFgtZy1TVGtPN2JLdjRsQWNFazBSS0p6ZmdZUFJINUFPTDBUQjhtRWlHbGtkT1Rja0VrT0t3MkdB0gFnQVVfeXFMTUMtd3Z3RzU5OFVkczdBa1VQTXNYd21uREZRY0l5UkpqLTRHTXh4Ry1pLW1mb3IwSDNFVGpEUjdfNWgyMEJTMjAybGpiRm5jM2Q5a0VwV3RfZ19EZXZxNkNFV1kxcG8tcw?oc=5",
-   "publisher": "大紀元",
-   "stocks": []
-  },
-  {
-   "time": "12-13 20:47",
-   "title": "標題 : 價值股大反攻！拋售AI潮助推羅素價值指數領先成長股，創2000年以來最大差距",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zSEQ4a2Vma2R0UWM1V3hQVmp1bnlONGRRLUo4M194c3k3SGljRHA0SXk5cjdULWp2WEVkNkwydVJTVGNHMmhZS0FQZUhCQmFMd21ubm0tMHFLTjhfRGZuUXFkRmx3T0U?oc=5",
-   "publisher": "CMoney",
-   "stocks": []
-  },
-  {
-   "time": "12-13 20:37",
-   "title": "AI疑慮衝擊 金融三業10月持有股票市價大減5200億",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90ZnZmd0FvRHZLbnRIMU5oRWdRWHN4d2diYjJxZTJJbUd0b1pLMUtVYnZkbE9YUFoxRmR0YUZUc1dlN0doQ2lCbVp6bzB1Q3VESWlBMTVKN2g?oc=5",
-   "publisher": "Rti 中央廣播電臺",
-   "stocks": []
-  },
-  {
-   "time": "12-13 20:35",
-   "title": "美股標普500估值指標衝破40，156年來僅見三次，前兩次下場都不妙",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQSUdkMnhVYkFSR2xGZHdVdmtnMnNjMnc4dW5Wc2lNYXBHbFhzMF9uQkRTc0dYVXJjeW1pQjJpZjFoMjBRdkRkTWZNQVB1N1hLR0JYbU9hSHVLeVJkU3NwTGp6MnlDUlF1Q1dzVTRxaWZpcm9mNWdEdHlB?oc=5",
-   "publisher": "BigGo 財經",
-   "stocks": []
-  },
-  {
-   "time": "12-13 20:30",
-   "title": "台股上周重摔逾4000點 專家點出關鍵：下週「天天是關卡」",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E4%B8%8A%E5%91%A8%E9%87%8D%E6%91%94%E9%80%BE4000%E9%BB%9E-%E5%B0%88%E5%AE%B6%E9%BB%9E%E5%87%BA%E9%97%9C%E9%8D%B5-%E4%B8%8B%E9%80%B1-%E5%A4%A9%E5%A4%A9%E6%98%AF%E9%97%9C%E5%8D%A1-123032330.html",
-   "publisher": "yahoo_tw_market",
+   "time": "12-14 21:00",
+   "title": "黃仁勳之後換他！中國為何仍用得到輝達晶片？盧特尼克將面對國會五大追問",
+   "link": "https://news.cnyes.com/news/id/6693129",
+   "publisher": "鉅亨網",
    "stocks": []
   }
  ],
