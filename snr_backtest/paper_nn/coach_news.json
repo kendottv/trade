@@ -1,47 +1,47 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-17 21:30:06+08:00",
+ "as_of": "2026-12-18 21:30:06+08:00",
  "window_hours": 24,
  "news_count": 318,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 67
-  },
-  {
-   "keyword": "半導體",
-   "count": 64
+   "count": 65
   },
   {
    "keyword": "輝達",
-   "count": 50
+   "count": 54
   },
   {
-   "keyword": "Fed/利率",
-   "count": 24
+   "keyword": "半導體",
+   "count": 43
   },
   {
    "keyword": "記憶體",
-   "count": 8
+   "count": 19
   },
   {
-   "keyword": "匯率",
+   "keyword": "Fed/利率",
+   "count": 17
+  },
+  {
+   "keyword": "機器人",
+   "count": 12
+  },
+  {
+   "keyword": "PCB/載板",
    "count": 7
   },
   {
-   "keyword": "關稅/貿易",
-   "count": 4
-  },
-  {
-   "keyword": "先進製程/封裝",
-   "count": 3
-  },
-  {
-   "keyword": "金融",
-   "count": 3
+   "keyword": "電動車",
+   "count": 5
   },
   {
    "keyword": "伺服器",
+   "count": 3
+  },
+  {
+   "keyword": "AI伺服器",
    "count": 2
   }
  ],
@@ -49,113 +49,113 @@
   {
    "code": "2330",
    "name": "台積電",
-   "count": 38
+   "count": 31
   },
   {
    "code": "2317",
    "name": "鴻海",
-   "count": 11
+   "count": 9
   },
   {
-   "code": "3037",
-   "name": "欣興",
-   "count": 6
+   "code": "2454",
+   "name": "聯發科",
+   "count": 7
   },
   {
-   "code": "3231",
-   "name": "緯創",
-   "count": 5
+   "code": "2303",
+   "name": "聯電",
+   "count": 4
+  },
+  {
+   "code": "1301",
+   "name": "台塑",
+   "count": 4
+  },
+  {
+   "code": "3189",
+   "name": "景碩",
+   "count": 4
   },
   {
    "code": "2308",
    "name": "台達電",
-   "count": 5
-  },
-  {
-   "code": "1795",
-   "name": "美時",
    "count": 3
   },
   {
-   "code": "2344",
-   "name": "華邦電",
-   "count": 3
+   "code": "1802",
+   "name": "台玻",
+   "count": 2
   },
   {
-   "code": "1210",
-   "name": "大成",
-   "count": 3
+   "code": "2891",
+   "name": "中信金",
+   "count": 2
   },
   {
-   "code": "5274",
-   "name": "信驊",
-   "count": 3
-  },
-  {
-   "code": "2455",
-   "name": "全新",
-   "count": 3
+   "code": "1303",
+   "name": "南亞",
+   "count": 2
   }
  ],
  "held_mentions": [],
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-17 21:28",
-   "title": "台股大漲1400點明恐大跌？陳嘉偉點出「今晚最大變數」：盧特尼克赴參院",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpUmRLRTA1azU4amRFQktfSlY4WUNaOE14bU1zOVB4NVBhOU5PemZnSjAtQzFsLWI3dGNPTHJweUl0Q2ZzWFNKUW5nOA?oc=5",
+   "time": "12-18 21:26",
+   "title": "台股ETF人氣大洗牌！「這檔」強壓00981A重返前五 新兵搶占3席超兇猛",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5ekJBLWNXYjB5dl9XT2xOd0xYUWU2VWE2dFhwclFrZEVGZldiaEJkRHM5VTdEM3N0OFB4MVdSdXpyUWFyeTBWbG9taw?oc=5",
    "publisher": "三立新聞",
    "stocks": []
   },
   {
-   "time": "12-17 21:22",
-   "title": "日轉5兆美元從未被駭！當AI網攻升溫 《CNBC》專欄作家：Fed該說清楚如何防範",
-   "link": "https://news.cnyes.com/news/id/6697210",
+   "time": "12-18 21:23",
+   "title": "盧特尼克聽證後輝達飆近12% 黃仁勳過關了嗎？",
+   "link": "https://news.cnyes.com/news/id/6698633",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "12-17 21:15",
-   "title": "【美股盤前】大賣空髮夾彎做多輝達 原因曝光",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E5%A4%A7%E8%B3%A3%E7%A9%BA%E9%AB%AE%E5%A4%BE%E5%BD%8E%E5%81%9A%E5%A4%9A%E8%BC%9D%E9%81%94-%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-131500535.html",
+   "time": "12-18 21:15",
+   "title": "【美股盤前】美光財報大好 股價卻跳水！原因曝光",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E7%BE%8E%E5%85%89%E8%B2%A1%E5%A0%B1%E5%A4%A7%E5%A5%BD-%E8%82%A1%E5%83%B9%E5%8D%BB%E8%B7%B3%E6%B0%B4-%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89-131500737.html",
    "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "12-17 21:10",
-   "title": "楊金龍點名輝達！直言「AI亂流未解」 央行揭3大關鍵殺盤元兇",
-   "link": "https://tw.news.yahoo.com/%E6%A5%8A%E9%87%91%E9%BE%8D%E9%BB%9E%E5%90%8D%E8%BC%9D%E9%81%94-%E7%9B%B4%E8%A8%80-ai%E4%BA%82%E6%B5%81%E6%9C%AA%E8%A7%A3-%E5%A4%AE%E8%A1%8C%E6%8F%AD3%E5%A4%A7%E9%97%9C%E9%8D%B5%E6%AE%BA%E7%9B%A4%E5%85%83%E5%85%87-131000241.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "12-17 20:55",
-   "title": "〈房產〉房市信用管制鬆綁 北市房仲公會：房市將迎來理性調整契機",
-   "link": "https://news.cnyes.com/news/id/6697211",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-17 20:53",
-   "title": "鴻海旗下鴻佰爆內鬼！近百片輝達晶片疑遭竊賣中國 逾10人收押禁見",
-   "link": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E6%97%97%E4%B8%8B%E9%B4%BB%E4%BD%B0%E7%88%86%E5%85%A7%E9%AC%BC-%E8%BF%91%E7%99%BE%E7%89%87%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E7%96%91%E9%81%AD%E7%AB%8A%E8%B3%A3%E4%B8%AD%E5%9C%8B-%E9%80%BE10%E4%BA%BA%E6%94%B6%E6%8A%BC%E7%A6%81%E8%A6%8B-125344055.html",
+   "time": "12-18 21:09",
+   "title": "跌破2000元反而是買點？外媒重大預言台積電「這年」股價恐翻倍",
+   "link": "https://tw.news.yahoo.com/%E8%B7%8C%E7%A0%B42000%E5%85%83%E5%8F%8D%E8%80%8C%E6%98%AF%E8%B2%B7%E9%BB%9E-%E5%A4%96%E5%AA%92%E9%87%8D%E5%A4%A7%E9%A0%90%E8%A8%80%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E9%80%99%E5%B9%B4-%E8%82%A1%E5%83%B9%E6%81%90%E7%BF%BB%E5%80%8D-130900315.html",
    "publisher": "yahoo_tw_market",
    "stocks": [
-    "2317 鴻海"
+    "2330 台積電"
    ]
   },
   {
-   "time": "12-17 20:52",
-   "title": "台股12月首漲千點「這檔」最不講理！瞬間飆7％硬攻連2燈 終場急拉還有記憶體的它",
-   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A112%E6%9C%88%E9%A6%96%E6%BC%B2%E5%8D%83%E9%BB%9E-%E9%80%99%E6%AA%94-%E6%9C%80%E4%B8%8D%E8%AC%9B%E7%90%86-%E7%9E%AC%E9%96%93%E9%A3%867-%E7%A1%AC%E6%94%BB%E9%80%A32%E7%87%88-125200898.html",
-   "publisher": "yahoo_tw_market",
+   "time": "12-18 21:02",
+   "title": "「歐洲製造」該多嚴？歐盟汽車談判卡關 重啟日期未定",
+   "link": "https://news.cnyes.com/news/id/6698571",
+   "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "12-17 20:50",
-   "title": "貝森特：輝達H200是美國銷中最先進晶片 未來門檻將提高",
-   "link": "https://tw.stock.yahoo.com/news/%E8%B2%9D%E6%A3%AE%E7%89%B9-%E8%BC%9D%E9%81%94h200%E6%98%AF%E7%BE%8E%E5%9C%8B%E9%8A%B7%E4%B8%AD%E6%9C%80%E5%85%88%E9%80%B2%E6%99%B6%E7%89%87-%E6%9C%AA%E4%BE%86%E9%96%80%E6%AA%BB%E5%B0%87%E6%8F%90%E9%AB%98-125009836.html",
-   "publisher": "yahoo_intl",
+   "time": "12-18 21:00",
+   "title": "美股盤前要聞速遞：晶片股盤前下跌，摩根大通全力推進後量子加密技術",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TSGpsMDhLYndfWWxGX25oZk5HTHJhYlNJVFMyWmV1ekM0SFR1MjluZlpFQkI0RkhvWlMwYkZsMDBTQjBfalIwdnMxOHk3R2M?oc=5",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-18 21:00",
+   "title": "美光千億美元大計怎麼花？紐約鐵鏽帶等得到下一個榮景嗎？",
+   "link": "https://news.cnyes.com/news/id/6698628",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-18 21:00",
+   "title": "機器人概念股大爆發！「這檔指標」同步亮燈鎖漲停 三大法人全站買方砸11.3億元加碼5777張",
+   "link": "https://news.google.com/rss/articles/CBMiggRBVV95cUxOT3ZsWElUTVA0eFhWREx4U090eVA1RHg5cEUtbGlRdFQzc1NaeVRxS01wb0hXOGpGVzUwRWY0WWVGZzJicnMwMXFqZGM2V29fb0lZaEhYOE1hTEtidHlUbU9ZMGhKdVk5cXNNWGk5bXJ2QmxaWEhFRlEzRFk0WUlTa1NiVnB3bnpiall4c3lWaUJHSHl3ZFhERFdlSzVYTmhmaDhfaml0TzZwaTVTRFRYbnItQ1JLUVpQZnlsSmF3dnV1MEFVZy1LbVQ2Z1BkTXJNdWZucW5KRUFrSWhkbWprZUI1VDUtdVpwLXhjMlRPd3hEcFhvdEVnYW9aX3k0cEhUOVJCQU9fRmVENldRd1E0YkVKQUR1Y3pERlBaQ2RTTjVRZnp3WGxJc3RWSjJpU1o0V2VvYmlVZV85QUFXdS1yTDNFY0VhT01vMEZXTUg4dVpTbmxJWDFxdEdmN291N1FKSXNtYm9DRWUxMENseWxwTGt2cFhDZmhiN0pkUk1IdXpHMHdLbVgxNTVSaWJsUFB3TFNfYUFYOVhtYjNIVmlUMHdMaFRuQVhUbktqUjcyVVVaSl9lWkYzd1p5ZXhoTEJKa3JaR0RJQW4yaFVGck9SeEZBRDhiYU9lWnFHX3RwZEFrTWJyaTNnM3dLZmJMczd3UnRMbVRyTmM2ZnJKa01jalB3?oc=5",
+   "publisher": "Yahoo股市",
    "stocks": []
   }
  ],
