@@ -1,47 +1,47 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-20 21:30:11+08:00",
+ "as_of": "2026-12-21 21:30:08+08:00",
  "window_hours": 24,
- "news_count": 255,
+ "news_count": 314,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 49
-  },
-  {
-   "keyword": "輝達",
-   "count": 37
+   "count": 62
   },
   {
    "keyword": "半導體",
-   "count": 36
+   "count": 30
   },
   {
-   "keyword": "Fed/利率",
-   "count": 18
-  },
-  {
-   "keyword": "伺服器",
-   "count": 6
+   "keyword": "輝達",
+   "count": 22
   },
   {
    "keyword": "機器人",
-   "count": 3
+   "count": 20
   },
   {
-   "keyword": "金融",
-   "count": 3
+   "keyword": "Fed/利率",
+   "count": 17
   },
   {
-   "keyword": "先進製程/封裝",
-   "count": 3
-  },
-  {
-   "keyword": "AI伺服器",
-   "count": 3
+   "keyword": "電動車",
+   "count": 11
   },
   {
    "keyword": "記憶體",
+   "count": 7
+  },
+  {
+   "keyword": "匯率",
+   "count": 6
+  },
+  {
+   "keyword": "先進製程/封裝",
+   "count": 4
+  },
+  {
+   "keyword": "伺服器",
    "count": 3
   }
  ],
@@ -49,125 +49,121 @@
   {
    "code": "2330",
    "name": "台積電",
-   "count": 17
-  },
-  {
-   "code": "2357",
-   "name": "華碩",
-   "count": 5
+   "count": 27
   },
   {
    "code": "2317",
    "name": "鴻海",
+   "count": 9
+  },
+  {
+   "code": "2454",
+   "name": "聯發科",
+   "count": 8
+  },
+  {
+   "code": "1303",
+   "name": "南亞",
+   "count": 7
+  },
+  {
+   "code": "2880",
+   "name": "華南金",
+   "count": 5
+  },
+  {
+   "code": "6285",
+   "name": "啟碁",
    "count": 4
   },
   {
-   "code": "2308",
-   "name": "台達電",
-   "count": 2
+   "code": "2891",
+   "name": "中信金",
+   "count": 4
   },
   {
-   "code": "3025",
-   "name": "星通",
-   "count": 2
+   "code": "2049",
+   "name": "上銀",
+   "count": 4
   },
   {
-   "code": "2314",
-   "name": "台揚",
-   "count": 2
+   "code": "2395",
+   "name": "研華",
+   "count": 4
   },
   {
-   "code": "6215",
-   "name": "和椿",
-   "count": 1
-  },
-  {
-   "code": "6486",
-   "name": "互動",
-   "count": 1
-  },
-  {
-   "code": "4174",
-   "name": "浩鼎",
-   "count": 1
-  },
-  {
-   "code": "3443",
-   "name": "創意",
-   "count": 1
+   "code": "2889",
+   "name": "國票金",
+   "count": 3
   }
  ],
  "held_mentions": [],
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-20 21:20",
-   "title": "美國家庭為AI付費比重翻倍 ChatGPT覆蓋率超過三分之二",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CZi1CVk52dWVFMHZTRENHcGxhRzBiYjQ4SnhEVnBYblhWSDhuU01WTm01a1lEVjMwbmZkY0FlWHNpQ0F4QnJoOHd2WWYxNWc?oc=5",
+   "time": "12-21 21:21",
+   "title": "美參院通過晶片管制法案 中國痛批美築AI版「鐵幕」",
+   "link": "https://news.cnyes.com/news/id/6700796",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "12-20 21:10",
-   "title": "黃仁勳領導地位、中國市場成變數！外媒示警輝達5大危機 台灣供應恐面臨考驗",
-   "link": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%A0%98%E5%B0%8E%E5%9C%B0%E4%BD%8D-%E4%B8%AD%E5%9C%8B%E5%B8%82%E5%A0%B4%E6%88%90%E8%AE%8A%E6%95%B8-%E5%A4%96%E5%AA%92%E7%A4%BA%E8%AD%A6%E8%BC%9D%E9%81%945%E5%A4%A7%E5%8D%B1%E6%A9%9F-%E5%8F%B0%E7%81%A3%E4%BE%9B%E6%87%89%E6%81%90%E9%9D%A2%E8%87%A8%E8%80%83%E9%A9%97-131000713.html",
+   "time": "12-21 21:19",
+   "title": "韓國央行與李在明政府正面交鋒 醞釀76年來首次大罷工",
+   "link": "https://news.cnyes.com/news/id/6700790",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-21 21:15",
+   "title": "【美股盤前】耐吉EPS不夠發股利！穆迪降評警告 分析師喊別為領息買",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E8%80%90%E5%90%89eps%E4%B8%8D%E5%A4%A0%E7%99%BC%E8%82%A1%E5%88%A9-%E7%A9%86%E8%BF%AA%E9%99%8D%E8%A9%95%E8%AD%A6%E5%91%8A-%E5%88%86%E6%9E%90%E5%B8%AB%E5%96%8A%E5%88%A5%E7%82%BA%E9%A0%98%E6%81%AF%E8%B2%B7-131500568.html",
    "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "12-20 21:10",
-   "title": "股神巴菲特「最後的警告」！生前曾透露市場1危險訊號 2027年美股恐崩盤 | 張庭維 | 新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4NzVvZ3drRVRDS2N3VGNzQ212SXVfczNuRS15WDhkQUpyZkZhaHd6VG9wdVV5NDBQc3g1R213LTZucm5QeVk5NVJXSm43dw?oc=5",
-   "publisher": "風傳媒",
+   "time": "12-21 21:15",
+   "title": "AI重心跨向能源！Anthropic入列納指 專家揭4大核心供應鏈被帶飛",
+   "link": "https://news.cnyes.com/news/id/6700809",
+   "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "12-20 21:08",
-   "title": "〈熱門股〉受惠機器人商業化發展前景看好 和椿周漲31.59%站回季線",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZbXBkRW1PM1B0Q05WamVWOW01azBfQUtEQWV2SzFCaVoyQVdGZklmTlBUVkFPdU9aYWlqZVEzZ2xBZnFyQ0xDN1cySFkyS1k?oc=5",
-   "publisher": "鉅亨網",
-   "stocks": [
-    "6215 和椿"
-   ]
+   "time": "12-21 21:12",
+   "title": "台股破底翻、外資反手做多15檔衝鋒股領軍反攻- 證券",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpWk1SdHBhSDlCR3diSnJEd0dCRExKY2ctZHFpR0xEeW1NbTdrTXl3S2lLY1hKWWdjSEM1cnNLTmJ6SWpGLTVnWTZaTUZXY0d6V3A0SzNNZVlocVcxNWtZ?oc=5",
+   "publisher": "工商時報",
+   "stocks": []
   },
   {
-   "time": "12-20 21:08",
-   "title": "外資說台積電上看5000元，真的有可能嗎？ 讓我來告訴你吧！",
-   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNbVRtUjZKRUZ0TDhUT3UyMmJvSTNRN2I4WWQxb1plZEYtQW5VeE5ROVZSNWEwR3p6UjYtZ1d5WExPY3c5Vkx6MHlnaHBtdERCWEpiVVJJZVNwZEpGVjR6T2VHZlNTTXdNNE1vNzFFcU1vTnlxU1BUZHM1dVhwUVV1WGZTVkhBN25qdnMySktFd24yNXF4d1VYX0JHeWlyS2piWU80UGh2NklPS3Z6WHlWb2VZMGVXUEd2X3BKNHE5UDRMNHdKRGhhbzgyRW1OODJBbEp2OGVXLXhFZlgzeTViQllHRVgtd1UwcUlvdnJOQjBZb2dpVWhaNnE4ZlFlTmMwbWh1bWpDVmpCY0hwTXg1Y2pvWVBudzlhS3FjSVFiZ3VNQy04S2hIbVhVengxcXNVRDdRQzNmc1BPYXZMeXVyMjJDaGY4eGlZTlg1WGJwT3lUeTZ6YjV0MWs5clFKcEZkcjJ4Y1BneEoyT2tTWkxqd040YmtpZGcwRkE?oc=5",
+   "time": "12-21 21:11",
+   "title": "今天台股上漲1083點，連4紅收復月線，資安跟機器人概念股紅咚咚！ 但是聖誕節快到了，外資要放假去，投資人該趁上漲獲利了嗎？ 我今天又買了哪些股票呢？",
+   "link": "https://news.google.com/rss/articles/CBMi0gZBVV95cUxPaDJIYTVhT1o2M3M0cjlSb0M2UlJjSmdPUTlPZ3ZRbkxWLUphRmNhWGtOR1RRUG51ZEZxeUxUV0pjTlRINkN6Snh4bTVQTk5nWTVnSnRDT01nN29lUkVBTURqT2NEbFNoQm02akFRZi1ZTHN2X0dfdUxySGp6ZTZoWGtudTBmdHU1SXZLSUhhdDRYTjk4a01WbjEyckhxSEc1NnNJa3VkdnJyM0FMelhxamtFYkEwRDdCOEpQcWhzUVN6Zk45SVNkOHpPc0VLTWljc0ZYcUxWWWpKVGxkM0FxV1ltUm9qVXk1MjRZWXd6TkU5NGEwTWZucjRuUXk0NE9SeHYyRldtV2ZqOEd5dUtqVWtzTllLSWdVU01NY21scFdkellYSzFLZEVhcVFUYU9EWFpDRHBVVlNQV0YxZlBiWTFhV3lvRW5WMGpIUm92Y2FULW0wZW5PN09mZ2ZUVHRDcmlmalFNX2NNYUhqZjVNaDZrYUZHSXo1dXhsTzNCcDRqLUNQNDBKUHpNMUtnLU53Mk1fa1c3emF6Z1FhaTNFa1VhbTM5TDhwbWxnTzMtNjRiTk5xS0tJVVlzUC14djJ5LTZDaGFLTFhvSGJjRDU2WHJCMkJXYWY2R0ttMnc5VDJGQVFIQnR0SkF4TzYyOEZpck5aT0J2NUNfQTZLQV9XV1hpYWpMdG05amI5VUJHTTNUWmEtS2lyNm9lWU5kZWJsYVZ4UWFVUmwyRnlid3pDODF1X0k5ZGxSUzNRelNIMlN4Mjk1M1hjbUtYMlZzX0dZVVFBY2J5dURtZ21lYUlnTkdPcHJldVE2aDk3RlhiSVgzSkRhVWc1dGhIbVVSZUZRd0dRWE9DWTF6QTVLWmdCTnRuZHJVZGtPNVNybzN4a3JrLXNDZzdUUFVBSVhuMFN4SkFWLWFqcnJpTlZCYm9hVkdpZDhSenRHbVlPN2JTS1Q3RWpVTlQxV3lPeUIzd2RwNEFiQWlHNWlPb2xobkwtYU9LdEx4WHBDaXA3S0toSEZFcVBscmNBYV9yQmZleVJYS19oemNTTmU5TWIxdF9rWnNtREJJenlzMGxvYnVqdm9wOUdxUDEtMkk0MDlVbUJQUjEtNlhKMkVUX1FNNHgyN3N3?oc=5",
    "publisher": "Facebook",
-   "stocks": [
-    "2330 台積電"
-   ]
-  },
-  {
-   "time": "12-20 21:04",
-   "title": "台股反攻逼4萬大關？投信年底作帳「17檔潛力股」曝光",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%8F%8D%E6%94%BB%E9%80%BC4%E8%90%AC%E5%A4%A7%E9%97%9C-%E6%8A%95%E4%BF%A1%E5%B9%B4%E5%BA%95%E4%BD%9C%E5%B8%B3-17%E6%AA%94%E6%BD%9B%E5%8A%9B%E8%82%A1-%E6%9B%9D%E5%85%89-130400943.html",
-   "publisher": "yahoo_tw_market",
    "stocks": []
   },
   {
-   "time": "12-20 21:00",
-   "title": "Anthropic市值飆破2兆美元！超越台積電、Meta、博通 躍居全球第七大企業",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSDVmaEZNdWttYmU2MVZWRVVUWW9WTEtNOHdwSjFUMENtdlpfTlRKcHZveTdRVE5ybFNKcS1kSTJITnhuNjRNMEFXRDRMd28?oc=5",
+   "time": "12-21 21:10",
+   "title": "說「Hey ChatGPT」就能喚醒AI！OpenAI傳正為三星手機開發語音喚醒功能",
+   "link": "https://news.cnyes.com/news/id/6700346",
    "publisher": "鉅亨網",
-   "stocks": [
-    "2330 台積電"
-   ]
+   "stocks": []
   },
   {
-   "time": "12-20 20:50",
-   "title": "反1、正2一起買、兩手準備？外資單週加碼2檔ETF逾5.5萬張 背後盤算曝光",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNSWxPaTVyRnRhbExWWDFmZjZhVXQ2aUNYMUJCX2JUUkRWQ2JlNzItdlB0YnZTZnNhN1BmTGlsV29RRmMyMl9UdHdMX1dMbVJyRTVaNWhINWF2eUw2OVFFZ0FLRmZDSkVkX0hlQV82MjVheWd3RzNIUkNscDFWZWFOQ05GT0VMM3BLNnFpMU5ubF9nRmY5MmozcFFtWHM1QmtDOGx2U0llSkZlRkZielIxRkhoRFZHTS1VV2owWG5CWTJkeExaQ252N3M4SzZQQ01oMW43czQzT3N1bnFOVGstQnAxSXo4VWg1SDcyM3JsNkVmenJiMllTVzFxSDlPOFdPeWxpbUlXUXVHN05kdTRHS0lGQ2JROHJZM1E2OUt0WF95aGNSejJadWdB?oc=5",
-   "publisher": "Yahoo股市",
-   "stocks": []
+   "time": "12-21 21:05",
+   "title": "認了存貨飆高戰戰兢兢！施崇棠認同馬斯克 揭華碩「這祕密武器」將登場",
+   "link": "https://tw.news.yahoo.com/%E8%AA%8D%E4%BA%86%E5%AD%98%E8%B2%A8%E9%A3%86%E9%AB%98%E6%88%B0%E6%88%B0%E5%85%A2%E5%85%A2-%E6%96%BD%E5%B4%87%E6%A3%A0%E8%AA%8D%E5%90%8C%E9%A6%AC%E6%96%AF%E5%85%8B-%E6%8F%AD%E8%8F%AF%E7%A2%A9-%E9%80%99%E7%A5%95%E5%AF%86%E6%AD%A6%E5%99%A8-%E5%B0%87%E7%99%BB%E5%A0%B4-130500198.html",
+   "publisher": "yahoo_intl",
+   "stocks": [
+    "2357 華碩"
+   ]
   }
  ],
  "sources": {
   "yahoo_tw_market": "ok (50)",
   "yahoo_intl": "ok (50)",
   "gnews_tw": "ok (100)",
-  "gnews_us": "ok (99)",
+  "gnews_us": "ok (100)",
   "cnyes_tw_stock": "ok (30)",
   "cnyes_us_stock": "ok (30)"
  },
