@@ -1,99 +1,99 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-21 21:30:08+08:00",
+ "as_of": "2026-12-22 21:30:10+08:00",
  "window_hours": 24,
- "news_count": 314,
+ "news_count": 320,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 62
+   "count": 76
   },
   {
    "keyword": "半導體",
-   "count": 30
+   "count": 50
   },
   {
    "keyword": "輝達",
-   "count": 22
+   "count": 31
   },
   {
    "keyword": "機器人",
-   "count": 20
-  },
-  {
-   "keyword": "Fed/利率",
-   "count": 17
-  },
-  {
-   "keyword": "電動車",
-   "count": 11
-  },
-  {
-   "keyword": "記憶體",
-   "count": 7
+   "count": 13
   },
   {
    "keyword": "匯率",
-   "count": 6
+   "count": 11
   },
   {
-   "keyword": "先進製程/封裝",
-   "count": 4
+   "keyword": "Fed/利率",
+   "count": 10
+  },
+  {
+   "keyword": "關稅/貿易",
+   "count": 7
+  },
+  {
+   "keyword": "光通訊",
+   "count": 5
   },
   {
    "keyword": "伺服器",
-   "count": 3
+   "count": 4
+  },
+  {
+   "keyword": "PCB/載板",
+   "count": 4
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 27
+   "count": 35
   },
   {
    "code": "2317",
    "name": "鴻海",
-   "count": 9
+   "count": 11
+  },
+  {
+   "code": "2328",
+   "name": "廣宇",
+   "count": 8
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "count": 5
+  },
+  {
+   "code": "2383",
+   "name": "台光電",
+   "count": 5
+  },
+  {
+   "code": "2308",
+   "name": "台達電",
+   "count": 4
   },
   {
    "code": "2454",
    "name": "聯發科",
-   "count": 8
-  },
-  {
-   "code": "1303",
-   "name": "南亞",
-   "count": 7
-  },
-  {
-   "code": "2880",
-   "name": "華南金",
-   "count": 5
-  },
-  {
-   "code": "6285",
-   "name": "啟碁",
    "count": 4
   },
   {
-   "code": "2891",
-   "name": "中信金",
-   "count": 4
+   "code": "2345",
+   "name": "智邦",
+   "count": 3
   },
   {
-   "code": "2049",
-   "name": "上銀",
-   "count": 4
+   "code": "2303",
+   "name": "聯電",
+   "count": 3
   },
   {
-   "code": "2395",
-   "name": "研華",
-   "count": 4
-  },
-  {
-   "code": "2889",
-   "name": "國票金",
+   "code": "2316",
+   "name": "楠梓電",
    "count": 3
   }
  ],
@@ -101,62 +101,69 @@
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-21 21:21",
-   "title": "美參院通過晶片管制法案 中國痛批美築AI版「鐵幕」",
-   "link": "https://news.cnyes.com/news/id/6700796",
-   "publisher": "鉅亨網",
+   "time": "12-22 21:20",
+   "title": "台股年底有望吹起「聖誕旋風」？郭哲榮點名「飆股五虎將」：明年有望挑戰6萬點",
+   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B9%B4%E5%BA%95%E6%9C%89%E6%9C%9B%E5%90%B9%E8%B5%B7-%E8%81%96%E8%AA%95%E6%97%8B%E9%A2%A8-%E9%83%AD%E5%93%B2%E6%A6%AE%E9%BB%9E%E5%90%8D-%E9%A3%86%E8%82%A1%E4%BA%94%E8%99%8E%E5%B0%87-%E6%98%8E%E5%B9%B4%E6%9C%89%E6%9C%9B%E6%8C%91%E6%88%B06%E8%90%AC%E9%BB%9E-132008839.html",
+   "publisher": "yahoo_tw_market",
    "stocks": []
   },
   {
-   "time": "12-21 21:19",
-   "title": "韓國央行與李在明政府正面交鋒 醞釀76年來首次大罷工",
-   "link": "https://news.cnyes.com/news/id/6700790",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-21 21:15",
-   "title": "【美股盤前】耐吉EPS不夠發股利！穆迪降評警告 分析師喊別為領息買",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E8%80%90%E5%90%89eps%E4%B8%8D%E5%A4%A0%E7%99%BC%E8%82%A1%E5%88%A9-%E7%A9%86%E8%BF%AA%E9%99%8D%E8%A9%95%E8%AD%A6%E5%91%8A-%E5%88%86%E6%9E%90%E5%B8%AB%E5%96%8A%E5%88%A5%E7%82%BA%E9%A0%98%E6%81%AF%E8%B2%B7-131500568.html",
+   "time": "12-22 21:15",
+   "title": "【美股盤前】27年來首見？輝達營收翻倍 全年股價恐收黑",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-27%E5%B9%B4%E4%BE%86%E9%A6%96%E8%A6%8B-%E8%BC%9D%E9%81%94%E7%87%9F%E6%94%B6%E7%BF%BB%E5%80%8D-%E5%85%A8%E5%B9%B4%E8%82%A1%E5%83%B9%E6%81%90%E6%94%B6%E9%BB%91-131500393.html",
    "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "12-21 21:15",
-   "title": "AI重心跨向能源！Anthropic入列納指 專家揭4大核心供應鏈被帶飛",
-   "link": "https://news.cnyes.com/news/id/6700809",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-21 21:12",
-   "title": "台股破底翻、外資反手做多15檔衝鋒股領軍反攻- 證券",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpWk1SdHBhSDlCR3diSnJEd0dCRExKY2ctZHFpR0xEeW1NbTdrTXl3S2lLY1hKWWdjSEM1cnNLTmJ6SWpGLTVnWTZaTUZXY0d6V3A0SzNNZVlocVcxNWtZ?oc=5",
-   "publisher": "工商時報",
-   "stocks": []
-  },
-  {
-   "time": "12-21 21:11",
-   "title": "今天台股上漲1083點，連4紅收復月線，資安跟機器人概念股紅咚咚！ 但是聖誕節快到了，外資要放假去，投資人該趁上漲獲利了嗎？ 我今天又買了哪些股票呢？",
-   "link": "https://news.google.com/rss/articles/CBMi0gZBVV95cUxPaDJIYTVhT1o2M3M0cjlSb0M2UlJjSmdPUTlPZ3ZRbkxWLUphRmNhWGtOR1RRUG51ZEZxeUxUV0pjTlRINkN6Snh4bTVQTk5nWTVnSnRDT01nN29lUkVBTURqT2NEbFNoQm02akFRZi1ZTHN2X0dfdUxySGp6ZTZoWGtudTBmdHU1SXZLSUhhdDRYTjk4a01WbjEyckhxSEc1NnNJa3VkdnJyM0FMelhxamtFYkEwRDdCOEpQcWhzUVN6Zk45SVNkOHpPc0VLTWljc0ZYcUxWWWpKVGxkM0FxV1ltUm9qVXk1MjRZWXd6TkU5NGEwTWZucjRuUXk0NE9SeHYyRldtV2ZqOEd5dUtqVWtzTllLSWdVU01NY21scFdkellYSzFLZEVhcVFUYU9EWFpDRHBVVlNQV0YxZlBiWTFhV3lvRW5WMGpIUm92Y2FULW0wZW5PN09mZ2ZUVHRDcmlmalFNX2NNYUhqZjVNaDZrYUZHSXo1dXhsTzNCcDRqLUNQNDBKUHpNMUtnLU53Mk1fa1c3emF6Z1FhaTNFa1VhbTM5TDhwbWxnTzMtNjRiTk5xS0tJVVlzUC14djJ5LTZDaGFLTFhvSGJjRDU2WHJCMkJXYWY2R0ttMnc5VDJGQVFIQnR0SkF4TzYyOEZpck5aT0J2NUNfQTZLQV9XV1hpYWpMdG05amI5VUJHTTNUWmEtS2lyNm9lWU5kZWJsYVZ4UWFVUmwyRnlid3pDODF1X0k5ZGxSUzNRelNIMlN4Mjk1M1hjbUtYMlZzX0dZVVFBY2J5dURtZ21lYUlnTkdPcHJldVE2aDk3RlhiSVgzSkRhVWc1dGhIbVVSZUZRd0dRWE9DWTF6QTVLWmdCTnRuZHJVZGtPNVNybzN4a3JrLXNDZzdUUFVBSVhuMFN4SkFWLWFqcnJpTlZCYm9hVkdpZDhSenRHbVlPN2JTS1Q3RWpVTlQxV3lPeUIzd2RwNEFiQWlHNWlPb2xobkwtYU9LdEx4WHBDaXA3S0toSEZFcVBscmNBYV9yQmZleVJYS19oemNTTmU5TWIxdF9rWnNtREJJenlzMGxvYnVqdm9wOUdxUDEtMkk0MDlVbUJQUjEtNlhKMkVUX1FNNHgyN3N3?oc=5",
-   "publisher": "Facebook",
-   "stocks": []
-  },
-  {
-   "time": "12-21 21:10",
-   "title": "說「Hey ChatGPT」就能喚醒AI！OpenAI傳正為三星手機開發語音喚醒功能",
-   "link": "https://news.cnyes.com/news/id/6700346",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "12-21 21:05",
-   "title": "認了存貨飆高戰戰兢兢！施崇棠認同馬斯克 揭華碩「這祕密武器」將登場",
-   "link": "https://tw.news.yahoo.com/%E8%AA%8D%E4%BA%86%E5%AD%98%E8%B2%A8%E9%A3%86%E9%AB%98%E6%88%B0%E6%88%B0%E5%85%A2%E5%85%A2-%E6%96%BD%E5%B4%87%E6%A3%A0%E8%AA%8D%E5%90%8C%E9%A6%AC%E6%96%AF%E5%85%8B-%E6%8F%AD%E8%8F%AF%E7%A2%A9-%E9%80%99%E7%A5%95%E5%AF%86%E6%AD%A6%E5%99%A8-%E5%B0%87%E7%99%BB%E5%A0%B4-130500198.html",
-   "publisher": "yahoo_intl",
+   "time": "12-22 21:15",
+   "title": "矽晶圓集體倒下！環球晶獲美光力挺反挫3.34% 嘉晶、台勝科均跌近4%",
+   "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPSU5PM1hLQ1h4QWE0b0NIcThEclNPcGRrMGxfS1dBQkdtUEFkNkpIWkVnaU5XVUtzeXZDYXpUalV6bG9fV3R5U3U1blhORXQ0WjlCY0hBUGZuTEE2SkFqbENXMDF0YllmLW1RVlVFYlA2clRyVGY5LU1yX1lGMWd4WVlzcFh1eXh4azVCdW9wcnZnNmthcDh5RU9BUzhhOFpNQjRwN2JoOTRYWUsxTDFiSE5IWkNNWUpHTlp2SnZFMFRwM2JkYVcxcU81QXhfWkRFUFFSNDJEZ0huUzdxeG5KOFJwUjRYNmVIY0ZfZWx6TGlpYzNCSEkyNGl1VmtNcWx6S09MT1BqSkh5MmhvRjQtNllaWlZwdkJwQnNrUW05eF8zcFdvVFF2OFpwdlpfcnJNMmR0RjFkQkZfeDF6UU9pSVB5T0h6QjJIZk5xcDlOSnlGX2pMM01WWEVjVzYtQmR6NERqN0xvU1RtM1JfZ3BBSHZaTExDOE96NDAyVEpSWWI3VTVkOGlxbGxYN0R1R0Z1N1E?oc=5",
+   "publisher": "Yahoo股市",
    "stocks": [
-    "2357 華碩"
+    "3016 嘉晶",
+    "3532 台勝科",
+    "6488 環球晶"
    ]
+  },
+  {
+   "time": "12-22 21:14",
+   "title": "歐洲股市上漲 美國芯片限制拖累美股",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yQUdLOHo4blFpWjVrT1JxeXowNXNvZG1fWTNXblVudjhlUUVqZnFVRFY5NldXemtjeWp3eldkN2JoYURTLWdGSXpwa3d1cllNdEx4VkY3TTlkcGFRN3FIZzNla0hxSWNhWmZSQzR1YkpVUF9HaDhv?oc=5",
+   "publisher": "TradingView",
+   "stocks": []
+  },
+  {
+   "time": "12-22 21:07",
+   "title": "魏哲家也點它超關鍵！外媒曝2027「這3檔」最該買 台積電入列",
+   "link": "https://tw.news.yahoo.com/%E9%AD%8F%E5%93%B2%E5%AE%B6%E4%B9%9F%E9%BB%9E%E5%AE%83%E8%B6%85%E9%97%9C%E9%8D%B5-%E5%A4%96%E5%AA%92%E6%9B%9D2027-%E9%80%993%E6%AA%94-%E6%9C%80%E8%A9%B2%E8%B2%B7-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%85%A5%E5%88%97-130700423.html",
+   "publisher": "yahoo_tw_market",
+   "stocks": [
+    "2330 台積電"
+   ]
+  },
+  {
+   "time": "12-22 21:06",
+   "title": "輝達盤前重挫5%！美國會通過對中晶片管制法案 全球半導體股掀賣壓",
+   "link": "https://news.cnyes.com/news/id/6701814",
+   "publisher": "鉅亨網",
+   "stocks": [
+    "2330 台積電",
+    "5410 國眾"
+   ]
+  },
+  {
+   "time": "12-22 21:02",
+   "title": "快訊／殺聲隆隆！台指期夜盤38K拉警報 一度狂瀉逾700點",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkd2FIcnlfMFdCY3hXOXRFci1IUWRxN2JGUVRLMU91dUVhVVZYQmtwY0dEMFdNb1NjWXdwcVRVY3dCUlRlVUZRRlBfTlJ6TkU?oc=5",
+   "publisher": "TVBS新聞",
+   "stocks": []
+  },
+  {
+   "time": "12-22 21:00",
+   "title": "0056換股效應吸買盤！「這伺服器廠」今日逆勢走高3.7% 三大法人連11買砸4.67億元敲進6534張",
+   "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxOSWkwSFRrdldFWGY3bWh3WW9QRmlMeGg2Z0pBcGNqLUtZamVueDJCRkhwVjM2eEtFRTVQeGhBVVNqRGgyZEdnZlYtSTJWQWszTXVPX1ByOVlIOTdKRVVzMnVpOEwxVU5qUE9BY25aUGlra1JSajk5Q0syX2RwZE8xOURRVEo0aEowb1NNWnZEdmdqeVNEV1dmSTB1VUI5aTQ0T2ZraXdEYjJOQjhlX0Q1d2tsakVoRmxGTzZnTVlId0VQMGZ2RVR1cnZ4MU5xSzVDWnUxMkJWVUNFS2Y1WnFvMHBpWXJ1QnhidEgyUXpoWWZuQ19lNHZCb2hRZlR3VTZab3dxWE0xMmtsck13cVBHbWNOZUlaTE9nWm9wNnVzZy1NN3dKNy1HamdySUttWmZ6VTFtRzVSeEhoU1QwOHFSeV9JUEV0TmZmVzJteldvR0tHVF9YZkp1aG00dEdMLWgwYm9oaWNJZVpYc0xzTzBzdGRJVnBqU2k0TUs3RWprQ1FFbUk4aHV2WXN2MGttY2FSZVJMTmtxTjA?oc=5",
+   "publisher": "Yahoo股市",
+   "stocks": []
   }
  ],
  "sources": {
