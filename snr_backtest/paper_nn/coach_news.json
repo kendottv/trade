@@ -1,20 +1,24 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-23 21:30:07+08:00",
+ "as_of": "2026-12-24 21:30:17+08:00",
  "window_hours": 24,
- "news_count": 316,
+ "news_count": 312,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 84
+   "count": 52
   },
   {
    "keyword": "半導體",
-   "count": 73
+   "count": 43
   },
   {
    "keyword": "輝達",
-   "count": 57
+   "count": 35
+  },
+  {
+   "keyword": "機器人",
+   "count": 13
   },
   {
    "keyword": "Fed/利率",
@@ -22,26 +26,22 @@
   },
   {
    "keyword": "匯率",
-   "count": 9
-  },
-  {
-   "keyword": "伺服器",
-   "count": 4
-  },
-  {
-   "keyword": "記憶體",
-   "count": 4
+   "count": 8
   },
   {
    "keyword": "關稅/貿易",
-   "count": 4
-  },
-  {
-   "keyword": "機器人",
-   "count": 4
+   "count": 7
   },
   {
    "keyword": "電動車",
+   "count": 3
+  },
+  {
+   "keyword": "伺服器",
+   "count": 3
+  },
+  {
+   "keyword": "記憶體",
    "count": 3
   }
  ],
@@ -49,26 +49,26 @@
   {
    "code": "2330",
    "name": "台積電",
-   "count": 29
-  },
-  {
-   "code": "1303",
-   "name": "南亞",
-   "count": 6
+   "count": 36
   },
   {
    "code": "2454",
    "name": "聯發科",
+   "count": 5
+  },
+  {
+   "code": "3017",
+   "name": "奇鋐",
    "count": 4
   },
   {
-   "code": "2303",
-   "name": "聯電",
-   "count": 4
+   "code": "2496",
+   "name": "卓越",
+   "count": 3
   },
   {
-   "code": "2317",
-   "name": "鴻海",
+   "code": "2880",
+   "name": "華南金",
    "count": 3
   },
   {
@@ -77,23 +77,23 @@
    "count": 3
   },
   {
-   "code": "7765",
-   "name": "中華資安",
-   "count": 3
-  },
-  {
-   "code": "6285",
-   "name": "啟碁",
-   "count": 3
-  },
-  {
-   "code": "2474",
-   "name": "可成",
+   "code": "2317",
+   "name": "鴻海",
    "count": 2
   },
   {
-   "code": "2323",
-   "name": "中環",
+   "code": "8440",
+   "name": "綠電",
+   "count": 2
+  },
+  {
+   "code": "2359",
+   "name": "所羅門",
+   "count": 2
+  },
+  {
+   "code": "5388",
+   "name": "中磊",
    "count": 2
   }
  ],
@@ -101,62 +101,60 @@
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-23 21:15",
-   "title": "【美股盤前】美晶片管制升級！ASML示警短缺惡化 設備股應聲全倒",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E7%BE%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E5%8D%87%E7%B4%9A-asml%E7%A4%BA%E8%AD%A6%E7%9F%AD%E7%BC%BA%E6%83%A1%E5%8C%96-%E8%A8%AD%E5%82%99%E8%82%A1%E6%87%89%E8%81%B2%E5%85%A8%E5%80%92-131500440.html",
+   "time": "12-24 21:30",
+   "title": "美中晶片戰燒向光通訊！？威爾1,150億美元收購案恐遭中國拖延 券商估成交率僅55%",
+   "link": "https://news.cnyes.com/news/id/6703401",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-24 21:15",
+   "title": "【美股盤前】中國200萬顆晶片商機 英特爾卻面臨1難關",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E4%B8%AD%E5%9C%8B200%E8%90%AC%E9%A1%86%E6%99%B6%E7%89%87%E5%95%86%E6%A9%9F-%E8%8B%B1%E7%89%B9%E7%88%BE%E5%8D%BB%E9%9D%A2%E8%87%A81%E9%9B%A3%E9%97%9C-131500070.html",
    "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "12-23 21:14",
-   "title": "【即時新聞】Kensington Premium Opportunities ETF(KPO)宣布配息，每股將發放0.367美元-川爺講美股",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZGF5ODZBNl9xd245ZHJyRm1FeU9lQnZrVXRYYkhFa2lmcVU3bzk1M2dicTI5dlVMNnJ5bnBqc1gyWDlsalNic3JGUktlTVM4S0laZ2tfb0h0LVk4Nmh6b3c5S3dCR3FlbExseFJiSk4wOUNPTC1WRk94NTNMcVZLeWUtSQ?oc=5",
-   "publisher": "CMoney投資網誌",
-   "stocks": []
-  },
-  {
-   "time": "12-23 21:13",
-   "title": "【即時新聞】半導體設備族群回檔！庫力索法(KLIC)重挫8%，花旗示警週期風險-川爺講美股",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2F5TjBsemZRWmMxc01KVzBPeVlkdGhuR1VXUF9ta2FXOEh1ZS15Rk9abkowU2x0eVdxT0FFY3A4SjZXakNNTE5sMUZNN2NVQzhmQ3dSMDRwQVNrOVdxQ3N3TjdYMWRHRG1INDdLREZKa0o5LXNJdEJNUUVxWjd5dlA0dw?oc=5",
-   "publisher": "CMoney投資網誌",
-   "stocks": []
-  },
-  {
-   "time": "12-23 21:10",
-   "title": "Anthropic還能漲三成？花旗喊買目標價185美元 揭兩大看多理由",
-   "link": "https://news.cnyes.com/news/id/6703091",
+   "time": "12-24 21:12",
+   "title": "交通部核定特斯拉在台自駕測試 要求先完成5600公里路測",
+   "link": "https://news.cnyes.com/news/id/6704387",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "12-23 21:09",
-   "title": "【即時新聞】KBR(KBR)獲美陸軍3億美元合約且將分拆業務，單月股價大漲近10%-川爺講美股",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTjJwMUNvcVJQYUdSV2IzMllXXzBxR1NXbGE3QVZDZjJFU2Z1X2E1TU5DR3BoUl9NS1RTWEg4TmQ5bS1CVHcwazNLdlBoWm85dE5XOFViR29RWVVObFhybEU3ZWtEYWlaelNSRDBaMUlVbV92a0hPV2RPMG5rQl9XS083dw?oc=5",
-   "publisher": "CMoney投資網誌",
-   "stocks": []
-  },
-  {
-   "time": "12-23 21:07",
-   "title": "【即時新聞】KB Home(KBH)第四季營收與獲利雙輸，新屋訂單大減24%-川爺講美股",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQzVnRFpMWk9QVnppbElzUlNGM2pCYm9aNWwtOTNrckduYlZrY2o2Y3FOajB4ejZsb0VkTDhoVmw0WGJSRldudGN5LXlraUVOMVdYUEl5LUxQNjZJbTZnenMxbmxjSlQwZGtSVF9ibHZuMDFNcUl0REpJWVh5M2ZWRGx2bw?oc=5",
-   "publisher": "CMoney投資網誌",
-   "stocks": []
-  },
-  {
-   "time": "12-23 21:03",
-   "title": "【即時新聞】Infrastructure Dividend Split Corp.(IS:CA)宣布每月配息0.15加幣，維持前期水準！-川爺講美股",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUWQ0Y1U5YVZsN3NvNGI4NGE3bl9RbEdlVzdwNmxUajZZRmNicy11SDB0aEsxVXZBZm1FSDAtRGJyaV9ac2ktRlRseWxJXzh4V3NXVkFXd0s2TGNhV0U1QUpXSERST2ZNRlkwWEtKcDdCcjdaVV8tT242azFTa3A3UTBQOA?oc=5",
-   "publisher": "CMoney投資網誌",
-   "stocks": []
-  },
-  {
-   "time": "12-23 20:51",
-   "title": "AI告別鍵盤時代？三巨頭搶攻語音市場",
-   "link": "https://news.cnyes.com/news/id/6703095",
+   "time": "12-24 21:10",
+   "title": "機構警示：五大科技巨頭明年面臨1500億美元自由現金流缺口",
+   "link": "https://news.cnyes.com/news/id/6704372",
    "publisher": "鉅亨網",
-   "stocks": [
-    "6486 互動"
-   ]
+   "stocks": []
+  },
+  {
+   "time": "12-24 21:01",
+   "title": "【即時新聞】3D Printing ETF(PRNT)宣布配息0.1183美元，除息日訂於12月24日！-川爺講美股",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLURkVng3ZVZuaGdxU0xDTE8xYTYxS2E4cE83QndhTWh6Q3ExaEFSam4xUjlFdDJHaS1rVVBDNVpNVUR5OS1NX1BQQWZTRmVrdGl5aG54ZzZSMVNPQ01VcWdvNjlOYUduSThyT3Q3YVdLMi12LXVvc0lrdGZCaDZPN3JIaw?oc=5",
+   "publisher": "CMoney投資網誌",
+   "stocks": []
+  },
+  {
+   "time": "12-24 20:58",
+   "title": "【即時新聞】漢密爾頓保險(HG)奪海外金融股評分榜首！受惠貨幣政策這3檔獲強烈買進-川爺講美股",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdUdQQzh4YmtjV2JKQ21rWjBVYnJ0Q2hRN0g1WlhFdDF2X1RvSWFBVWVhY1UtYmtCTkZfanQyY0ZnUGZ0ajVVTjJBcnlQUWhwUUF3ZlVFWWRBel9hUnVTd2xVdWU4N01DUWFzN3FLX3p3SWIxaEVPMW13STFSUFltaWNoSQ?oc=5",
+   "publisher": "CMoney投資網誌",
+   "stocks": []
+  },
+  {
+   "time": "12-24 20:57",
+   "title": "【即時新聞】鎖定能源股配息！Bastion Energy ETF(BESF)宣布每股配發0.1491美元，除息日訂於12月24日-川爺講美股",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYTlQM1BRMjR1S25jTlowSm85blZBTTBoUzk0YTFkdjlKRmwtcW5zcWswOWtwelk4dDAxN0VkREEwejVvM1ZvVkJrZmNiZGJLRGJtd2pfdW9DSk5xMG1pdkVhQm9yRmJncnQxQjNRRHVYWTFJT3pPdTNzLXloOERDR2VKZw?oc=5",
+   "publisher": "CMoney投資網誌",
+   "stocks": []
+  },
+  {
+   "time": "12-24 20:55",
+   "title": "【即時新聞】大賣空原型出清輝達(NVDA)轉進博通(AVGO)！看好AI晶片帶動超高速成長-川爺講美股",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNG9SY3hrQmNGSmkteUhTYTh0TVB0UEpCd2FpenIzR0hKSnFwM3pReG5RQ29JRkJxVFFkem9tN1prcGZzRF80ZGI3eHAySGJCVzh5WHFGS2JEZFhLZm8zVXQwZy1KZm1yMXFNQS1kZmZhQ1RIRTI2T0dtZWlKWjRXcUtVbw?oc=5",
+   "publisher": "CMoney投資網誌",
+   "stocks": []
   }
  ],
  "sources": {
@@ -167,5 +165,5 @@
   "cnyes_tw_stock": "ok (30)",
   "cnyes_us_stock": "ok (30)"
  },
- "stock_list_size": 1998
+ "stock_list_size": 2004
 }
