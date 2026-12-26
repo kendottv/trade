@@ -1,16 +1,16 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-25 21:30:08+08:00",
+ "as_of": "2026-12-26 21:30:07+08:00",
  "window_hours": 24,
- "news_count": 290,
+ "news_count": 241,
  "hot_keywords": [
   {
-   "keyword": "半導體",
-   "count": 60
+   "keyword": "AI",
+   "count": 46
   },
   {
-   "keyword": "AI",
-   "count": 50
+   "keyword": "半導體",
+   "count": 36
   },
   {
    "keyword": "輝達",
@@ -18,30 +18,30 @@
   },
   {
    "keyword": "Fed/利率",
-   "count": 12
+   "count": 13
   },
   {
-   "keyword": "關稅/貿易",
-   "count": 9
+   "keyword": "伺服器",
+   "count": 6
   },
   {
    "keyword": "機器人",
    "count": 6
   },
   {
-   "keyword": "匯率",
+   "keyword": "AI伺服器",
    "count": 5
   },
   {
-   "keyword": "伺服器",
+   "keyword": "先進製程/封裝",
+   "count": 4
+  },
+  {
+   "keyword": "PCB/載板",
    "count": 3
   },
   {
-   "keyword": "電動車",
-   "count": 2
-  },
-  {
-   "keyword": "記憶體",
+   "keyword": "關稅/貿易",
    "count": 2
   }
  ],
@@ -49,17 +49,17 @@
   {
    "code": "2330",
    "name": "台積電",
-   "count": 29
+   "count": 24
   },
   {
-   "code": "1303",
-   "name": "南亞",
+   "code": "2317",
+   "name": "鴻海",
+   "count": 6
+  },
+  {
+   "code": "1301",
+   "name": "台塑",
    "count": 4
-  },
-  {
-   "code": "4174",
-   "name": "浩鼎",
-   "count": 3
   },
   {
    "code": "2454",
@@ -67,95 +67,97 @@
    "count": 3
   },
   {
-   "code": "6446",
-   "name": "藥華藥",
+   "code": "2880",
+   "name": "華南金",
    "count": 2
   },
   {
-   "code": "7765",
-   "name": "中華資安",
+   "code": "6505",
+   "name": "台塑化",
+   "count": 2
+  },
+  {
+   "code": "3189",
+   "name": "景碩",
+   "count": 2
+  },
+  {
+   "code": "1303",
+   "name": "南亞",
+   "count": 2
+  },
+  {
+   "code": "2383",
+   "name": "台光電",
    "count": 2
   },
   {
    "code": "3017",
    "name": "奇鋐",
    "count": 2
-  },
-  {
-   "code": "2504",
-   "name": "國產",
-   "count": 1
-  },
-  {
-   "code": "3615",
-   "name": "安可",
-   "count": 1
-  },
-  {
-   "code": "2049",
-   "name": "上銀",
-   "count": 1
   }
  ],
  "held_mentions": [],
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "12-25 21:15",
-   "title": "中國警告川普若簽法案「必將反制」！陸官媒稱美晶片管制將加速中國自主科技創新",
-   "link": "https://news.cnyes.com/news/id/6704933",
-   "publisher": "鉅亨網",
+   "time": "12-26 21:27",
+   "title": "同一道門，為什麼有人得先證明自己夠大？",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9NRkpUeG9SQWxsUW9kM0QtUExJcFZnMV85SVppdG5VWHdZemRkUTdiTXhTcGw2Vm1sUVFtSjBBbEQwWjV4TFMzdg?oc=5",
+   "publisher": "鉅亨號",
    "stocks": []
   },
   {
-   "time": "12-25 21:15",
-   "title": "美國出口管制出重拳！這中系半導體設備廠慘了 全年DUV微影機只產5台",
-   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPR1Jkb0FGeEJvS3FWREh3V0pMRDZXdERnSW41a0VoczgyTlFwYUFGcE12bG9rOHViSTkwMl9Fd19mcklnUjZ1YlNoaTB3YXBfMkx4VVNNNXVkalJnazlaSlhmdnpHSnNyX2JGTkdvd0ZoN1NLbmcwU0Fzby1sT2d0WWk3UXNTaFpRdk1VSk9PWXBlNld0NTVOZGZKMTBNb3p0RS1FMm9TdVRIWmVmUGNsRUhwMUItWHlUZmRFRG5zSkN6akYwbHc4TmhzVXowVEJaY1FqQm1YWGZSX2cyTXZXZzlia2lkNHQ3b082X0lnYTBvOTc4cS0taVZXeFNWUkcyeFFzN2paOFdBMUxlSmMxSDVVOE9NZzhQbXNiZnFGX2lRUUV3eEd5d3RCR3pZWnFueS1qeWFWTFdnT3c4V3QtLWlmbnVkb0dmdUFsYmxmVFc4MW1JTFVLM1FzeExpWTdZcUMwdFBSd1lBbkJycXNuem1oWlM1cmo4eElyZ1dmZ214ZEpjbG1fQjhKaG90ZnRDNEd4T2wzRjQ4SlFlNV9vejN4eGRnb2JKa1BtdkN3T2dsWnM?oc=5",
-   "publisher": "Yahoo股市",
-   "stocks": []
-  },
-  {
-   "time": "12-25 20:50",
-   "title": "不敗教主-陳重銘. . 0053分割後，一張紙要2.4萬，而且經理費大幅降低。 很適合投資大市值的科技股，但是缺點也有兩個！ 你知道嗎，有一檔ETF打敗0053！ 剛洗完澡，我眼睛只要碰到水，就會紅，從小就是這樣！",
-   "link": "https://news.google.com/rss/articles/CBMiggdBVV95cUxQZE1mdUJ4dFBsc3hESXF2UGpmeEpsdWdCRTVHbXJrRExUMmpaSGxHbFRHLVBMNnRLck1YdDloTk8ySThaUzJZWjFxY2VMMGo0RVA5OWZWMHNSWTNLdnlxWV95VEptdkVlRUd0eXkwbDdkYWdxSWhybmVhRk9wY3J0S3Y0ZDFvSzRDUmhGVHBOQ1lSdHJPV0xWUkotOUIzQVY0RjJZWXk3V1hka211cEdXdzFUUTIxcG00MHJjd0dKbS01eW9HQWs1SzYzM280MjJZN25nRENwVGliaTZOaW5yUnMxSHdiM2pPWk40cUY3aHpsOWhpYVZlYjI4TUstQk9SZmpWT21Qd0wyQTRKZFBadFJROFFuUDdKYUc5Tkg3bklFMUVxdVQzbkhiRDJiQ0toUGpnODAza2stTzNlbmRUNC03LVMzdW5RTjh1TmNnazR3MW1rZlRHaGtOMThIa0hBS25aWU1waFpEa2NJSlI4V3FSa2FXUFhHbVlwZWZlaVdtNjNoYXc1Q2JYY2ZycVVUd3FpTXgzbERBRzJEOHN4bnNiQWxMZzNseWdMN3M2TW9wQkRDdnJiNFk3VkJfOWNYb1pXMERNeGMtVkE5Y2ZDZ2RpN3JsV1ZHbkVuU0xJVjUwbXJLbkxldk1paXo0QmNsNDV3a2FoLXdWZ1JsaG5nWEMzMHhQOWR0UWRtNWhPTl9pMW9tQlRnV0RBVWFxaVctMzhnRzhQNzJ4eTFDYS11Zk1UN2VtS1dlSTR3b3hqNDZuUFY5VGVrY3U3QWY2V195NUVhVklkS0dFRnV4VlJpOHBHNXdqdEMwZVNvWVhCYndXVVdMTC1FYktEbmFSblZjRmhRRldrVVlJVTd3aGx0QmRuVDduR2RMdXNQWnZBVmpXSC1mbWlRZE5fYWY5QkV4b1FmNU02cXJZaFFrZmM0NzJPNHdVZWxCcW1BLWRzZHNwUmJjY2xmVVA4OVVGQkxxNFhRSnlFT1Z1aUVTeVRjcGhSTUdxX1V4ZDFRc0d0VGIyOFRkUkY4N0w0TUdfTFJQeE55T2NKSXFscTBfeEhwY0RaNTItU1pZdUxjZ2hjQjlwSDZVRHRacEJHdk9iUTU4VkdpcjdQMXdFSWltUmRxenBhYnBfUkp5T0U5ZWhIdlVPZEkxTDQ2YnpBOVYzTXc1ck9EZlMxdk5hZDFNQTdlNzN3?oc=5",
-   "publisher": "Facebook",
-   "stocks": []
-  },
-  {
-   "time": "12-25 20:37",
-   "title": "馬斯克曾不滿黃仁勳！《紐時》揭兩人10年交情：SpaceX明年砸2500億美元買輝達",
-   "link": "https://tw.news.yahoo.com/%E9%A6%AC%E6%96%AF%E5%85%8B%E6%9B%BE%E4%B8%8D%E6%BB%BF%E9%BB%83%E4%BB%81%E5%8B%B3-%E7%B4%90%E6%99%82-%E6%8F%AD%E5%85%A9%E4%BA%BA10%E5%B9%B4%E4%BA%A4%E6%83%85-spacex%E6%98%8E%E5%B9%B4%E7%A0%B82500%E5%84%84%E7%BE%8E%E5%85%83%E8%B2%B7%E8%BC%9D%E9%81%94-123710430.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "12-25 20:35",
-   "title": "印度部署43台國產超級電腦 總算力衝上100 Petaflops",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOTGtwOUY3WDd3aDdSUGRrVjhRSlFaTlVMbGVWeXZacmxianRrM3l1YlFiYnlkVV94OUVzYVZTeXNSRU8yMTN3Z1lTaExnd0V6OWtZM0dBS3djTUNLUkdsV0xsdjJLOWkyV3VWdHRsMEtKSmUwYkVoU2FXb3FSS05vaFJGVWJSenZyVzQxa3BxOW1McW5lZVd5bGR4N2d3akFJU1Rub1JoT2RuVXlxS0Y1dTNsZUk1YUpnZHZSWXJST3RpcFVqa0NXWnJkZmRFTG5mS21taFZJLU9GUkdVNDR4alBvc1Eyd2VBUlg3UXhtaVRmTWZZd19PX2pqT1ROV2lGM3JyYnpRM3E1aUlZcHlrMlZtTS1JZlQ3NGlPU0w1QzBEbjBPY21sT0xnSF9HY1E1?oc=5",
-   "publisher": "Yahoo股市",
+   "time": "12-26 21:20",
+   "title": "分析師認「買台積電會辛苦一點」 恐這時才開始賺錢",
+   "link": "https://tw.news.yahoo.com/%E5%88%86%E6%9E%90%E5%B8%AB%E8%AA%8D-%E8%B2%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%9C%83%E8%BE%9B%E8%8B%A6-%E9%BB%9E-%E6%81%90%E9%80%99%E6%99%82%E6%89%8D%E9%96%8B%E5%A7%8B%E8%B3%BA%E9%8C%A2-132000033.html",
+   "publisher": "yahoo_tw_market",
    "stocks": [
-    "2504 國產"
+    "2330 台積電"
    ]
   },
   {
-   "time": "12-25 20:25",
-   "title": "美中宣布貿易休戰再延長6個月，川普卻說將簽晶片管制法案；美股平安夜收高，東京上海耶誕節收黑",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E4%B8%AD%E5%AE%A3%E5%B8%83%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E5%86%8D%E5%BB%B6%E9%95%B76%E5%80%8B%E6%9C%88-%E5%B7%9D%E6%99%AE%E5%8D%BB%E8%AA%AA%E5%B0%87%E7%B0%BD%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E7%BE%8E%E8%82%A1%E5%B9%B3%E5%AE%89%E5%A4%9C%E6%94%B6%E9%AB%98-%E6%9D%B1%E4%BA%AC%E4%B8%8A%E6%B5%B7%E8%80%B6%E8%AA%95%E7%AF%80%E6%94%B6%E9%BB%91-122530784.html",
-   "publisher": "yahoo_intl",
-   "stocks": []
-  },
-  {
-   "time": "12-25 20:23",
-   "title": "表》兆元護盤銀彈將至！國家隊近5日買了誰？ 電子通路雙雄成新寵",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15UUlwc09OZ1dsbWxYZ25veTc4TWJCazQ5eXRnaXBvTVgyVEZUYUxzZ3dCY2ZUNlVEd2lWNDNpWmx5aC14VDF2XzhBWjVKdHhRaS00Z0c4THFfRUU?oc=5",
-   "publisher": "Newtalk新聞",
-   "stocks": []
-  },
-  {
-   "time": "12-25 20:15",
-   "title": "鉅亨速報 - Factset 最新調查：天狼星XM控股SIRI-US的目標價調升至36元，幅度約4.35%",
-   "link": "https://news.cnyes.com/news/id/6705049",
+   "time": "12-26 21:10",
+   "title": "輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢",
+   "link": "https://news.cnyes.com/news/id/6704992",
    "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-26 21:10",
+   "title": "金融股成最大提款機！華南金遭0056剔除成分股被投信狂賣195億淪賣超王「這檔」持併購題材拚行業龍頭也入列",
+   "link": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNLXZkVlJCSTlrTDA5bENuWkhfNlpyRzVyRFVxdURPSFg5ZnJxMFhTMk5IbWRGdGJudWtFMVFCdUtfRE9VcERYaFdnZUswWGRmOTJCSGVqanVPVEc1cmUtSGtpaDl0Q2R0R3pqakhBRVJtak1yc0hFS1N3WUdsbXMzYmNqTlgycFItYjRaZGNIdlh0VEU4ZWZKLTRNSjgyWW80MUV1VGdhUVZTS3lWb3h4ZWNfRnJycDJhYm9ub3pUVTJSdjhKeEhGdnlwR0ZndHNsMkhWbkRNSnZ3WU9HcnJGYU5DbFBwaXh0WDd0LWxjV3M0NEhiYU9PRFdnNUlRUDMyeGZTWjIybnVscXpETzU2Mm5Ba3picnFJLW84R2NMbjFYckY2dnVZOUJzYkVqRnpUQml6SlVSNlF2WndjUlVrY3Q1aHhLNTNRWTRMdkdQSlRPcnVZNllFZHF5RmwzMkZaZkMyZElPOVM5cHllX19rMlJCMHVCWXJscXJ2NlY1SEcwdmktTE9icUhYR3BTdzBwR2p0d1ZIZ1VfeWpKdjd4Y3dtODkzRmpsWjNxQXRhUTctQlRuWUNfb1FCWkxVZU1OOVVDZ1M2ZVdtc0RKcXVFcWk2ci0tUDloRXJBbWxQR0JUT0RQV1c0Y2VGUmE4VjRXMmlaOVdKY0hGY204VXM0N21RcDUyVTBnd0VrYUNYZ0ZaR0lJWWZTaW1ORV80dmRkN1FuWl96OTViWXdhS0tFSFg0amVoUmU2YnBHMjFVeS1GaWxWVUpXeTZFNFNKUU4xeHlKa3FoV29tcmtNT29MX09GOTlPU2RkeG02eg?oc=5",
+   "publisher": "Yahoo股市",
+   "stocks": [
+    "2880 華南金"
+   ]
+  },
+  {
+   "time": "12-26 21:01",
+   "title": "台股明年緩升 ４大投顧看好50K",
+   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%98%8E%E5%B9%B4%E7%B7%A9%E5%8D%87-%E5%A4%A7%E6%8A%95%E9%A1%A7%E7%9C%8B%E5%A5%BD50k-130133916.html",
+   "publisher": "yahoo_tw_market",
+   "stocks": []
+  },
+  {
+   "time": "12-26 21:00",
+   "title": "台股ETF績效 半導體主題型包辦前5",
+   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1etf%E7%B8%BE%E6%95%88-%E5%8D%8A%E5%B0%8E%E9%AB%94%E4%B8%BB%E9%A1%8C%E5%9E%8B%E5%8C%85%E8%BE%A6%E5%89%8D5-130032568.html",
+   "publisher": "yahoo_tw_market",
+   "stocks": []
+  },
+  {
+   "time": "12-26 21:00",
+   "title": "1萬份雞排+珍奶真的要發了！郭哲榮曝時間地點 預言台股「下周V轉來了」：上看4萬2",
+   "link": "https://tw.news.yahoo.com/1%E8%90%AC%E4%BB%BD%E9%9B%9E%E6%8E%92-%E7%8F%8D%E5%A5%B6%E7%9C%9F%E7%9A%84%E8%A6%81%E7%99%BC%E4%BA%86-%E9%83%AD%E5%93%B2%E6%A6%AE%E6%9B%9D%E6%99%82%E9%96%93%E5%9C%B0%E9%BB%9E-%E9%A0%90%E8%A8%80%E5%8F%B0%E8%82%A1-%E4%B8%8B%E5%91%A8v%E8%BD%89%E4%BE%86%E4%BA%86-130000100.html",
+   "publisher": "yahoo_tw_market",
+   "stocks": []
+  },
+  {
+   "time": "12-26 21:00",
+   "title": "2027元旦行情？專家揭「頭重腳輕」重傷真相：改採股債各半、鎖定4大ETF方向 | 徐莉雯 | 新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81Y3VhWF96amdEbzJmSHFSZEdsXzFZSjJ2N2lzSnFhN005ZmhRQWxRX1RmWUVBSGRHckw2MDdlNXhrVG5LQW1jUlZ4dkhRUQ?oc=5",
+   "publisher": "風傳媒",
    "stocks": []
   }
  ],
@@ -163,7 +165,7 @@
   "yahoo_tw_market": "ok (50)",
   "yahoo_intl": "ok (50)",
   "gnews_tw": "ok (100)",
-  "gnews_us": "ok (100)",
+  "gnews_us": "ok (99)",
   "cnyes_tw_stock": "ok (30)",
   "cnyes_us_stock": "ok (30)"
  },
