@@ -17,3 +17,4 @@ date,close,ma200,signal,source,stale
 2026-12-23,37271.13,42216.3078,off,data/yahoo+shioaji,False
 2026-12-24,38040.02,42238.1432,off,data/yahoo+shioaji,False
 2026-12-25,38040.02,42260.3456,off,data/yahoo+shioaji,False
+2026-12-28,37870.34,42289.1452,off,data/yahoo,False
