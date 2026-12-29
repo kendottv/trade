@@ -1,163 +1,171 @@
 {
  "source": "rss_live",
- "as_of": "2026-12-28 21:30:06+08:00",
+ "as_of": "2026-12-29 21:30:21+08:00",
  "window_hours": 24,
- "news_count": 309,
+ "news_count": 315,
  "hot_keywords": [
   {
    "keyword": "半導體",
-   "count": 54
+   "count": 46
   },
   {
    "keyword": "AI",
-   "count": 49
+   "count": 40
   },
   {
    "keyword": "輝達",
-   "count": 23
+   "count": 22
   },
   {
-   "keyword": "機器人",
-   "count": 13
+   "keyword": "PCB/載板",
+   "count": 19
   },
   {
    "keyword": "Fed/利率",
-   "count": 12
-  },
-  {
-   "keyword": "CPO/矽光子",
-   "count": 10
-  },
-  {
-   "keyword": "伺服器",
-   "count": 9
-  },
-  {
-   "keyword": "匯率",
-   "count": 9
+   "count": 17
   },
   {
    "keyword": "記憶體",
-   "count": 4
+   "count": 9
   },
   {
-   "keyword": "關稅/貿易",
-   "count": 3
+   "keyword": "CPO/矽光子",
+   "count": 8
+  },
+  {
+   "keyword": "匯率",
+   "count": 6
+  },
+  {
+   "keyword": "機器人",
+   "count": 5
+  },
+  {
+   "keyword": "電動車",
+   "count": 5
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 31
-  },
-  {
-   "code": "2317",
-   "name": "鴻海",
-   "count": 11
-  },
-  {
-   "code": "2454",
-   "name": "聯發科",
-   "count": 7
-  },
-  {
-   "code": "6416",
-   "name": "瑞祺電通",
-   "count": 4
-  },
-  {
-   "code": "1303",
-   "name": "南亞",
-   "count": 4
-  },
-  {
-   "code": "2605",
-   "name": "新興",
-   "count": 3
+   "count": 25
   },
   {
    "code": "2303",
    "name": "聯電",
+   "count": 6
+  },
+  {
+   "code": "2317",
+   "name": "鴻海",
+   "count": 6
+  },
+  {
+   "code": "3037",
+   "name": "欣興",
+   "count": 5
+  },
+  {
+   "code": "7765",
+   "name": "中華資安",
+   "count": 4
+  },
+  {
+   "code": "2883",
+   "name": "凱基金",
+   "count": 4
+  },
+  {
+   "code": "3443",
+   "name": "創意",
+   "count": 4
+  },
+  {
+   "code": "2059",
+   "name": "川湖",
    "count": 3
   },
   {
-   "code": "4979",
-   "name": "華星光",
+   "code": "2454",
+   "name": "聯發科",
    "count": 3
   },
   {
-   "code": "3105",
-   "name": "穩懋",
-   "count": 3
-  },
-  {
-   "code": "8299",
-   "name": "群聯",
-   "count": 3
+   "code": "6245",
+   "name": "立端",
+   "count": 2
   }
  ],
- "held_mentions": [],
- "held_mention_count": 0,
+ "held_mentions": [
+  {
+   "held": [
+    "1459 聯發"
+   ],
+   "title": "《台股盤後》量縮收漲904點、重返月線，外資連四買",
+   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%87%8F%E7%B8%AE%E6%94%B6%E6%BC%B2904%E9%BB%9E-%E9%87%8D%E8%BF%94%E6%9C%88%E7%B7%9A-%E5%A4%96%E8%B3%87%E9%80%A3%E5%9B%9B%E8%B2%B7-075900454.html"
+  }
+ ],
+ "held_mention_count": 1,
  "headlines": [
   {
-   "time": "12-28 21:15",
-   "title": "美股躺著賺的時代到頭了？《巴隆》揭2027年資產配置策略- 股市爆料同學會",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82TThyU3VCMVhxSUQxX084VE9ySk1hWEswUDMxOV9ZNUVTMTdpRkU5cVVXMUduNjl2Mlo4TXpDYTU3b3hMaVo0NFNLaFAyWUZMT1FoTnk4cFM?oc=5",
-   "publisher": "CMoney",
-   "stocks": []
+   "time": "12-29 21:22",
+   "title": "台股噴904點！外資連4天買超今加碼224億 狂掃聯電近2萬張",
+   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%99%B4904%E9%BB%9E-%E5%A4%96%E8%B3%87%E9%80%A34%E5%A4%A9%E8%B2%B7%E8%B6%85%E4%BB%8A%E5%8A%A0%E7%A2%BC224%E5%84%84-%E7%8B%82%E6%8E%83%E8%81%AF%E9%9B%BB%E8%BF%912%E8%90%AC%E5%BC%B5-132204803.html",
+   "publisher": "yahoo_tw_market",
+   "stocks": [
+    "2303 聯電"
+   ]
   },
   {
-   "time": "12-28 21:15",
-   "title": "台股2027年迎反彈？總經學家談產業革命3階段 輝達、台積電落底時間點曝",
-   "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12027%E5%B9%B4%E8%BF%8E%E5%8F%8D%E5%BD%88-%E7%B8%BD%E7%B6%93%E5%AD%B8%E5%AE%B6%E8%AB%87%E7%94%A2%E6%A5%AD%E9%9D%A9%E5%91%BD3%E9%9A%8E%E6%AE%B5-%E8%BC%9D%E9%81%94-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%90%BD%E5%BA%95%E6%99%82%E9%96%93%E9%BB%9E%E6%9B%9D-131500015.html",
+   "time": "12-29 21:20",
+   "title": "陸晶片製造 落後台積電5至6年",
+   "link": "https://tw.news.yahoo.com/%E9%99%B8%E6%99%B6%E7%89%87%E8%A3%BD%E9%80%A0-%E8%90%BD%E5%BE%8C%E5%8F%B0%E7%A9%8D%E9%9B%BB5%E8%87%B36%E5%B9%B4-132000079.html",
    "publisher": "yahoo_tw_market",
    "stocks": [
     "2330 台積電"
    ]
   },
   {
-   "time": "12-28 21:15",
-   "title": "【美股盤前】與特斯拉重啟談判？SpaceX可望賺近3倍 分析師揭關鍵",
-   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E8%88%87%E7%89%B9%E6%96%AF%E6%8B%89%E9%87%8D%E5%95%9F%E8%AB%87%E5%88%A4-spacex%E5%8F%AF%E6%9C%9B%E8%B3%BA%E8%BF%913%E5%80%8D-%E5%88%86%E6%9E%90%E5%B8%AB%E6%8F%AD%E9%97%9C%E9%8D%B5-131500791.html",
+   "time": "12-29 21:18",
+   "title": "台股連跌、富豪的錢往哪跑？存款占比破底 最大黑馬竟是「它」",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DV19IOGpqOUlPbDBQSmN1eEtDR3RpWDY1bGM0TDA3UDFFSmNxSGxjN0Z4Y053N2RscU4tMUZtWUF1ZUo3U0NMV2YycUo1NVg20gFWQVVfeXFMT0dwZktEVWtURFBTbXo5WGZwRjg4WUhLek9ycVBNaEJfeGJudDVBbFFtMDZRVk9QaUVqaE9PS2NEWVBBTnd6QV9INGFRelZPMGtITDJSenc?oc=5",
+   "publisher": "udn",
+   "stocks": []
+  },
+  {
+   "time": "12-29 21:18",
+   "title": "川普接連動武是「弱者心理」作祟？FT專欄作家：他愈怕當輸家 世界愈危險",
+   "link": "https://news.cnyes.com/news/id/6708244",
+   "publisher": "鉅亨網",
+   "stocks": []
+  },
+  {
+   "time": "12-29 21:15",
+   "title": "【美股盤前】特斯拉法說前夕 進場好時機？",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E7%89%B9%E6%96%AF%E6%8B%89%E6%B3%95%E8%AA%AA%E5%89%8D%E5%A4%95-%E9%80%B2%E5%A0%B4%E5%A5%BD%E6%99%82%E6%A9%9F-131500426.html",
    "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "12-28 21:10",
-   "title": "美軍空襲古巴避險升溫 晶片法案過關衝擊美股期貨",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hZ3RPRE8zVldsSm14aUlkZGVJajBlUGs5eGxOTEhBVE9uOFpPbm1jRktXNVhlZ3BZUVhOdGJmcE9nQVNjalh2X0xFSG1wdVkwaHBCNmZjUXU2ckk3NGRtYQ?oc=5",
-   "publisher": "民視新聞網",
+   "time": "12-29 21:14",
+   "title": "今日漲停股｜台股強彈904點收復38K，ABF載板、矽光子與矽晶圓領漲1229｜豐雲學堂2026 年 12 月",
+   "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxORHBCeVZIQmpSd2J3UEJuM3Y1ckU2UW5pNXlIaVlnNjhGMlpFYXFqenFwRFlJNXVZXzBfUV9famNOR2FNWXdlazNNRjU0b2o2UFZLdmFxN1NUYk92VlllSVVKMWpJTm9yV0hSZWllTTFaYnRiM25qVzZXeVhEZE5CSHJHOW5ybnZrNEtCS21LRVZ1SkVoNkVBanhkYkJyYXFyemgzLThrRFMyWVdTSU9GVnYweXpIWHMzVGswUVZDdTFGelhyaFY2SVNvNjMyNUtpYWw0UzdxSkNLb2pqMjk3Q0FJcXVrWXY1dVV5M3BleVFnUmJvX3VfTG1kdEo3VEdFUy1WSmVLSjh2LU9hX1kwMkJJTklNYzA5OEhLQUsxWDdPempxby1KM040YkhzVXQ1a3lKSDVndElIMklJQTkwNlZPQ21sUHZHelJiVFIwamxPWFFXYl9vMllIekNhclZUNDV3bl9fanNYNnFXWDNxSmVOQkpBVXNHZEg0T2dFUXlnbWRBV0h5bVc4WFNoTVhIOHhIdXFfSGRLNXhhaTVVTFFlZTNEZjlYTXV3Tw?oc=5",
+   "publisher": "永豐金證券",
    "stocks": []
   },
   {
-   "time": "12-28 21:10",
-   "title": "美股開盤不妙！川普下令轟古巴 道瓊期指下挫190點、黃金也跌",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93R0tnd1NxM01BU1BFdjdkTFlMazIzVy1ubzg2Um9iUzhKeS1NZVVkSml1cHdRemRHU0VjcE5EWEV3N0JGNTF5WWNvZ3VDT0k?oc=5",
-   "publisher": "TVBS新聞",
-   "stocks": []
-  },
-  {
-   "time": "12-28 21:08",
-   "title": "禾伸堂現增定價235元折價24% 預計募資16.45億元因應擴產",
-   "link": "https://news.cnyes.com/news/id/6706953",
+   "time": "12-29 21:10",
+   "title": "億萬富豪2027年布局曝光！擁抱AI但不全押 搶進黃金、避開這類高風險資產",
+   "link": "https://news.cnyes.com/news/id/6707893",
    "publisher": "鉅亨網",
-   "stocks": [
-    "3026 禾伸堂"
-   ]
-  },
-  {
-   "time": "12-28 21:08",
-   "title": "【即時新聞】輝達(NVDA)受晶片管制衝擊盤前下挫2.7%，美中科技戰升溫拖累美股期貨走低",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd1ZJTGMySWJJWTlfRzBSQndSd0dXVlVKWER2QjNQcUl5ejBMZG13ZWNSN29YOFAxLUQxUVJBZDJDVmQ3TUwxVVE4N0VmbVdYeWpWVy0tMldMeFNRaE84RXZ4OHJtd1BxMUxlYUpGZ2F0LS00ZUQ5YU05RHo0TjVJWHdINGpObTJPY09RMTUtWVo?oc=5",
-   "publisher": "CMoney投資網誌",
    "stocks": []
   },
   {
-   "time": "12-28 21:00",
-   "title": "【台股大V轉拉回！郭哲榮喊台股明年「衝6萬」 10檔潛力股曝光】 錢包已經快空空了QQ （#起啵）",
-   "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxNOXhnUm1DYVNUYmRxaVJsV0hJSXF2V3dlNUZ3ekRGTzk3WTdpS0VYZ3U5MjZzckduQ0Fva1hLbUdYSUpnZ0ZqTWpDR2FJZWxiMlFuMnR2WW5CczFiblhLWmpvVW1pVFMyNUpZQTZhR01EYWNoeGxvR3dvY0dfWDBOYjl3Mk1MN1hNSWpSel9fYTNOaVhiY1ZfaUhXRkZxVTlING42YjRZb1BBakhhZHpyakQ4TjdkSjBwaEtwcy1rM0tSOXRNdEFZeEpPMUpKRmxIbFV3bWRmZW5Hb083VmY3NEhRanNaWG85dHdYby13RHN2RXdCOTBYdE0za3IxSU5LVTFOWVY4UVUzcWd6TURkcEU4UVdNR1hlLUtWOVdYZDJNZDNabEJBRFlMdUc4dnF5eUQySEFiaTBWNWxqOFdfS2xISXR5SVAzenZxTFIxd2ZmdWEzVWlHb2tOMFZrWXhRWE5ITlFSQW5ncHpPZ3FIQ1pRMDJIOGZuM0lLUDNkQk9WYm9oQ1VnOVJaM01fV0J2Q21GVjZDMWw1V0FyMl81a0VYLXBsdkN2TDBwV2FrM1l3M3huOVNrcXpJLWhYOG5nSG5yQUxwYmpFYy1TdU03cDRGM0JEN0c0akg3Tl80QmVGb0pBbW1aOWpVU0MwQTM5N0RwRw?oc=5",
-   "publisher": "Facebook",
+   "time": "12-29 21:02",
+   "title": "2027年美股是漲是跌？華爾街押注這些關鍵變量！",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUzhCNnUzRDl4eTN6Y2RoMDk2bWl0NmR3eDU0Sy1pZGZmQnZ1dGpDM1E0N1RrSXRHaDlwd3RQUzI1WWg3LXRVTlkyYkNaaGZhTi1YVHJhdEFDeDlEZTltem9ZMVRTUHU5ZUhSNUdXNGlsa29reExPaC11ZWxiOGtQQl8tTFd1Ykk4WERWUGlTOA?oc=5",
+   "publisher": "群益期貨",
    "stocks": []
   }
  ],
