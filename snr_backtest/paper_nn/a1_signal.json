@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
-  "close": 38774.44,
-  "ma200": 42319.158,
+  "date": "2026-12-30",
+  "close": 39075.91,
+  "ma200": 42343.9666,
   "signal": "off",
   "source": "data/yahoo+shioaji",
   "stale": false
