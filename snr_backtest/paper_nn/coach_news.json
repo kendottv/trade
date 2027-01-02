@@ -1,169 +1,175 @@
 {
  "source": "rss_live",
- "as_of": "2027-01-01 21:30:11+08:00",
+ "as_of": "2027-01-02 21:30:06+08:00",
  "window_hours": 24,
- "news_count": 293,
+ "news_count": 94,
  "hot_keywords": [
   {
    "keyword": "AI",
-   "count": 46
+   "count": 25
   },
   {
    "keyword": "半導體",
-   "count": 33
-  },
-  {
-   "keyword": "Fed/利率",
-   "count": 17
+   "count": 10
   },
   {
    "keyword": "輝達",
-   "count": 17
+   "count": 8
   },
   {
    "keyword": "關稅/貿易",
-   "count": 12
+   "count": 5
+  },
+  {
+   "keyword": "Fed/利率",
+   "count": 4
+  },
+  {
+   "keyword": "機器人",
+   "count": 3
   },
   {
    "keyword": "電動車",
-   "count": 5
-  },
-  {
-   "keyword": "伺服器",
-   "count": 5
-  },
-  {
-   "keyword": "記憶體",
-   "count": 4
+   "count": 2
   },
   {
    "keyword": "AI伺服器",
-   "count": 4
+   "count": 1
   },
   {
-   "keyword": "金融",
-   "count": 3
+   "keyword": "伺服器",
+   "count": 1
+  },
+  {
+   "keyword": "記憶體",
+   "count": 1
   }
  ],
  "hot_stocks": [
   {
    "code": "2330",
    "name": "台積電",
-   "count": 35
+   "count": 18
   },
   {
-   "code": "7765",
-   "name": "中華資安",
-   "count": 4
-  },
-  {
-   "code": "2454",
-   "name": "聯發科",
+   "code": "1473",
+   "name": "台南",
    "count": 3
   },
   {
-   "code": "2303",
-   "name": "聯電",
+   "code": "4540",
+   "name": "全球傳動",
    "count": 2
   },
   {
-   "code": "2618",
-   "name": "長榮航",
-   "count": 2
+   "code": "3252",
+   "name": "海灣",
+   "count": 1
   },
   {
-   "code": "6488",
-   "name": "環球晶",
-   "count": 2
+   "code": "2317",
+   "name": "鴻海",
+   "count": 1
   },
   {
-   "code": "3037",
-   "name": "欣興",
-   "count": 2
+   "code": "2504",
+   "name": "國產",
+   "count": 1
   },
   {
-   "code": "6285",
-   "name": "啟碁",
-   "count": 2
+   "code": "5287",
+   "name": "數字",
+   "count": 1
   },
   {
-   "code": "3529",
-   "name": "力旺",
-   "count": 2
+   "code": "1536",
+   "name": "和大",
+   "count": 1
   },
   {
-   "code": "3653",
-   "name": "健策",
-   "count": 2
+   "code": "1597",
+   "name": "直得",
+   "count": 1
+  },
+  {
+   "code": "2359",
+   "name": "所羅門",
+   "count": 1
   }
  ],
  "held_mentions": [],
  "held_mention_count": 0,
  "headlines": [
   {
-   "time": "01-01 21:21",
-   "title": "川普稱暫無攻擊伊朗計畫！美國考慮新一輪軍事打擊、中東戰事再受關注",
-   "link": "https://news.cnyes.com/news/id/6711385",
+   "time": "01-02 21:15",
+   "title": "美國今年關稅恐回升 平均稅率估達13.9%",
+   "link": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E4%BB%8A%E5%B9%B4%E9%97%9C%E7%A8%85%E6%81%90%E5%9B%9E%E5%8D%87-%E5%B9%B3%E5%9D%87%E7%A8%85%E7%8E%87%E4%BC%B0%E9%81%9413-9-131500695.html",
+   "publisher": "yahoo_intl",
+   "stocks": []
+  },
+  {
+   "time": "01-02 21:10",
+   "title": "美國發動打擊卻私下叫伊朗表示不要報復！川普公佈159個打擊地點示意圖、伊朗傷亡情況曝",
+   "link": "https://news.cnyes.com/news/id/6711881",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "01-01 21:11",
-   "title": "升息風暴再起＋AI資本支出大考驗！公股銀示警台股短線震盪 靠「這點」抗跌",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TWWRvMmE3SVpYQjlfTDdQaWdqcU1jeDdyNFhhb1BNMC1vYk9PMlh3Wk1ZbHBySzhkWlI1cVUwUUxsdzZjWEJwbzI5NFNmWDRmcUpidURDd2J2WkZHNmRz?oc=5",
-   "publisher": "工商時報",
+   "time": "01-02 20:38",
+   "title": "南韓元旦情侶 朴寶英孔明姐弟戀成真",
+   "link": "https://tw.news.yahoo.com/%E5%8D%97%E9%9F%93%E5%85%83%E6%97%A6%E6%83%85%E4%BE%B6-%E6%9C%B4%E5%AF%B6%E8%8B%B1%E5%AD%94%E6%98%8E%E5%A7%90%E5%BC%9F%E6%88%80%E6%88%90%E7%9C%9F-123846545.html",
+   "publisher": "yahoo_intl",
    "stocks": []
   },
   {
-   "time": "01-01 20:53",
-   "title": "2026台股「平均每人大賺222萬」？專家吐槽算法：也可以說每人蒸發249萬",
-   "link": "https://tw.news.yahoo.com/2026%E5%8F%B0%E8%82%A1-%E5%B9%B3%E5%9D%87%E6%AF%8F%E4%BA%BA%E5%A4%A7%E8%B3%BA222%E8%90%AC-%E5%B0%88%E5%AE%B6%E5%90%90%E6%A7%BD%E7%AE%97%E6%B3%95-%E4%B9%9F%E5%8F%AF%E4%BB%A5%E8%AA%AA%E6%AF%8F%E4%BA%BA%E8%92%B8%E7%99%BC249%E8%90%AC-125332759.html",
+   "time": "01-02 20:33",
+   "title": "台積電工程師載女友遭撞雙亡 家屬怒控肇事駕駛「連續逆向超車」：撞死人還能好好跨年？",
+   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%BC%89%E5%A5%B3%E5%8F%8B%E9%81%AD%E6%92%9E%E9%9B%99%E4%BA%A1-%E5%AE%B6%E5%B1%AC%E6%80%92%E6%8E%A7%E8%82%87%E4%BA%8B%E9%A7%95%E9%A7%9B-%E9%80%A3%E7%BA%8C%E9%80%86%E5%90%91%E8%B6%85%E8%BB%8A-%E6%92%9E%E6%AD%BB%E4%BA%BA%E9%82%84%E8%83%BD%E5%A5%BD%E5%A5%BD%E8%B7%A8%E5%B9%B4-123300164.html",
    "publisher": "yahoo_tw_market",
-   "stocks": []
-  },
-  {
-   "time": "01-01 20:50",
-   "title": "獲4檔ETF青睞入選成分股！「這檔記憶體」單月逆勢大漲25% 三大法人砸111億元掃入3.8萬張",
-   "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxPNWRFNDBsWkxpa1F5cXQ1Y1Nia1BRMWFjN3JrV0cxVHZmNUNubHZ4dlpPY1dzQXp4RTg4bjZUM3Q1bXRNV3dvcmlnYmpsbTNIZXZUOTRnODgzSDNwaDZLOTEtNWlmdUVhRWd6MmZqdnNnU2REa3RsemhvNXhpV3IyUEhEWFNnNXZTbFlmNU1RSnFsdVhqS0VyTU9YcXN1QVdDRTgxMFNDNWJfZDZKcmRtanZUZXU0M3FMUnJkenM0NDJSWVFlUHZOdW1NSGduWmtXZHdaS182TWNCMFdKMnVGdzlIaUUxcHhMbkFRZElVWXNzNWVmeFhMR09pX1ZINGMzY2NuVkpuWE9JU0ktNmJnZXBvZnZYVWg3SmtVZVN6VmdGRFpEX2JKV2FCVFhwRXpQZkl3Y3R2VXhVS3UzZXZaZzNaZUFYcHNtS01zLUpFUEg1c0lkTVQ1THpfZzljajVzOU4wMWNGMXB6QTFVZFdocUVUNElSanFKbFZSZUU1MW4zMXZaby1hMVZQUTFOOE5NTGpUUmlyZURYeUI5c3pqODR2QV9MS3RhczRGWjRXMkoxWWVILTA5dXcyUy11dUZQX3ZqeURPRXkwMnMwVWVGcVdseXVfenA3Mk9zTG40X3hFejg?oc=5",
-   "publisher": "Yahoo股市",
-   "stocks": []
-  },
-  {
-   "time": "01-01 20:30",
-   "title": "別怕「死亡交叉」！美股悄悄亮起買進訊號 專家點名2檔被忽略的AI受惠股",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40aUdXNjdBTnNrMUtzMTVpcDhMWnRIQXVjNWd2TElENmJCYUVqOHVpTTlENG9RVDBOUUZDVUVGT1RJdHdZbjZCR1pZbV9YTXM?oc=5",
-   "publisher": "鉅亨網",
-   "stocks": []
-  },
-  {
-   "time": "01-01 20:30",
-   "title": "00919新寵也被砍！「電子通路大廠」11月營收年增87% 外資12月狠甩13.6萬張、聯電也遭提款14萬張",
-   "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOLURzQkV3RFJkLWZibkxXYjlzeXk2VGoxUl9NYXQ0eXVVMTZnZ0FWVzlEVG1ISHVjZWFSX2VkRGhpNmxpWGZpRy1tZlNfd0Z5em45RWRjdVVZTllOY1BNRWRtUjA5WjA1ZTZxQ0c4WjN4T050NHhUbk15b3B5UWkwU2FBejE4dE11eHdfeWRSeElkcjI1ZHdOQ3hvZnRsalRMcHpQQmNjR1UtYWx0b0xtdmJuamdGUmFCdS1qM0F0dU5IZXc4NXBXZVVYRVY1TWtpVHlSRjVqTUhoSmgyQ2dQRzF3OUNoRW5PRmlsQWZyWDJQbm83WVd5ZXg1Y0JqdVNRM3ptaGd2Qzh1V1U2clg4OTBOeC03a2dpRGJ5c3M3T3pIRFE0VEdfTGJlNG5iLXVCcEtBdk1ZN3ZVVjNTc0swckJxd1FmcFI0QzFNUkFlYzMyWkY2czhDSEhBMjJpQzB6bWlZYUEwbWlYazNqWjQ1SnhxMUZaMFRDcVlJRVR2dF9oUjU1WFg0?oc=5",
-   "publisher": "Yahoo股市",
    "stocks": [
-    "2303 聯電"
+    "1473 台南",
+    "2330 台積電"
    ]
   },
   {
-   "time": "01-01 20:15",
-   "title": "鉅亨速報 - Factset 最新調查：Snap公司(SNAP-US)EPS預估上修至-0.01元，預估目標價為6.50元",
-   "link": "https://news.cnyes.com/news/id/6711365",
+   "time": "01-02 20:28",
+   "title": "永康休旅車逆向衝撞！台積電工程師載女友雙亡 家屬淚控：肇事還跑去跨年",
+   "link": "https://tw.news.yahoo.com/%E6%B0%B8%E5%BA%B7%E4%BC%91%E6%97%85%E8%BB%8A%E9%80%86%E5%90%91%E8%A1%9D%E6%92%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%BC%89%E5%A5%B3%E5%8F%8B%E9%9B%99%E4%BA%A1-%E5%AE%B6%E5%B1%AC%E6%B7%9A%E6%8E%A7-%E8%82%87%E4%BA%8B%E9%82%84%E8%B7%91%E5%8E%BB%E8%B7%A8%E5%B9%B4-122825665.html",
+   "publisher": "yahoo_tw_market",
+   "stocks": [
+    "1473 台南",
+    "2330 台積電"
+   ]
+  },
+  {
+   "time": "01-02 20:10",
+   "title": "伊朗最高領袖穆吉塔巴社群帳號突更新！美以空襲後生死未明",
+   "link": "https://news.cnyes.com/news/id/6711880",
    "publisher": "鉅亨網",
    "stocks": []
   },
   {
-   "time": "01-01 20:10",
-   "title": "討論牆 | 美古衝突未阻美股多頭 半導體指數強勢翻紅",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50OHNjY1VNZmRkMkxBQ1dFa1pjWjQzY2dtZjlGWGhFZjJyUTFaNDI4ejlZSmdqUlN2Q3F0M1ZIUE5qSzBhczA1dnFySkY5blBnZmZROUxDcWZtQkw3aHVLaTZXTjk?oc=5",
-   "publisher": "LINE TODAY",
+   "time": "01-02 18:59",
+   "title": "美以斬首行動失敗？伊朗外交部長：穆吉塔巴仍活著",
+   "link": "https://news.cnyes.com/news/id/6711862",
+   "publisher": "鉅亨網",
    "stocks": []
+  },
+  {
+   "time": "01-02 18:48",
+   "title": "美以再襲伊朗內幕曝！川普密謀「最後一擊」盼結束戰事、暫避能源設施防海灣遭報復",
+   "link": "https://news.cnyes.com/news/id/6711853",
+   "publisher": "鉅亨網",
+   "stocks": [
+    "3252 海灣"
+   ]
   }
  ],
  "sources": {
   "yahoo_tw_market": "ok (50)",
   "yahoo_intl": "ok (50)",
-  "gnews_tw": "ok (100)",
-  "gnews_us": "ok (100)",
+  "gnews_tw": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+  "gnews_us": "error: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E7%BE%8E%E8%82%A1%20when%3A1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
   "cnyes_tw_stock": "ok (30)",
   "cnyes_us_stock": "ok (30)"
  },
